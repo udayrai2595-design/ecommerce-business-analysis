@@ -1,0 +1,1201 @@
+S,order_date,customer_id,customer_segment,region,state,city,product_id,product_name,category,quantity,unit_price_inr,discount_pct,unit_cost_inr,shipping_fee_inr,payment_method,order_status
+ORD10001,10-10-2025,C01387,Consumer,West,Gujarat,Surat,P002,Bluetooth Headphones,Electronics,2,2499,0,1320,80,Net Banking,Delivered
+ORD10002,02-07-2025,C01352,Corporate,West,Gujarat,Ahmedabad,P010,LED Desk Lamp,Home & Kitchen,2,1299,0.15,650,60,UPI,Delivered
+ORD10003,24-01-2025,C01285,Consumer,South,Karnataka,Coimbatore,P011,Yoga Mat,Sports,2,999,0.15,430,60,Net Banking,Delivered
+ORD10004,01-07-2025,C01335,Corporate,West,Rajasthan,Pune,P011,Yoga Mat,Sports,1,999,0,430,100,UPI,Delivered
+ORD10005,21-06-2025,C01059,Consumer,North,Delhi,Noida,P001,Wireless Mouse,Electronics,2,799,0.05,390,100,Net Banking,Delivered
+ORD10006,08-10-2025,C01379,Consumer,West,Gujarat,Pune,P006,Running Shoes,Fashion,4,3299,0.15,1850,80,UPI,Delivered
+ORD10007,03-01-2025,C01300,Corporate,South,Tamil Nadu,Chennai,P010,LED Desk Lamp,Home & Kitchen,4,1299,0.1,650,60,UPI,Delivered
+ORD10008,27-08-2025,C01036,Corporate,South,Telangana,Hyderabad,P007,Cotton T-Shirt,Fashion,2,699,0.1,310,60,Credit Card,Delivered
+ORD10009,12-01-2025,C01097,Small Business,West,Maharashtra,Pune,P008,Water Bottle,Home & Kitchen,4,499,0.05,190,100,UPI,Delivered
+ORD10010,16-02-2025,C01449,Consumer,South,Tamil Nadu,Chennai,P001,Wireless Mouse,Electronics,3,799,0.15,390,100,UPI,Delivered
+ORD10011,02-02-2025,C01208,Consumer,South,Telangana,Bengaluru,P002,Bluetooth Headphones,Electronics,3,2499,0,1320,60,Credit Card,Delivered
+ORD10012,07-09-2025,C01432,Consumer,West,Maharashtra,Pune,P009,Coffee Maker,Home & Kitchen,3,2799,0.05,1510,100,Cash on Delivery,Delivered
+ORD10013,08-04-2025,C01351,Consumer,East,Odisha,Patna,P006,Running Shoes,Fashion,2,3299,0.1,1850,0,Cash on Delivery,Delivered
+ORD10014,21-09-2025,C01247,Small Business,North,Punjab,Jalandhar,P002,Bluetooth Headphones,Electronics,2,2499,0.1,1320,80,Debit Card,Delivered
+ORD10015,17-08-2025,C01293,Consumer,South,Telangana,Bengaluru,P004,Notebook Set,Office Supplies,1,299,0,110,0,UPI,Delivered
+ORD10016,05-03-2025,C01135,Consumer,North,Uttar Pradesh,Chandigarh,P006,Running Shoes,Fashion,3,3299,0,1850,40,Credit Card,Delivered
+ORD10017,16-12-2025,C01353,Consumer,West,Rajasthan,Ahmedabad,P002,Bluetooth Headphones,Electronics,2,2499,0,1320,60,Credit Card,Delivered
+ORD10018,15-12-2025,C01383,Consumer,North,Haryana,Chandigarh,P012,Resistance Bands,Sports,2,449,0.1,170,100,Cash on Delivery,Delivered
+ORD10019,22-07-2025,C01303,Corporate,North,Delhi,Noida,P004,Notebook Set,Office Supplies,3,299,0.05,110,100,UPI,Cancelled
+ORD10020,28-03-2025,C01247,Corporate,North,Haryana,Chandigarh,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.1,650,100,UPI,Processing
+ORD10021,17-04-2025,C01116,Consumer,West,Gujarat,Mumbai,P008,Water Bottle,Home & Kitchen,4,499,0,190,40,Cash on Delivery,Cancelled
+ORD10022,05-11-2025,C01053,Consumer,South,Tamil Nadu,Bengaluru,P006,Running Shoes,Fashion,4,3299,0.15,1850,80,Debit Card,Delivered
+ORD10023,04-02-2025,C01119,Consumer,South,Karnataka,Bengaluru,P011,Yoga Mat,Sports,2,999,0.2,430,0,UPI,Delivered
+ORD10024,20-09-2025,C01127,Corporate,South,Karnataka,Chennai,P010,LED Desk Lamp,Home & Kitchen,4,1299,0,650,100,Credit Card,Delivered
+ORD10025,06-01-2025,C01060,Consumer,North,Haryana,Delhi,P012,Resistance Bands,Sports,2,449,0.1,170,100,Credit Card,Delivered
+ORD10026,10-01-2025,C01372,Consumer,South,Karnataka,Hyderabad,P009,Coffee Maker,Home & Kitchen,3,2799,0.1,1510,100,Credit Card,Delivered
+ORD10027,28-06-2025,C01431,Small Business,South,Tamil Nadu,Bengaluru,P002,Bluetooth Headphones,Electronics,2,2499,0.05,1320,60,Debit Card,Delivered
+ORD10028,01-10-2025,C01075,Small Business,North,Delhi,Noida,P007,Cotton T-Shirt,Fashion,2,699,0.2,310,100,Credit Card,Returned
+ORD10029,07-01-2025,C01374,Consumer,North,Haryana,Delhi,P011,Yoga Mat,Sports,2,999,0.15,430,80,Net Banking,Delivered
+ORD10030,13-02-2025,C01052,Small Business,West,Gujarat,Pune,P008,Water Bottle,Home & Kitchen,2,499,0.05,190,60,UPI,Delivered
+ORD10031,30-09-2025,C01048,Consumer,South,Tamil Nadu,Bengaluru,P012,Resistance Bands,Sports,4,449,0,170,0,UPI,Delivered
+ORD10032,07-08-2025,C01260,Consumer,East,West Bengal,Bhubaneswar,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.05,650,0,UPI,Delivered
+ORD10033,20-01-2025,C01307,Consumer,South,Telangana,Hyderabad,P010,LED Desk Lamp,Home & Kitchen,3,1299,0.05,650,80,Net Banking,Delivered
+ORD10034,21-11-2025,C01290,Consumer,North,Delhi,Ludhiana,P011,Yoga Mat,Sports,1,999,0,430,0,UPI,Delivered
+ORD10035,07-02-2025,C01024,Consumer,East,Odisha,Guwahati,P011,Yoga Mat,Sports,1,999,0.15,430,100,Cash on Delivery,Returned
+ORD10036,18-08-2025,C01333,Consumer,South,Karnataka,Chennai,P011,Yoga Mat,Sports,3,999,0.15,430,60,Net Banking,Delivered
+ORD10037,21-05-2025,C01120,Consumer,South,Karnataka,Chennai,P010,LED Desk Lamp,Home & Kitchen,1,1299,0,650,80,UPI,Delivered
+ORD10038,08-06-2025,C01106,Small Business,West,Maharashtra,Jaipur,P003,USB-C Hub,Electronics,2,1899,0.1,980,100,Credit Card,Delivered
+ORD10039,15-07-2025,C01294,Consumer,East,Odisha,Bhubaneswar,P006,Running Shoes,Fashion,2,3299,0.15,1850,0,Debit Card,Delivered
+ORD10040,03-07-2025,C01429,Consumer,South,Tamil Nadu,Hyderabad,P004,Notebook Set,Office Supplies,4,299,0,110,80,UPI,Cancelled
+ORD10041,20-02-2025,C01361,Corporate,East,Odisha,Guwahati,P009,Coffee Maker,Home & Kitchen,1,2799,0.1,1510,100,UPI,Delivered
+ORD10042,09-07-2025,C01059,Consumer,North,Delhi,Chandigarh,P012,Resistance Bands,Sports,3,449,0,170,60,Credit Card,Delivered
+ORD10043,19-10-2025,C01270,Consumer,West,Rajasthan,Mumbai,P012,Resistance Bands,Sports,1,449,0.2,170,80,Debit Card,Delivered
+ORD10044,18-03-2025,C01333,Corporate,South,Telangana,Hyderabad,P002,Bluetooth Headphones,Electronics,3,2499,0.05,1320,40,UPI,Delivered
+ORD10045,27-02-2025,C01422,Consumer,North,Punjab,Noida,P004,Notebook Set,Office Supplies,1,299,0.05,110,0,Cash on Delivery,Returned
+ORD10046,21-02-2025,C01003,Small Business,West,Rajasthan,Ahmedabad,P007,Cotton T-Shirt,Fashion,2,699,0,310,0,Net Banking,Delivered
+ORD10047,14-02-2025,C01309,Consumer,South,Telangana,Coimbatore,P002,Bluetooth Headphones,Electronics,1,2499,0,1320,60,Credit Card,Delivered
+ORD10048,08-07-2025,C01246,Small Business,West,Maharashtra,Mumbai,P004,Notebook Set,Office Supplies,4,299,0.15,110,100,UPI,Returned
+ORD10049,08-02-2025,C01300,Consumer,East,Odisha,Guwahati,P001,Wireless Mouse,Electronics,1,799,0.1,390,100,UPI,Delivered
+ORD10050,23-10-2025,C01131,Consumer,South,Tamil Nadu,Bengaluru,P001,Wireless Mouse,Electronics,1,799,0.15,390,0,UPI,Delivered
+ORD10051,20-10-2025,C01383,Corporate,North,Uttar Pradesh,Lucknow,P012,Resistance Bands,Sports,2,449,0,170,0,Debit Card,Returned
+ORD10052,16-06-2025,C01314,Corporate,North,Delhi,Delhi,P010,LED Desk Lamp,Home & Kitchen,1,1299,0,650,80,Net Banking,Delivered
+ORD10053,26-09-2025,C01122,Small Business,North,Delhi,Delhi,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.1,650,60,Debit Card,Delivered
+ORD10054,17-06-2025,C01168,Consumer,East,West Bengal,Patna,P001,Wireless Mouse,Electronics,3,799,0,390,100,Credit Card,Returned
+ORD10055,21-08-2025,C01066,Consumer,West,Gujarat,Ahmedabad,P004,Notebook Set,Office Supplies,2,299,0.2,110,60,Debit Card,Processing
+ORD10056,18-06-2025,C01412,Consumer,North,Haryana,Lucknow,P009,Coffee Maker,Home & Kitchen,3,2799,0.05,1510,0,UPI,Delivered
+ORD10057,06-06-2025,C01286,Consumer,South,Telangana,Bengaluru,P008,Water Bottle,Home & Kitchen,2,499,0.05,190,100,UPI,Delivered
+ORD10058,24-06-2025,C01043,Consumer,West,Gujarat,Ahmedabad,P008,Water Bottle,Home & Kitchen,2,499,0,190,80,Debit Card,Delivered
+ORD10059,26-04-2025,C01248,Corporate,South,Tamil Nadu,Chennai,P008,Water Bottle,Home & Kitchen,2,499,0.05,190,100,Debit Card,Cancelled
+ORD10060,07-11-2025,C01121,Consumer,East,Odisha,Bhubaneswar,P007,Cotton T-Shirt,Fashion,3,699,0.1,310,100,Credit Card,Delivered
+ORD10061,27-01-2025,C01026,Consumer,East,Bihar,Kolkata,P001,Wireless Mouse,Electronics,4,799,0.05,390,80,Debit Card,Delivered
+ORD10062,15-09-2025,C01320,Consumer,South,Karnataka,Hyderabad,P004,Notebook Set,Office Supplies,4,299,0.05,110,0,UPI,Processing
+ORD10063,30-12-2025,C01140,Corporate,South,Telangana,Chennai,P001,Wireless Mouse,Electronics,2,799,0.1,390,100,UPI,Delivered
+ORD10064,20-06-2025,C01188,Small Business,West,Rajasthan,Surat,P008,Water Bottle,Home & Kitchen,1,499,0,190,60,Net Banking,Processing
+ORD10065,21-02-2025,C01177,Corporate,West,Maharashtra,Ahmedabad,P008,Water Bottle,Home & Kitchen,4,499,0,190,60,UPI,Delivered
+ORD10066,10-12-2025,C01087,Consumer,East,West Bengal,Guwahati,P006,Running Shoes,Fashion,1,3299,0,1850,60,Credit Card,Delivered
+ORD10067,30-03-2025,C01287,Corporate,East,Odisha,Guwahati,P004,Notebook Set,Office Supplies,4,299,0.1,110,80,UPI,Delivered
+ORD10068,06-12-2025,C01240,Unknown,West,Rajasthan,Pune,P001,Wireless Mouse,Electronics,4,799,0.05,390,60,Cash on Delivery,Delivered
+ORD10069,07-11-2025,C01225,Consumer,West,Maharashtra,Pune,P002,Bluetooth Headphones,Electronics,3,2499,0.1,1320,100,Debit Card,Delivered
+ORD10070,26-04-2025,C01274,Consumer,West,Rajasthan,Ahmedabad,P012,Resistance Bands,Sports,1,449,0,170,40,Credit Card,Delivered
+ORD10071,12-04-2025,C01286,Corporate,South,Telangana,Chennai,P005,Desk Organizer,Office Supplies,3,599,0.2,260,100,Cash on Delivery,Delivered
+ORD10072,16-08-2025,C01034,Corporate,East,West Bengal,Guwahati,P010,LED Desk Lamp,Home & Kitchen,4,1299,0.15,650,60,Credit Card,Delivered
+ORD10073,20-12-2025,C01130,Corporate,East,Bihar,Patna,P006,Running Shoes,Fashion,1,3299,0.1,1850,0,UPI,Delivered
+ORD10074,16-11-2025,C01147,Consumer,West,Rajasthan,Mumbai,P002,Bluetooth Headphones,Electronics,4,2499,0.05,1320,80,UPI,Delivered
+ORD10075,20-10-2025,C01371,Consumer,East,Odisha,Kolkata,P007,Cotton T-Shirt,Fashion,2,699,0,310,40,Debit Card,Delivered
+ORD10076,03-01-2025,C01178,Consumer,South,Telangana,Coimbatore,P002,Bluetooth Headphones,Electronics,4,2499,0.1,1320,40,Debit Card,Returned
+ORD10077,02-01-2025,C01305,Consumer,West,Rajasthan,Surat,P006,Running Shoes,Fashion,2,3299,0,1850,80,UPI,Returned
+ORD10078,12-10-2025,C01320,Consumer,West,Gujarat,Mumbai,P009,Coffee Maker,Home & Kitchen,4,2799,0.05,1510,40,Cash on Delivery,Delivered
+ORD10079,31-01-2025,C01323,Small Business,West,Gujarat,Pune,P009,Coffee Maker,Home & Kitchen,2,2799,0.15,1510,80,UPI,Delivered
+ORD10080,09-11-2025,C01028,Small Business,East,Bihar,Kolkata,P005,Desk Organizer,Office Supplies,3,599,0.1,260,60,UPI,Delivered
+ORD10081,25-01-2025,C01008,Corporate,North,Uttar Pradesh,Chandigarh,P001,Wireless Mouse,Electronics,3,799,0.05,390,60,Cash on Delivery,Delivered
+ORD10082,24-12-2025,C01174,Consumer,West,Maharashtra,Surat,P006,Running Shoes,Fashion,2,3299,0.15,1850,100,Credit Card,Delivered
+ORD10083,04-08-2025,C01135,Consumer,South,Karnataka,Bengaluru,P003,USB-C Hub,Electronics,1,1899,0,980,40,UPI,Delivered
+ORD10084,02-08-2025,C01388,Small Business,South,Tamil Nadu,Hyderabad,P011,Yoga Mat,Sports,4,999,0.05,430,80,Net Banking,Cancelled
+ORD10085,15-10-2025,C01253,Corporate,North,Haryana,Lucknow,P004,Notebook Set,Office Supplies,1,299,0,110,80,Credit Card,Delivered
+ORD10086,27-09-2025,C01024,Consumer,East,West Bengal,Guwahati,P007,Cotton T-Shirt,Fashion,1,699,0,310,60,Credit Card,Delivered
+ORD10087,19-01-2025,C01174,Corporate,North,Haryana,Ludhiana,P001,Wireless Mouse,Electronics,3,799,0,390,100,Credit Card,Delivered
+ORD10088,16-04-2025,C01074,Consumer,North,Punjab,Ludhiana,P004,Notebook Set,Office Supplies,1,299,0.15,110,60,UPI,Delivered
+ORD10089,12-10-2025,C01118,Consumer,East,Odisha,Patna,P007,Cotton T-Shirt,Fashion,3,699,0.05,310,100,UPI,Delivered
+ORD10090,26-06-2025,C01389,Consumer,East,Odisha,Bhubaneswar,P009,Coffee Maker,Home & Kitchen,1,2799,0.05,1510,0,UPI,Cancelled
+ORD10091,04-01-2025,C01015,Corporate,North,Haryana,Ludhiana,P002,Bluetooth Headphones,Electronics,4,2499,0,1320,0,Credit Card,Returned
+ORD10092,13-04-2025,C01207,Corporate,North,Punjab,Lucknow,P007,Cotton T-Shirt,Fashion,4,699,0.1,310,100,UPI,Cancelled
+ORD10093,15-06-2025,C01444,Corporate,South,Karnataka,Chennai,P007,Cotton T-Shirt,Fashion,4,699,0.05,310,60,Debit Card,Delivered
+ORD10094,21-08-2025,C01388,Consumer,West,Maharashtra,Pune,P010,LED Desk Lamp,Home & Kitchen,2,1299,0,650,0,UPI,Delivered
+ORD10095,16-09-2025,C01143,Consumer,South,Karnataka,Bengaluru,P011,Yoga Mat,Sports,4,999,0.15,430,80,Debit Card,Delivered
+ORD10096,14-02-2025,C01416,Small Business,West,Maharashtra,Ahmedabad,P002,Bluetooth Headphones,Electronics,4,2499,0,1320,60,UPI,Cancelled
+ORD10097,18-11-2025,C01280,Consumer,West,Gujarat,Ahmedabad,P002,Bluetooth Headphones,Electronics,1,2499,0.05,1320,0,Debit Card,Returned
+ORD10098,19-01-2025,C01382,Consumer,North,Uttar Pradesh,Delhi,P004,Notebook Set,Office Supplies,3,299,0,110,80,Credit Card,Delivered
+ORD10099,05-09-2025,C01256,Small Business,South,Karnataka,Chennai,P010,LED Desk Lamp,Home & Kitchen,4,1299,0.15,650,100,UPI,Returned
+ORD10100,06-06-2025,C01348,Consumer,West,Rajasthan,Mumbai,P007,Cotton T-Shirt,Fashion,2,699,0,310,80,UPI,Processing
+ORD10101,07-03-2025,C01387,Consumer,North,Haryana,Chandigarh,P004,Notebook Set,Office Supplies,4,299,0.15,110,100,Net Banking,Delivered
+ORD10102,02-02-2025,C01241,Consumer,West,Rajasthan,Ahmedabad,P009,Coffee Maker,Home & Kitchen,3,2799,0.1,1510,0,Cash on Delivery,Cancelled
+ORD10103,19-10-2025,C01092,Consumer,North,Punjab,Lucknow,P011,Yoga Mat,Sports,1,999,0.1,430,100,Debit Card,Cancelled
+ORD10104,17-08-2025,C01258,Consumer,West,Gujarat,Mumbai,P005,Desk Organizer,Office Supplies,2,599,0.1,260,80,Cash on Delivery,Delivered
+ORD10105,13-03-2025,C01178,Consumer,West,Maharashtra,Jaipur,P001,Wireless Mouse,Electronics,2,799,0,390,0,Cash on Delivery,Delivered
+ORD10106,22-06-2025,C01155,Consumer,North,Haryana,Lucknow,P005,Desk Organizer,Office Supplies,4,599,0.15,260,0,Credit Card,Delivered
+ORD10107,05-04-2025,C01217,Corporate,North,Delhi,Chandigarh,P006,Running Shoes,Fashion,1,3299,0.2,1850,100,UPI,Delivered
+ORD10108,21-04-2025,C01048,Small Business,South,Telangana,Chennai,P002,Bluetooth Headphones,Electronics,4,2499,0.15,1320,100,UPI,Delivered
+ORD10109,22-04-2025,C01044,Consumer,West,Gujarat,Ahmedabad,P012,Resistance Bands,Sports,2,449,0.15,170,60,UPI,Delivered
+ORD10110,17-05-2025,C01333,Consumer,East,West Bengal,Guwahati,P002,Bluetooth Headphones,Electronics,3,2499,0.1,1320,60,Net Banking,Delivered
+ORD10111,17-03-2025,C01055,Consumer,East,Bihar,Patna,P001,Wireless Mouse,Electronics,2,799,0.15,390,0,UPI,Delivered
+ORD10112,09-03-2025,C01061,Small Business,West,Rajasthan,Jaipur,P011,Yoga Mat,Sports,1,999,0.1,430,40,Credit Card,Delivered
+ORD10113,31-03-2025,C01424,Corporate,North,Haryana,Delhi,P004,Notebook Set,Office Supplies,1,299,0.15,110,40,Credit Card,Delivered
+ORD10114,12-05-2025,C01083,Consumer,West,Rajasthan,Surat,P006,Running Shoes,Fashion,1,3299,0,1850,100,UPI,Delivered
+ORD10115,17-03-2025,C01014,Small Business,North,Punjab,Ludhiana,P012,Resistance Bands,Sports,4,449,0,170,100,Credit Card,Delivered
+ORD10116,30-08-2025,C01065,Corporate,West,Rajasthan,Pune,P008,Water Bottle,Home & Kitchen,1,499,0.2,190,60,UPI,Cancelled
+ORD10117,05-05-2025,C01155,Corporate,North,Punjab,Noida,P009,Coffee Maker,Home & Kitchen,4,2799,0.15,1510,80,UPI,Cancelled
+ORD10118,15-04-2025,C01249,Consumer,West,Rajasthan,Surat,P010,LED Desk Lamp,Home & Kitchen,3,1299,0,650,0,Credit Card,Delivered
+ORD10119,25-02-2025,C01177,Consumer,South,Tamil Nadu,Hyderabad,P006,Running Shoes,Fashion,2,3299,0.15,1850,80,Debit Card,Delivered
+ORD10120,13-08-2025,C01251,Corporate,West,Maharashtra,Surat,P006,Running Shoes,Fashion,4,3299,0.05,1850,100,UPI,Delivered
+ORD10121,22-11-2025,C01447,Corporate,South,Karnataka,Chennai,P004,Notebook Set,Office Supplies,2,299,0.1,110,40,UPI,Delivered
+ORD10122,23-11-2025,C01266,Small Business,West,Gujarat,Pune,P012,Resistance Bands,Sports,3,449,0.1,170,60,Debit Card,Delivered
+ORD10123,29-05-2025,C01057,Corporate,West,Maharashtra,Jaipur,P009,Coffee Maker,Home & Kitchen,2,2799,0,1510,80,UPI,Delivered
+ORD10124,01-03-2025,C01339,Corporate,North,Punjab,Ludhiana,P008,Water Bottle,Home & Kitchen,4,499,0.15,190,0,UPI,Delivered
+ORD10125,14-04-2025,C01410,Consumer,South,Tamil Nadu,Hyderabad,P004,Notebook Set,Office Supplies,4,299,0,110,80,Debit Card,Delivered
+ORD10126,24-01-2025,C01234,Corporate,South,Tamil Nadu,Hyderabad,P012,Resistance Bands,Sports,2,449,0.2,170,0,Credit Card,Cancelled
+ORD10127,11-08-2025,C01422,Consumer,West,Rajasthan,Ahmedabad,P012,Resistance Bands,Sports,1,449,0.15,170,80,Debit Card,Delivered
+ORD10128,28-05-2025,C01143,Small Business,North,Uttar Pradesh,Jalandhar,P006,Running Shoes,Fashion,4,3299,0.15,1850,80,Net Banking,Delivered
+ORD10129,25-06-2025,C01109,Consumer,West,Maharashtra,Pune,P002,Bluetooth Headphones,Electronics,3,2499,0.1,1320,60,Credit Card,Delivered
+ORD10130,17-04-2025,C01165,Consumer,South,Karnataka,Chennai,P008,Water Bottle,Home & Kitchen,4,499,0,190,80,Net Banking,Delivered
+ORD10131,10-10-2025,C01176,Consumer,North,Uttar Pradesh,Jalandhar,P009,Coffee Maker,Home & Kitchen,1,2799,0.2,1510,0,Debit Card,Cancelled
+ORD10132,19-08-2025,C01265,Consumer,East,Odisha,Patna,P006,Running Shoes,Fashion,1,3299,0,1850,100,Debit Card,Delivered
+ORD10133,31-10-2025,C01191,Consumer,North,Haryana,Noida,P009,Coffee Maker,Home & Kitchen,1,2799,0.1,1510,80,Cash on Delivery,Processing
+ORD10134,08-02-2025,C01054,Consumer,West,Rajasthan,Pune,P008,Water Bottle,Home & Kitchen,1,499,0.1,190,60,Credit Card,Delivered
+ORD10135,03-09-2025,C01355,Corporate,West,Rajasthan,Ahmedabad,P005,Desk Organizer,Office Supplies,2,599,0.15,260,40,Debit Card,Returned
+ORD10136,23-03-2025,C01257,Consumer,West,Rajasthan,Pune,P004,Notebook Set,Office Supplies,4,299,0,110,0,Credit Card,Delivered
+ORD10137,20-01-2025,C01197,Consumer,North,Haryana,Delhi,P007,Cotton T-Shirt,Fashion,1,699,0.15,310,80,UPI,Delivered
+ORD10138,08-04-2025,C01205,Consumer,East,Odisha,Patna,P010,LED Desk Lamp,Home & Kitchen,4,1299,0.1,650,40,Debit Card,Delivered
+ORD10139,02-10-2025,C01338,Consumer,West,Gujarat,Pune,P004,Notebook Set,Office Supplies,3,299,0.05,110,80,Debit Card,Delivered
+ORD10140,04-05-2025,C01020,Consumer,North,Uttar Pradesh,Noida,P003,USB-C Hub,Electronics,1,1899,0,980,100,UPI,Delivered
+ORD10141,13-06-2025,C01394,Small Business,West,Gujarat,Mumbai,P003,USB-C Hub,Electronics,1,1899,0.2,980,80,Debit Card,Delivered
+ORD10142,03-01-2025,C01173,Corporate,South,Telangana,Chennai,P003,USB-C Hub,Electronics,3,1899,0.1,980,0,UPI,Delivered
+ORD10143,27-06-2025,C01189,Corporate,North,Haryana,Delhi,P005,Desk Organizer,Office Supplies,2,599,0.15,260,0,UPI,Delivered
+ORD10144,14-06-2025,C01380,Consumer,West,Maharashtra,Mumbai,P005,Desk Organizer,Office Supplies,3,599,0.1,260,40,Cash on Delivery,Delivered
+ORD10145,04-03-2025,C01212,Small Business,East,Bihar,Kolkata,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.05,650,40,Credit Card,Delivered
+ORD10146,10-01-2025,C01187,Consumer,South,Karnataka,Hyderabad,P003,USB-C Hub,Electronics,1,1899,0,980,0,UPI,Cancelled
+ORD10147,27-04-2025,C01025,Consumer,West,Rajasthan,Jaipur,P003,USB-C Hub,Electronics,1,1899,0.05,980,60,Cash on Delivery,Cancelled
+ORD10148,02-10-2025,C01207,Consumer,North,Delhi,Ludhiana,P003,USB-C Hub,Electronics,1,1899,0,980,100,Debit Card,Returned
+ORD10149,12-07-2025,C01020,Consumer,East,Bihar,Guwahati,P009,Coffee Maker,Home & Kitchen,2,2799,0.05,1510,0,Net Banking,Delivered
+ORD10150,30-04-2025,C01131,Consumer,East,Odisha,Guwahati,P007,Cotton T-Shirt,Fashion,2,699,0.05,310,40,Credit Card,Delivered
+ORD10151,28-04-2025,C01047,Consumer,North,Delhi,Chandigarh,P008,Water Bottle,Home & Kitchen,4,499,0.15,190,80,Credit Card,Delivered
+ORD10152,20-10-2025,C01348,Consumer,East,West Bengal,Guwahati,P005,Desk Organizer,Office Supplies,4,599,0.05,260,60,Credit Card,Delivered
+ORD10153,22-07-2025,C01156,Consumer,West,Maharashtra,Mumbai,P005,Desk Organizer,Office Supplies,4,599,0.05,260,60,Credit Card,Delivered
+ORD10154,04-10-2025,C01237,Small Business,West,Rajasthan,Mumbai,P009,Coffee Maker,Home & Kitchen,4,2799,0.05,1510,60,Debit Card,Delivered
+ORD10155,12-12-2025,C01416,Consumer,West,Gujarat,Mumbai,P008,Water Bottle,Home & Kitchen,1,499,0.1,190,100,Credit Card,Delivered
+ORD10156,25-02-2025,C01092,Consumer,South,Tamil Nadu,Hyderabad,P009,Coffee Maker,Home & Kitchen,4,2799,0.05,1510,80,UPI,Cancelled
+ORD10157,17-05-2025,C01122,Corporate,West,Maharashtra,Ahmedabad,P012,Resistance Bands,Sports,1,449,0,170,40,Cash on Delivery,Processing
+ORD10158,07-11-2025,C01433,Consumer,East,Odisha,Kolkata,P007,Cotton T-Shirt,Fashion,1,699,0.1,310,0,Net Banking,Delivered
+ORD10159,26-07-2025,C01274,Consumer,East,West Bengal,Patna,P003,USB-C Hub,Electronics,3,1899,0.05,980,0,Net Banking,Returned
+ORD10160,15-09-2025,C01030,Consumer,West,Maharashtra,Ahmedabad,P002,Bluetooth Headphones,Electronics,2,2499,0.15,1320,60,Debit Card,Delivered
+ORD10161,01-09-2025,C01279,Consumer,West,Rajasthan,Ahmedabad,P008,Water Bottle,Home & Kitchen,4,499,0,190,100,UPI,Delivered
+ORD10162,09-03-2025,C01090,Corporate,West,Gujarat,Ahmedabad,P003,USB-C Hub,Electronics,1,1899,0.2,980,100,UPI,Delivered
+ORD10163,15-11-2025,C01194,Consumer,South,Karnataka,Hyderabad,P012,Resistance Bands,Sports,2,449,0.05,170,40,Cash on Delivery,Delivered
+ORD10164,18-07-2025,C01175,Small Business,South,Karnataka,Coimbatore,P012,Resistance Bands,Sports,2,449,0.15,170,100,UPI,Delivered
+ORD10165,01-11-2025,C01241,Consumer,North,Delhi,Chandigarh,P001,Wireless Mouse,Electronics,3,799,0.15,390,80,UPI,Processing
+ORD10166,16-10-2025,C01090,Consumer,West,Rajasthan,Jaipur,P006,Running Shoes,Fashion,1,3299,0.05,1850,100,Debit Card,Returned
+ORD10167,23-12-2025,C01425,Corporate,East,West Bengal,Bhubaneswar,P002,Bluetooth Headphones,Electronics,2,2499,0,1320,40,Cash on Delivery,Processing
+ORD10168,06-10-2025,C01389,Consumer,South,Tamil Nadu,Bengaluru,P007,Cotton T-Shirt,Fashion,2,699,0.05,310,40,UPI,Delivered
+ORD10169,12-10-2025,C01419,Consumer,West,Maharashtra,Mumbai,P007,Cotton T-Shirt,Fashion,1,699,0.1,310,100,Cash on Delivery,Delivered
+ORD10170,31-08-2025,C01019,Consumer,West,Maharashtra,Pune,P003,USB-C Hub,Electronics,4,1899,0.2,980,0,UPI,Delivered
+ORD10171,27-07-2025,C01242,Consumer,East,Bihar,Guwahati,P002,Bluetooth Headphones,Electronics,2,2499,0.1,1320,100,Net Banking,Processing
+ORD10172,10-02-2025,C01184,Small Business,West,Gujarat,Surat,P008,Water Bottle,Home & Kitchen,1,499,0,190,40,Net Banking,Delivered
+ORD10173,08-03-2025,C01294,Consumer,West,Rajasthan,Pune,P006,Running Shoes,Fashion,1,3299,0.1,1850,80,UPI,Cancelled
+ORD10174,28-10-2025,C01239,Consumer,North,Delhi,Lucknow,P009,Coffee Maker,Home & Kitchen,1,2799,0.05,1510,60,Cash on Delivery,Delivered
+ORD10175,24-06-2025,C01031,Consumer,West,Rajasthan,Jaipur,P007,Cotton T-Shirt,Fashion,4,699,0.1,310,80,Cash on Delivery,Delivered
+ORD10176,14-04-2025,C01361,Corporate,East,Odisha,Bhubaneswar,P001,Wireless Mouse,Electronics,2,799,0,390,80,Credit Card,Delivered
+ORD10177,09-11-2025,C01157,Corporate,South,Telangana,Coimbatore,P003,USB-C Hub,Electronics,2,1899,0.1,980,80,Credit Card,Returned
+ORD10178,17-01-2025,C01240,Corporate,West,Maharashtra,Pune,P005,Desk Organizer,Office Supplies,3,599,0.05,260,0,UPI,Delivered
+ORD10179,30-09-2025,C01123,Small Business,East,Odisha,Kolkata,P002,Bluetooth Headphones,Electronics,3,2499,0,1320,40,UPI,Delivered
+ORD10180,23-09-2025,C01377,Consumer,East,West Bengal,Guwahati,P003,USB-C Hub,Electronics,4,1899,0.1,980,60,UPI,Delivered
+ORD10181,23-04-2025,C01248,Consumer,North,Haryana,Chandigarh,P003,USB-C Hub,Electronics,3,1899,0.1,980,40,Debit Card,Returned
+ORD10182,10-06-2025,C01153,Consumer,West,Gujarat,Pune,P010,LED Desk Lamp,Home & Kitchen,4,1299,0,650,60,Credit Card,Delivered
+ORD10183,02-10-2025,C01123,Consumer,West,Rajasthan,Pune,P011,Yoga Mat,Sports,1,999,0,430,100,UPI,Delivered
+ORD10184,14-05-2025,C01011,Small Business,East,Odisha,Patna,P005,Desk Organizer,Office Supplies,2,599,0.1,260,80,Cash on Delivery,Cancelled
+ORD10185,16-10-2025,C01037,Consumer,West,Gujarat,Ahmedabad,P007,Cotton T-Shirt,Fashion,4,699,0,310,60,Credit Card,Delivered
+ORD10186,28-12-2025,C01089,Corporate,East,Odisha,Guwahati,P005,Desk Organizer,Office Supplies,1,599,0,260,100,Net Banking,Cancelled
+ORD10187,25-04-2025,C01121,Small Business,West,Gujarat,Pune,P002,Bluetooth Headphones,Electronics,3,2499,0.1,1320,100,UPI,Delivered
+ORD10188,30-09-2025,C01345,Corporate,North,Haryana,Jalandhar,P007,Cotton T-Shirt,Fashion,1,699,0.2,310,80,UPI,Delivered
+ORD10189,24-10-2025,C01411,Corporate,North,Uttar Pradesh,Noida,P003,USB-C Hub,Electronics,4,1899,0,980,60,UPI,Processing
+ORD10190,02-01-2025,C01315,Corporate,North,Haryana,Delhi,P003,USB-C Hub,Electronics,2,1899,0.05,980,80,UPI,Returned
+ORD10191,19-03-2025,C01258,Consumer,North,Punjab,Ludhiana,P011,Yoga Mat,Sports,3,999,0.2,430,100,Net Banking,Delivered
+ORD10192,04-05-2025,C01107,Consumer,West,Maharashtra,Ahmedabad,P007,Cotton T-Shirt,Fashion,3,699,0.05,310,60,Credit Card,Cancelled
+ORD10193,23-08-2025,C01443,Consumer,South,Karnataka,Coimbatore,P007,Cotton T-Shirt,Fashion,1,699,0.05,310,0,Debit Card,Delivered
+ORD10194,01-06-2025,C01079,Consumer,North,Punjab,Ludhiana,P003,USB-C Hub,Electronics,2,1899,0,980,40,Net Banking,Cancelled
+ORD10195,20-10-2025,C01124,Consumer,North,Punjab,Lucknow,P007,Cotton T-Shirt,Fashion,3,699,0.05,310,60,UPI,Returned
+ORD10196,04-04-2025,C01354,Corporate,West,Gujarat,Mumbai,P005,Desk Organizer,Office Supplies,1,599,0,260,40,Cash on Delivery,Returned
+ORD10197,06-11-2025,C01023,Consumer,North,Punjab,Delhi,P003,USB-C Hub,Electronics,3,1899,0.15,980,60,UPI,Returned
+ORD10198,08-02-2025,C01026,Consumer,East,Odisha,Guwahati,P010,LED Desk Lamp,Home & Kitchen,3,1299,0.05,650,80,Net Banking,Delivered
+ORD10199,16-04-2025,C01108,Consumer,North,Delhi,Delhi,P008,Water Bottle,Home & Kitchen,4,499,0.1,190,100,Net Banking,Cancelled
+ORD10200,10-10-2025,C01114,Consumer,North,Delhi,Chandigarh,P005,Desk Organizer,Office Supplies,3,599,0.1,260,80,Cash on Delivery,Delivered
+ORD10201,02-12-2025,C01159,Consumer,East,West Bengal,Guwahati,P010,LED Desk Lamp,Home & Kitchen,2,1299,0.1,650,40,Credit Card,Cancelled
+ORD10202,08-07-2025,C01275,Small Business,West,Rajasthan,Jaipur,P002,Bluetooth Headphones,Electronics,4,2499,0.05,1320,40,Net Banking,Delivered
+ORD10203,10-08-2025,C01374,Consumer,South,Telangana,Hyderabad,P003,USB-C Hub,Electronics,4,1899,0,980,40,Credit Card,Delivered
+ORD10204,26-10-2025,C01379,Small Business,West,Gujarat,Surat,P007,Cotton T-Shirt,Fashion,4,699,0,310,0,Debit Card,Delivered
+ORD10205,13-11-2025,C01399,Consumer,South,Tamil Nadu,Coimbatore,P007,Cotton T-Shirt,Fashion,3,699,0,310,80,UPI,Delivered
+ORD10206,11-06-2025,C01168,Consumer,East,Odisha,Kolkata,P003,USB-C Hub,Electronics,3,1899,0.1,980,60,Credit Card,Delivered
+ORD10207,15-03-2025,C01366,Consumer,East,West Bengal,Kolkata,P004,Notebook Set,Office Supplies,4,299,0.05,110,40,Cash on Delivery,Cancelled
+ORD10208,30-10-2025,C01060,Consumer,West,Maharashtra,Pune,P012,Resistance Bands,Sports,1,449,0,170,0,Cash on Delivery,Delivered
+ORD10209,18-02-2025,C01262,Corporate,South,Tamil Nadu,Coimbatore,P001,Wireless Mouse,Electronics,3,799,0.15,390,40,Credit Card,Delivered
+ORD10210,15-09-2025,C01031,Corporate,West,Maharashtra,Jaipur,P008,Water Bottle,Home & Kitchen,2,499,0.05,190,40,UPI,Delivered
+ORD10211,04-11-2025,C01309,Consumer,West,Rajasthan,Jaipur,P010,LED Desk Lamp,Home & Kitchen,4,1299,0.15,650,40,UPI,Delivered
+ORD10212,10-02-2025,C01112,Consumer,East,West Bengal,Patna,P004,Notebook Set,Office Supplies,2,299,0.1,110,80,Debit Card,Delivered
+ORD10213,19-02-2025,C01304,Consumer,South,Telangana,Chennai,P012,Resistance Bands,Sports,3,449,0.1,170,0,UPI,Delivered
+ORD10214,31-10-2025,C01381,Consumer,West,Rajasthan,Mumbai,P005,Desk Organizer,Office Supplies,3,599,0,260,80,Credit Card,Delivered
+ORD10215,15-08-2025,C01222,Consumer,East,Odisha,Bhubaneswar,P001,Wireless Mouse,Electronics,4,799,0.1,390,0,Credit Card,Delivered
+ORD10216,03-05-2025,C01436,Consumer,East,Odisha,Bhubaneswar,P001,Wireless Mouse,Electronics,2,799,0.05,390,0,UPI,Delivered
+ORD10217,01-01-2025,C01347,Consumer,West,Maharashtra,Ahmedabad,P008,Water Bottle,Home & Kitchen,2,499,0.1,190,100,Cash on Delivery,Delivered
+ORD10218,13-03-2025,C01139,Corporate,South,Tamil Nadu,Bengaluru,P002,Bluetooth Headphones,Electronics,2,2499,0.1,1320,40,Cash on Delivery,Delivered
+ORD10219,03-10-2025,C01450,Consumer,East,Bihar,Patna,P002,Bluetooth Headphones,Electronics,2,2499,0,1320,80,Credit Card,Processing
+ORD10220,09-02-2025,C01325,Small Business,East,Odisha,Patna,P004,Notebook Set,Office Supplies,3,299,0.1,110,40,Credit Card,Returned
+ORD10221,21-04-2025,C01444,Small Business,West,Gujarat,Jaipur,P003,USB-C Hub,Electronics,1,1899,0.2,980,100,UPI,Delivered
+ORD10222,05-03-2025,C01186,Corporate,West,Gujarat,Surat,P004,Notebook Set,Office Supplies,3,299,0.1,110,40,UPI,Delivered
+ORD10223,10-03-2025,C01201,Corporate,East,Odisha,Bhubaneswar,P006,Running Shoes,Fashion,4,3299,0,1850,0,UPI,Delivered
+ORD10224,22-11-2025,C01005,Consumer,South,Karnataka,Coimbatore,P001,Wireless Mouse,Electronics,2,799,0,390,0,Net Banking,Delivered
+ORD10225,10-08-2025,C01200,Corporate,West,Gujarat,Surat,P007,Cotton T-Shirt,Fashion,3,699,0,310,0,UPI,Cancelled
+ORD10226,06-09-2025,C01364,Corporate,West,Gujarat,Mumbai,P001,Wireless Mouse,Electronics,1,799,0,390,60,Cash on Delivery,Delivered
+ORD10227,20-04-2025,C01162,Consumer,West,Maharashtra,Pune,P007,Cotton T-Shirt,Fashion,4,699,0,310,60,UPI,Delivered
+ORD10228,01-04-2025,C01235,Corporate,South,Telangana,Bengaluru,P009,Coffee Maker,Home & Kitchen,3,2799,0.15,1510,0,Credit Card,Delivered
+ORD10229,31-03-2025,C01101,Consumer,North,Punjab,Ludhiana,P009,Coffee Maker,Home & Kitchen,4,2799,0.05,1510,0,Cash on Delivery,Delivered
+ORD10230,14-07-2025,C01234,Consumer,East,Odisha,Guwahati,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.15,650,80,Cash on Delivery,Cancelled
+ORD10231,21-12-2025,C01036,Consumer,West,Rajasthan,Jaipur,P003,USB-C Hub,Electronics,4,1899,0.15,980,60,Credit Card,Delivered
+ORD10232,16-09-2025,C01083,Consumer,South,Telangana,Hyderabad,P006,Running Shoes,Fashion,1,3299,0.1,1850,60,UPI,Processing
+ORD10233,25-09-2025,C01079,Consumer,West,Gujarat,Surat,P002,Bluetooth Headphones,Electronics,4,2499,0,1320,60,UPI,Returned
+ORD10234,14-03-2025,C01266,Small Business,West,Gujarat,Mumbai,P009,Coffee Maker,Home & Kitchen,4,2799,0,1510,40,Debit Card,Processing
+ORD10235,24-02-2025,C01304,Consumer,North,Haryana,Chandigarh,P007,Cotton T-Shirt,Fashion,3,699,0.05,310,80,UPI,Delivered
+ORD10236,24-09-2025,C01016,Small Business,East,Bihar,Patna,P010,LED Desk Lamp,Home & Kitchen,3,1299,0.15,650,80,UPI,Cancelled
+ORD10237,28-06-2025,C01069,Consumer,North,Delhi,Ludhiana,P009,Coffee Maker,Home & Kitchen,2,2799,0.1,1510,60,Credit Card,Delivered
+ORD10238,09-04-2025,C01309,Consumer,West,Gujarat,Pune,P002,Bluetooth Headphones,Electronics,2,2499,0,1320,80,UPI,Delivered
+ORD10239,01-04-2025,C01178,Consumer,West,Rajasthan,Ahmedabad,P006,Running Shoes,Fashion,2,3299,0.15,1850,40,UPI,Delivered
+ORD10240,08-11-2025,C01044,Small Business,West,Rajasthan,Pune,P008,Water Bottle,Home & Kitchen,2,499,0,190,0,Debit Card,Delivered
+ORD10241,14-04-2025,C01285,Small Business,South,Telangana,Bengaluru,P011,Yoga Mat,Sports,3,999,0.15,430,40,Credit Card,Delivered
+ORD10242,03-02-2025,C01036,Corporate,West,Gujarat,Ahmedabad,P006,Running Shoes,Fashion,4,3299,0,1850,40,Credit Card,Processing
+ORD10243,23-06-2025,C01024,Consumer,North,Uttar Pradesh,Delhi,P004,Notebook Set,Office Supplies,1,299,0.2,110,0,Credit Card,Cancelled
+ORD10244,27-12-2025,C01397,Small Business,West,Gujarat,Mumbai,P002,Bluetooth Headphones,Electronics,4,2499,0.05,1320,60,UPI,Returned
+ORD10245,23-05-2025,C01440,Consumer,West,Maharashtra,Mumbai,P011,Yoga Mat,Sports,4,999,0,430,60,UPI,Delivered
+ORD10246,05-07-2025,C01228,Unknown,North,Haryana,Ludhiana,P005,Desk Organizer,Office Supplies,3,599,0.05,260,80,Credit Card,Delivered
+ORD10247,08-11-2025,C01097,Consumer,West,Rajasthan,Mumbai,P002,Bluetooth Headphones,Electronics,2,2499,0.15,1320,60,UPI,Delivered
+ORD10248,06-05-2025,C01408,Consumer,South,Telangana,Bengaluru,P006,Running Shoes,Fashion,1,3299,0.15,1850,80,Debit Card,Processing
+ORD10249,05-05-2025,C01234,Consumer,North,Haryana,Delhi,P006,Running Shoes,Fashion,1,3299,0.1,1850,40,Cash on Delivery,Delivered
+ORD10250,11-12-2025,C01152,Consumer,North,Haryana,Chandigarh,P001,Wireless Mouse,Electronics,1,799,0,390,40,UPI,Delivered
+ORD10251,21-05-2025,C01148,Consumer,West,Maharashtra,Pune,P006,Running Shoes,Fashion,2,3299,0,1850,40,Cash on Delivery,Cancelled
+ORD10252,19-10-2025,C01015,Corporate,West,Rajasthan,Jaipur,P010,LED Desk Lamp,Home & Kitchen,3,1299,0.05,650,100,Cash on Delivery,Delivered
+ORD10253,07-10-2025,C01139,Consumer,South,Telangana,Coimbatore,P002,Bluetooth Headphones,Electronics,4,2499,0.15,1320,60,UPI,Delivered
+ORD10254,02-09-2025,C01362,Small Business,North,Delhi,Chandigarh,P010,LED Desk Lamp,Home & Kitchen,4,1299,0.15,650,0,UPI,Delivered
+ORD10255,16-01-2025,C01120,Consumer,West,Maharashtra,Surat,P011,Yoga Mat,Sports,2,999,0.05,430,0,Cash on Delivery,Delivered
+ORD10256,28-09-2025,C01211,Consumer,West,Maharashtra,Mumbai,P004,Notebook Set,Office Supplies,3,299,0.05,110,0,UPI,Delivered
+ORD10257,31-05-2025,C01116,Corporate,South,Tamil Nadu,Coimbatore,P007,Cotton T-Shirt,Fashion,4,699,0.2,310,60,UPI,Delivered
+ORD10258,24-03-2025,C01143,Small Business,North,Haryana,Lucknow,P011,Yoga Mat,Sports,4,999,0.1,430,0,Credit Card,Delivered
+ORD10259,22-01-2025,C01368,Consumer,South,Karnataka,Chennai,P004,Notebook Set,Office Supplies,1,299,0,110,0,UPI,Cancelled
+ORD10260,05-04-2025,C01055,Corporate,East,Bihar,Patna,P008,Water Bottle,Home & Kitchen,1,499,0.05,190,60,UPI,Delivered
+ORD10261,31-12-2025,C01393,Small Business,West,Rajasthan,Mumbai,P009,Coffee Maker,Home & Kitchen,2,2799,0.05,1510,100,Cash on Delivery,Processing
+ORD10262,30-04-2025,C01332,Consumer,West,Gujarat,Ahmedabad,P002,Bluetooth Headphones,Electronics,2,2499,0.05,1320,100,UPI,Delivered
+ORD10263,25-01-2025,C01295,Corporate,North,Haryana,Jalandhar,P008,Water Bottle,Home & Kitchen,1,499,0.05,190,80,Debit Card,Cancelled
+ORD10264,07-11-2025,C01392,Consumer,North,Delhi,Lucknow,P012,Resistance Bands,Sports,2,449,0.05,170,0,UPI,Delivered
+ORD10265,21-05-2025,C01118,Consumer,North,Punjab,Chandigarh,P008,Water Bottle,Home & Kitchen,3,499,0.1,190,80,Net Banking,Delivered
+ORD10266,07-04-2025,C01056,Corporate,South,Telangana,Chennai,P007,Cotton T-Shirt,Fashion,4,699,0.1,310,0,Credit Card,Delivered
+ORD10267,27-12-2025,C01042,Consumer,West,Rajasthan,Jaipur,P007,Cotton T-Shirt,Fashion,1,699,0.1,310,0,Debit Card,Cancelled
+ORD10268,05-12-2025,C01266,Small Business,South,Telangana,Bengaluru,P007,Cotton T-Shirt,Fashion,3,699,0.15,310,0,Credit Card,Delivered
+ORD10269,11-11-2025,C01190,Consumer,South,Telangana,Hyderabad,P002,Bluetooth Headphones,Electronics,2,2499,0,1320,40,UPI,Cancelled
+ORD10270,31-01-2025,C01088,Corporate,South,Telangana,Hyderabad,P003,USB-C Hub,Electronics,1,1899,0.05,980,80,UPI,Delivered
+ORD10271,15-01-2025,C01020,Corporate,South,Telangana,Coimbatore,P009,Coffee Maker,Home & Kitchen,3,2799,0,1510,40,Credit Card,Delivered
+ORD10272,03-02-2025,C01253,Consumer,West,Gujarat,Jaipur,P010,LED Desk Lamp,Home & Kitchen,2,1299,0.1,650,100,Cash on Delivery,Delivered
+ORD10273,21-05-2025,C01159,Consumer,North,Punjab,Noida,P005,Desk Organizer,Office Supplies,4,599,0.05,260,100,Cash on Delivery,Delivered
+ORD10274,10-01-2025,C01132,Small Business,North,Haryana,Ludhiana,P006,Running Shoes,Fashion,2,3299,0,1850,40,UPI,Delivered
+ORD10275,01-07-2025,C01170,Consumer,South,Telangana,Chennai,P006,Running Shoes,Fashion,1,3299,0.15,1850,0,Net Banking,Delivered
+ORD10276,27-08-2025,C01314,Corporate,West,Maharashtra,Surat,P009,Coffee Maker,Home & Kitchen,1,2799,0,1510,40,Debit Card,Delivered
+ORD10277,11-11-2025,C01041,Consumer,East,Bihar,Guwahati,P012,Resistance Bands,Sports,1,449,0,170,80,Credit Card,Delivered
+ORD10278,20-11-2025,C01401,Consumer,South,Telangana,Unknown,P003,USB-C Hub,Electronics,2,1899,0.1,980,100,UPI,Delivered
+ORD10279,20-11-2025,C01309,Consumer,South,Karnataka,Chennai,P002,Bluetooth Headphones,Electronics,4,2499,0.05,1320,40,Credit Card,Delivered
+ORD10280,07-10-2025,C01019,Small Business,West,Maharashtra,Pune,P007,Cotton T-Shirt,Fashion,2,699,0.05,310,80,UPI,Delivered
+ORD10281,06-11-2025,C01068,Consumer,North,Haryana,Noida,P012,Resistance Bands,Sports,2,449,0,170,0,UPI,Delivered
+ORD10282,07-11-2025,C01380,Consumer,North,Haryana,Ludhiana,P012,Resistance Bands,Sports,3,449,0.15,170,60,Cash on Delivery,Delivered
+ORD10283,11-03-2025,C01250,Corporate,North,Delhi,Noida,P005,Desk Organizer,Office Supplies,2,599,0.1,260,60,Net Banking,Delivered
+ORD10284,30-09-2025,C01241,Corporate,West,Rajasthan,Surat,P011,Yoga Mat,Sports,2,999,0.05,430,100,Credit Card,Delivered
+ORD10285,27-06-2025,C01107,Consumer,North,Uttar Pradesh,Lucknow,P012,Resistance Bands,Sports,2,449,0.1,170,80,UPI,Delivered
+ORD10286,25-02-2025,C01048,Corporate,North,Punjab,Lucknow,P002,Bluetooth Headphones,Electronics,4,2499,0.1,1320,80,Debit Card,Returned
+ORD10287,20-09-2025,C01146,Small Business,South,Karnataka,Hyderabad,P011,Yoga Mat,Sports,2,999,0.1,430,0,Credit Card,Delivered
+ORD10288,01-07-2025,C01311,Consumer,East,Bihar,Guwahati,P008,Water Bottle,Home & Kitchen,1,499,0,190,60,UPI,Delivered
+ORD10289,01-08-2025,C01296,Corporate,South,Karnataka,Coimbatore,P011,Yoga Mat,Sports,2,999,0.1,430,80,Credit Card,Delivered
+ORD10290,08-02-2025,C01440,Corporate,North,Uttar Pradesh,Ludhiana,P008,Water Bottle,Home & Kitchen,2,499,0.1,190,0,Credit Card,Delivered
+ORD10291,25-09-2025,C01268,Consumer,South,Telangana,Chennai,P001,Wireless Mouse,Electronics,2,799,0.1,390,100,Debit Card,Delivered
+ORD10292,01-05-2025,C01170,Consumer,West,Maharashtra,Surat,P011,Yoga Mat,Sports,1,999,0,430,100,Credit Card,Delivered
+ORD10293,08-02-2025,C01368,Corporate,West,Rajasthan,Surat,P012,Resistance Bands,Sports,1,449,0.05,170,60,Debit Card,Processing
+ORD10294,12-03-2025,C01420,Consumer,West,Rajasthan,Surat,P002,Bluetooth Headphones,Electronics,1,2499,0.15,1320,60,UPI,Returned
+ORD10295,01-07-2025,C01308,Corporate,North,Delhi,Ludhiana,P009,Coffee Maker,Home & Kitchen,3,2799,0.2,1510,100,Cash on Delivery,Cancelled
+ORD10296,12-10-2025,C01308,Consumer,West,Gujarat,Pune,P001,Wireless Mouse,Electronics,3,799,0.05,390,0,UPI,Returned
+ORD10297,23-02-2025,C01247,Consumer,North,Haryana,Delhi,P005,Desk Organizer,Office Supplies,4,599,0,260,100,Debit Card,Cancelled
+ORD10298,18-12-2025,C01427,Corporate,North,Uttar Pradesh,Delhi,P005,Desk Organizer,Office Supplies,4,599,0.15,260,80,Debit Card,Delivered
+ORD10299,07-01-2025,C01264,Consumer,East,West Bengal,Kolkata,P007,Cotton T-Shirt,Fashion,4,699,0.15,310,100,Credit Card,Delivered
+ORD10300,31-10-2025,C01400,Small Business,West,Gujarat,Ahmedabad,P007,Cotton T-Shirt,Fashion,1,699,0.1,310,0,UPI,Delivered
+ORD10301,18-07-2025,C01290,Consumer,West,Gujarat,Jaipur,P007,Cotton T-Shirt,Fashion,1,699,0.2,310,100,UPI,Delivered
+ORD10302,25-10-2025,C01052,Consumer,North,Delhi,Noida,P001,Wireless Mouse,Electronics,3,799,0.1,390,80,Credit Card,Delivered
+ORD10303,06-02-2025,C01448,Consumer,South,Tamil Nadu,Coimbatore,P009,Coffee Maker,Home & Kitchen,1,2799,0,1510,60,Credit Card,Delivered
+ORD10304,20-10-2025,C01063,Consumer,South,Telangana,Chennai,P010,LED Desk Lamp,Home & Kitchen,4,1299,0,650,100,UPI,Delivered
+ORD10305,02-01-2025,C01151,Consumer,West,Maharashtra,Ahmedabad,P005,Desk Organizer,Office Supplies,4,599,0,260,100,Cash on Delivery,Delivered
+ORD10306,26-10-2025,C01224,Consumer,North,Punjab,Lucknow,P010,LED Desk Lamp,Home & Kitchen,2,1299,0.15,650,100,Cash on Delivery,Delivered
+ORD10307,01-09-2025,C01340,Consumer,West,Gujarat,Jaipur,P011,Yoga Mat,Sports,3,999,0,430,100,Debit Card,Delivered
+ORD10308,03-12-2025,C01141,Consumer,East,Odisha,Kolkata,P003,USB-C Hub,Electronics,4,1899,0.05,980,60,UPI,Cancelled
+ORD10309,28-10-2025,C01395,Unknown,East,Bihar,Guwahati,P007,Cotton T-Shirt,Fashion,2,699,0.2,310,100,Credit Card,Delivered
+ORD10310,22-01-2025,C01448,Consumer,West,Maharashtra,Surat,P007,Cotton T-Shirt,Fashion,2,699,0,310,100,Debit Card,Delivered
+ORD10311,06-06-2025,C01095,Consumer,West,Rajasthan,Jaipur,P003,USB-C Hub,Electronics,3,1899,0.15,980,100,Credit Card,Cancelled
+ORD10312,30-10-2025,C01416,Corporate,West,Rajasthan,Mumbai,P010,LED Desk Lamp,Home & Kitchen,4,1299,0.1,650,100,Cash on Delivery,Delivered
+ORD10313,25-10-2025,C01204,Consumer,South,Tamil Nadu,Hyderabad,P003,USB-C Hub,Electronics,1,1899,0.15,980,60,UPI,Returned
+ORD10314,30-11-2025,C01083,Corporate,West,Gujarat,Pune,P002,Bluetooth Headphones,Electronics,2,2499,0,1320,100,UPI,Delivered
+ORD10315,20-06-2025,C01202,Consumer,South,Karnataka,Hyderabad,P005,Desk Organizer,Office Supplies,3,599,0.05,260,40,Credit Card,Returned
+ORD10316,25-01-2025,C01263,Consumer,South,Telangana,Bengaluru,P007,Cotton T-Shirt,Fashion,2,699,0.15,310,60,UPI,Delivered
+ORD10317,29-03-2025,C01115,Small Business,South,Tamil Nadu,Chennai,P005,Desk Organizer,Office Supplies,1,599,0.1,260,0,Cash on Delivery,Cancelled
+ORD10318,20-10-2025,C01425,Small Business,North,Haryana,Lucknow,P011,Yoga Mat,Sports,4,999,0,430,80,Credit Card,Delivered
+ORD10319,24-10-2025,C01211,Consumer,South,Tamil Nadu,Bengaluru,P009,Coffee Maker,Home & Kitchen,1,2799,0.15,1510,60,Cash on Delivery,Delivered
+ORD10320,29-10-2025,C01433,Consumer,North,Punjab,Delhi,P008,Water Bottle,Home & Kitchen,1,499,0.15,190,100,UPI,Delivered
+ORD10321,06-07-2025,C01160,Consumer,South,Karnataka,Hyderabad,P007,Cotton T-Shirt,Fashion,2,699,0.05,310,100,UPI,Delivered
+ORD10322,25-11-2025,C01090,Consumer,East,Bihar,Bhubaneswar,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.05,650,40,Credit Card,Delivered
+ORD10323,13-07-2025,C01259,Corporate,South,Tamil Nadu,Bengaluru,P001,Wireless Mouse,Electronics,1,799,0,390,40,UPI,Returned
+ORD10324,10-10-2025,C01446,Consumer,North,Punjab,Jalandhar,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.05,650,80,Net Banking,Delivered
+ORD10325,18-11-2025,C01392,Corporate,South,Tamil Nadu,Hyderabad,P007,Cotton T-Shirt,Fashion,4,699,0.1,310,60,Cash on Delivery,Delivered
+ORD10326,10-01-2025,C01228,Corporate,West,Gujarat,Mumbai,P008,Water Bottle,Home & Kitchen,1,499,0.2,190,100,Cash on Delivery,Delivered
+ORD10327,19-10-2025,C01022,Consumer,East,Bihar,Bhubaneswar,P004,Notebook Set,Office Supplies,1,299,0.15,110,60,UPI,Delivered
+ORD10328,15-10-2025,C01100,Consumer,North,Haryana,Noida,P007,Cotton T-Shirt,Fashion,1,699,0.1,310,80,Debit Card,Delivered
+ORD10329,08-12-2025,C01377,Corporate,West,Maharashtra,Surat,P007,Cotton T-Shirt,Fashion,3,699,0,310,100,Credit Card,Delivered
+ORD10330,14-07-2025,C01152,Consumer,West,Rajasthan,Jaipur,P011,Yoga Mat,Sports,3,999,0.15,430,0,Credit Card,Delivered
+ORD10331,31-03-2025,C01329,Consumer,West,Maharashtra,Mumbai,P004,Notebook Set,Office Supplies,3,299,0,110,40,Debit Card,Delivered
+ORD10332,23-06-2025,C01345,Consumer,North,Delhi,Jalandhar,P011,Yoga Mat,Sports,3,999,0.05,430,100,UPI,Delivered
+ORD10333,20-01-2025,C01442,Consumer,East,West Bengal,Kolkata,P008,Water Bottle,Home & Kitchen,4,499,0,190,100,Debit Card,Delivered
+ORD10334,19-07-2025,C01342,Corporate,West,Rajasthan,Surat,P010,LED Desk Lamp,Home & Kitchen,2,1299,0.15,650,80,UPI,Delivered
+ORD10335,17-01-2025,C01195,Consumer,South,Telangana,Bengaluru,P008,Water Bottle,Home & Kitchen,2,499,0.05,190,40,UPI,Delivered
+ORD10336,20-09-2025,C01125,Corporate,South,Tamil Nadu,Chennai,P008,Water Bottle,Home & Kitchen,2,499,0.05,190,40,Debit Card,Cancelled
+ORD10337,30-08-2025,C01337,Consumer,West,Rajasthan,Ahmedabad,P006,Running Shoes,Fashion,1,3299,0.05,1850,40,UPI,Delivered
+ORD10338,04-11-2025,C01135,Consumer,North,Uttar Pradesh,Noida,P004,Notebook Set,Office Supplies,2,299,0.1,110,80,Credit Card,Delivered
+ORD10339,02-04-2025,C01098,Consumer,North,Haryana,Delhi,P006,Running Shoes,Fashion,4,3299,0.05,1850,60,UPI,Delivered
+ORD10340,23-04-2025,C01149,Consumer,West,Maharashtra,Ahmedabad,P001,Wireless Mouse,Electronics,2,799,0.1,390,100,UPI,Delivered
+ORD10341,23-02-2025,C01278,Small Business,East,Odisha,Kolkata,P003,USB-C Hub,Electronics,3,1899,0.1,980,40,UPI,Delivered
+ORD10342,15-02-2025,C01139,Small Business,West,Maharashtra,Ahmedabad,P012,Resistance Bands,Sports,2,449,0.2,170,40,Debit Card,Processing
+ORD10343,22-01-2025,C01256,Consumer,East,Bihar,Bhubaneswar,P008,Water Bottle,Home & Kitchen,2,499,0.1,190,0,Credit Card,Delivered
+ORD10344,04-04-2025,C01126,Small Business,North,Delhi,Delhi,P009,Coffee Maker,Home & Kitchen,4,2799,0,1510,0,UPI,Delivered
+ORD10345,22-01-2025,C01308,Consumer,South,Tamil Nadu,Hyderabad,P008,Water Bottle,Home & Kitchen,2,499,0.1,190,60,UPI,Delivered
+ORD10346,04-12-2025,C01333,Consumer,East,West Bengal,Guwahati,P008,Water Bottle,Home & Kitchen,3,499,0.05,190,40,UPI,Processing
+ORD10347,23-03-2025,C01076,Consumer,South,Karnataka,Chennai,P011,Yoga Mat,Sports,4,999,0.05,430,60,Cash on Delivery,Cancelled
+ORD10348,04-02-2025,C01211,Consumer,North,Uttar Pradesh,Ludhiana,P010,LED Desk Lamp,Home & Kitchen,4,1299,0,650,40,UPI,Delivered
+ORD10349,01-04-2025,C01359,Consumer,East,Odisha,Bhubaneswar,P004,Notebook Set,Office Supplies,1,299,0.2,110,0,Credit Card,Delivered
+ORD10350,27-02-2025,C01115,Corporate,West,Gujarat,Pune,P004,Notebook Set,Office Supplies,3,299,0,110,0,Cash on Delivery,Delivered
+ORD10351,27-10-2025,C01320,Small Business,South,Karnataka,Hyderabad,P005,Desk Organizer,Office Supplies,3,599,0.1,260,100,UPI,Delivered
+ORD10352,30-09-2025,C01434,Consumer,North,Delhi,Ludhiana,P004,Notebook Set,Office Supplies,1,299,0,110,80,Net Banking,Returned
+ORD10353,23-04-2025,C01254,Corporate,West,Maharashtra,Pune,P002,Bluetooth Headphones,Electronics,4,2499,0.05,1320,100,UPI,Returned
+ORD10354,20-06-2025,C01032,Corporate,South,Karnataka,Hyderabad,P012,Resistance Bands,Sports,1,449,0.1,170,60,UPI,Delivered
+ORD10355,02-10-2025,C01401,Corporate,West,Gujarat,Pune,P010,LED Desk Lamp,Home & Kitchen,2,1299,0.15,650,100,Cash on Delivery,Delivered
+ORD10356,09-06-2025,C01158,Consumer,West,Rajasthan,Mumbai,P009,Coffee Maker,Home & Kitchen,1,2799,0.05,1510,60,UPI,Delivered
+ORD10357,08-04-2025,C01272,Corporate,East,Bihar,Kolkata,P005,Desk Organizer,Office Supplies,1,599,0.05,260,40,UPI,Processing
+ORD10358,19-09-2025,C01136,Corporate,South,Karnataka,Coimbatore,P004,Notebook Set,Office Supplies,3,299,0,110,40,Cash on Delivery,Delivered
+ORD10359,13-06-2025,C01439,Corporate,South,Telangana,Coimbatore,P006,Running Shoes,Fashion,1,3299,0.05,1850,80,Cash on Delivery,Delivered
+ORD10360,10-01-2025,C01390,Consumer,South,Tamil Nadu,Bengaluru,P003,USB-C Hub,Electronics,4,1899,0.1,980,0,UPI,Delivered
+ORD10361,07-08-2025,C01111,Consumer,West,Maharashtra,Ahmedabad,P003,USB-C Hub,Electronics,1,1899,0.15,980,100,UPI,Delivered
+ORD10362,26-04-2025,C01032,Corporate,West,Rajasthan,Mumbai,P005,Desk Organizer,Office Supplies,1,599,0.2,260,100,Cash on Delivery,Delivered
+ORD10363,11-08-2025,C01121,Consumer,South,Karnataka,Hyderabad,P001,Wireless Mouse,Electronics,4,799,0,390,40,Net Banking,Delivered
+ORD10364,19-06-2025,C01360,Small Business,North,Uttar Pradesh,Ludhiana,P010,LED Desk Lamp,Home & Kitchen,2,1299,0.1,650,100,Net Banking,Processing
+ORD10365,19-06-2025,C01038,Consumer,North,Punjab,Ludhiana,P002,Bluetooth Headphones,Electronics,2,2499,0.05,1320,100,UPI,Processing
+ORD10366,17-04-2025,C01261,Corporate,South,Karnataka,Chennai,P012,Resistance Bands,Sports,3,449,0.1,170,0,Cash on Delivery,Delivered
+ORD10367,04-04-2025,C01296,Corporate,South,Karnataka,Bengaluru,P009,Coffee Maker,Home & Kitchen,3,2799,0.05,1510,80,UPI,Delivered
+ORD10368,02-12-2025,C01356,Consumer,North,Haryana,Noida,P009,Coffee Maker,Home & Kitchen,2,2799,0.05,1510,0,Credit Card,Delivered
+ORD10369,09-09-2025,C01193,Consumer,East,Odisha,Kolkata,P008,Water Bottle,Home & Kitchen,1,499,0.15,190,40,Net Banking,Returned
+ORD10370,27-01-2025,C01008,Consumer,North,Haryana,Chandigarh,P009,Coffee Maker,Home & Kitchen,4,2799,0.05,1510,100,UPI,Returned
+ORD10371,22-08-2025,C01321,Consumer,South,Tamil Nadu,Bengaluru,P005,Desk Organizer,Office Supplies,1,599,0.15,260,0,UPI,Delivered
+ORD10372,26-06-2025,C01384,Small Business,North,Punjab,Chandigarh,P008,Water Bottle,Home & Kitchen,2,499,0,190,40,Cash on Delivery,Processing
+ORD10373,22-02-2025,C01271,Consumer,South,Karnataka,Bengaluru,P012,Resistance Bands,Sports,1,449,0.1,170,60,Debit Card,Processing
+ORD10374,05-03-2025,C01216,Consumer,South,Telangana,Bengaluru,P001,Wireless Mouse,Electronics,3,799,0.2,390,100,UPI,Delivered
+ORD10375,05-07-2025,C01116,Consumer,East,West Bengal,Kolkata,P001,Wireless Mouse,Electronics,4,799,0.05,390,100,Debit Card,Cancelled
+ORD10376,30-07-2025,C01274,Consumer,North,Punjab,Chandigarh,P001,Wireless Mouse,Electronics,2,799,0,390,80,Debit Card,Delivered
+ORD10377,22-07-2025,C01070,Corporate,North,Haryana,Lucknow,P004,Notebook Set,Office Supplies,3,299,0.2,110,100,Debit Card,Cancelled
+ORD10378,01-02-2025,C01096,Consumer,West,Maharashtra,Jaipur,P012,Resistance Bands,Sports,1,449,0,170,40,Debit Card,Returned
+ORD10379,04-08-2025,C01337,Consumer,North,Uttar Pradesh,Ludhiana,P012,Resistance Bands,Sports,4,449,0.05,170,0,UPI,Returned
+ORD10380,16-04-2025,C01355,Corporate,South,Telangana,Chennai,P004,Notebook Set,Office Supplies,3,299,0,110,0,Debit Card,Delivered
+ORD10381,10-06-2025,C01234,Consumer,North,Punjab,Jalandhar,P003,USB-C Hub,Electronics,1,1899,0,980,60,UPI,Delivered
+ORD10382,29-08-2025,C01321,Consumer,West,Rajasthan,Mumbai,P012,Resistance Bands,Sports,4,449,0.1,170,0,Credit Card,Delivered
+ORD10383,20-10-2025,C01213,Consumer,East,Bihar,Patna,P004,Notebook Set,Office Supplies,2,299,0.2,110,100,UPI,Returned
+ORD10384,23-10-2025,C01088,Consumer,North,Punjab,Jalandhar,P006,Running Shoes,Fashion,2,3299,0.1,1850,80,UPI,Delivered
+ORD10385,04-05-2025,C01085,Small Business,North,Haryana,Jalandhar,P011,Yoga Mat,Sports,2,999,0.15,430,100,Credit Card,Delivered
+ORD10386,27-07-2025,C01081,Consumer,South,Tamil Nadu,Bengaluru,P012,Resistance Bands,Sports,3,449,0.15,170,40,UPI,Delivered
+ORD10387,13-01-2025,C01043,Corporate,North,Punjab,Delhi,P006,Running Shoes,Fashion,1,3299,0,1850,0,UPI,Delivered
+ORD10388,15-08-2025,C01246,Consumer,West,Gujarat,Mumbai,P006,Running Shoes,Fashion,3,3299,0.1,1850,100,Debit Card,Delivered
+ORD10389,24-06-2025,C01425,Consumer,North,Uttar Pradesh,Lucknow,P011,Yoga Mat,Sports,1,999,0.05,430,0,UPI,Delivered
+ORD10390,22-06-2025,C01053,Small Business,North,Uttar Pradesh,Delhi,P009,Coffee Maker,Home & Kitchen,3,2799,0,1510,60,Debit Card,Delivered
+ORD10391,24-01-2025,C01046,Consumer,South,Karnataka,Bengaluru,P006,Running Shoes,Fashion,4,3299,0,1850,100,Debit Card,Returned
+ORD10392,15-03-2025,C01042,Consumer,South,Telangana,Hyderabad,P006,Running Shoes,Fashion,4,3299,0.05,1850,40,Cash on Delivery,Delivered
+ORD10393,10-01-2025,C01166,Consumer,North,Delhi,Lucknow,P009,Coffee Maker,Home & Kitchen,2,2799,0.05,1510,100,Credit Card,Delivered
+ORD10394,17-05-2025,C01315,Corporate,South,Tamil Nadu,Coimbatore,P004,Notebook Set,Office Supplies,1,299,0,110,80,Credit Card,Delivered
+ORD10395,24-05-2025,C01053,Consumer,North,Punjab,Chandigarh,P004,Notebook Set,Office Supplies,3,299,0,110,40,Credit Card,Delivered
+ORD10396,05-03-2025,C01081,Consumer,South,Tamil Nadu,Coimbatore,P005,Desk Organizer,Office Supplies,3,599,0.05,260,60,UPI,Delivered
+ORD10397,11-09-2025,C01061,Small Business,South,Tamil Nadu,Bengaluru,P008,Water Bottle,Home & Kitchen,2,499,0.05,190,100,UPI,Delivered
+ORD10398,12-08-2025,C01237,Small Business,West,Gujarat,Mumbai,P011,Yoga Mat,Sports,1,999,0.15,430,40,Net Banking,Cancelled
+ORD10399,23-07-2025,C01309,Small Business,North,Delhi,Chandigarh,P008,Water Bottle,Home & Kitchen,3,499,0.1,190,0,UPI,Delivered
+ORD10400,26-08-2025,C01389,Consumer,East,Odisha,Bhubaneswar,P004,Notebook Set,Office Supplies,1,299,0.1,110,0,Debit Card,Delivered
+ORD10401,26-01-2025,C01236,Small Business,East,Odisha,Guwahati,P011,Yoga Mat,Sports,2,999,0.15,430,60,UPI,Delivered
+ORD10402,15-10-2025,C01244,Consumer,North,Delhi,Chandigarh,P007,Cotton T-Shirt,Fashion,3,699,0,310,40,UPI,Delivered
+ORD10403,15-10-2025,C01383,Consumer,North,Haryana,Delhi,P001,Wireless Mouse,Electronics,1,799,0.15,390,0,UPI,Delivered
+ORD10404,15-11-2025,C01193,Consumer,North,Uttar Pradesh,Ludhiana,P005,Desk Organizer,Office Supplies,4,599,0.15,260,60,Cash on Delivery,Delivered
+ORD10405,28-01-2025,C01148,Consumer,West,Gujarat,Ahmedabad,P009,Coffee Maker,Home & Kitchen,4,2799,0.05,1510,40,UPI,Delivered
+ORD10406,07-02-2025,C01010,Corporate,West,Rajasthan,Pune,P004,Notebook Set,Office Supplies,4,299,0.05,110,40,Net Banking,Delivered
+ORD10407,24-07-2025,C01016,Corporate,North,Haryana,Lucknow,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.2,650,0,UPI,Returned
+ORD10408,22-06-2025,C01174,Corporate,West,Maharashtra,Mumbai,P011,Yoga Mat,Sports,4,999,0,430,80,Debit Card,Delivered
+ORD10409,24-04-2025,C01198,Consumer,East,Bihar,Patna,P006,Running Shoes,Fashion,4,3299,0.05,1850,40,Credit Card,Returned
+ORD10410,05-03-2025,C01128,Corporate,East,Bihar,Kolkata,P007,Cotton T-Shirt,Fashion,4,699,0.1,310,100,Credit Card,Delivered
+ORD10411,01-10-2025,C01336,Consumer,South,Karnataka,Hyderabad,P003,USB-C Hub,Electronics,2,1899,0,980,100,Net Banking,Delivered
+ORD10412,28-07-2025,C01337,Consumer,North,Uttar Pradesh,Chandigarh,P001,Wireless Mouse,Electronics,4,799,0.1,390,100,Credit Card,Delivered
+ORD10413,01-01-2025,C01324,Consumer,South,Tamil Nadu,Coimbatore,P005,Desk Organizer,Office Supplies,4,599,0.1,260,80,UPI,Processing
+ORD10414,15-02-2025,C01201,Corporate,South,Telangana,Coimbatore,P009,Coffee Maker,Home & Kitchen,4,2799,0.2,1510,80,UPI,Delivered
+ORD10415,07-10-2025,C01391,Consumer,West,Rajasthan,Ahmedabad,P010,LED Desk Lamp,Home & Kitchen,3,1299,0,650,100,UPI,Delivered
+ORD10416,20-12-2025,C01441,Consumer,East,West Bengal,Kolkata,P006,Running Shoes,Fashion,2,3299,0,1850,0,Debit Card,Returned
+ORD10417,25-03-2025,C01070,Small Business,South,Telangana,Hyderabad,P008,Water Bottle,Home & Kitchen,4,499,0.05,190,60,UPI,Delivered
+ORD10418,03-06-2025,C01073,Small Business,West,Maharashtra,Ahmedabad,P011,Yoga Mat,Sports,2,999,0.2,430,100,Credit Card,Delivered
+ORD10419,09-07-2025,C01360,Small Business,West,Gujarat,Jaipur,P002,Bluetooth Headphones,Electronics,1,2499,0.05,1320,60,Debit Card,Delivered
+ORD10420,21-11-2025,C01145,Small Business,East,Odisha,Kolkata,P007,Cotton T-Shirt,Fashion,1,699,0.2,310,60,Net Banking,Delivered
+ORD10421,06-10-2025,C01139,Consumer,North,Delhi,Chandigarh,P003,USB-C Hub,Electronics,1,1899,0.05,980,0,UPI,Delivered
+ORD10422,17-01-2025,C01282,Corporate,North,Haryana,Chandigarh,P010,LED Desk Lamp,Home & Kitchen,4,1299,0.15,650,100,Net Banking,Delivered
+ORD10423,26-06-2025,C01132,Consumer,South,Karnataka,Coimbatore,P002,Bluetooth Headphones,Electronics,2,2499,0.15,1320,60,UPI,Processing
+ORD10424,29-09-2025,C01108,Consumer,East,Bihar,Patna,P002,Bluetooth Headphones,Electronics,4,2499,0.2,1320,0,Credit Card,Delivered
+ORD10425,08-12-2025,C01065,Consumer,North,Haryana,Ludhiana,P006,Running Shoes,Fashion,3,3299,0,1850,40,UPI,Delivered
+ORD10426,01-12-2025,C01199,Consumer,East,Bihar,Guwahati,P008,Water Bottle,Home & Kitchen,3,499,0.1,190,40,Cash on Delivery,Delivered
+ORD10427,12-04-2025,C01376,Consumer,West,Rajasthan,Surat,P003,USB-C Hub,Electronics,1,1899,0.1,980,40,Debit Card,Delivered
+ORD10428,03-10-2025,C01349,Consumer,North,Haryana,Ludhiana,P009,Coffee Maker,Home & Kitchen,4,2799,0.1,1510,0,Net Banking,Delivered
+ORD10429,21-10-2025,C01125,Corporate,West,Gujarat,Mumbai,P004,Notebook Set,Office Supplies,3,299,0,110,60,Debit Card,Delivered
+ORD10430,10-04-2025,C01344,Unknown,West,Maharashtra,Surat,P001,Wireless Mouse,Electronics,1,799,0.15,390,40,UPI,Delivered
+ORD10431,31-01-2025,C01188,Consumer,North,Punjab,Ludhiana,P011,Yoga Mat,Sports,4,999,0.15,430,100,Cash on Delivery,Delivered
+ORD10432,02-04-2025,C01151,Consumer,North,Punjab,Jalandhar,P011,Yoga Mat,Sports,2,999,0,430,60,UPI,Delivered
+ORD10433,19-04-2025,C01356,Consumer,West,Rajasthan,Ahmedabad,P009,Coffee Maker,Home & Kitchen,4,2799,0.15,1510,40,UPI,Delivered
+ORD10434,28-12-2025,C01041,Consumer,North,Punjab,Delhi,P004,Notebook Set,Office Supplies,2,299,0.05,110,40,Cash on Delivery,Delivered
+ORD10435,20-05-2025,C01271,Consumer,North,Punjab,Noida,P005,Desk Organizer,Office Supplies,1,599,0,260,100,UPI,Delivered
+ORD10436,15-01-2025,C01040,Consumer,North,Punjab,Lucknow,P006,Running Shoes,Fashion,2,3299,0.15,1850,80,UPI,Delivered
+ORD10437,01-05-2025,C01198,Small Business,South,Karnataka,Coimbatore,P008,Water Bottle,Home & Kitchen,4,499,0.1,190,100,Debit Card,Returned
+ORD10438,20-05-2025,C01365,Consumer,East,Odisha,Kolkata,P012,Resistance Bands,Sports,3,449,0.15,170,80,Credit Card,Returned
+ORD10439,07-06-2025,C01360,Consumer,South,Tamil Nadu,Hyderabad,P002,Bluetooth Headphones,Electronics,4,2499,0.2,1320,0,Cash on Delivery,Cancelled
+ORD10440,29-08-2025,C01329,Consumer,West,Rajasthan,Ahmedabad,P010,LED Desk Lamp,Home & Kitchen,3,1299,0,650,80,Net Banking,Delivered
+ORD10441,19-03-2025,C01386,Consumer,North,Punjab,Noida,P008,Water Bottle,Home & Kitchen,1,499,0.1,190,40,Net Banking,Delivered
+ORD10442,10-11-2025,C01341,Corporate,North,Haryana,Delhi,P004,Notebook Set,Office Supplies,1,299,0.1,110,60,UPI,Delivered
+ORD10443,12-04-2025,C01075,Consumer,East,Bihar,Kolkata,P004,Notebook Set,Office Supplies,1,299,0.2,110,40,UPI,Returned
+ORD10444,23-03-2025,C01132,Small Business,West,Gujarat,Pune,P003,USB-C Hub,Electronics,2,1899,0.1,980,100,Debit Card,Returned
+ORD10445,17-10-2025,C01318,Corporate,West,Maharashtra,Surat,P006,Running Shoes,Fashion,2,3299,0,1850,80,Net Banking,Cancelled
+ORD10446,11-05-2025,C01088,Consumer,North,Uttar Pradesh,Lucknow,P002,Bluetooth Headphones,Electronics,3,2499,0.15,1320,40,Debit Card,Delivered
+ORD10447,29-04-2025,C01070,Corporate,North,Delhi,Delhi,P009,Coffee Maker,Home & Kitchen,4,2799,0.1,1510,60,Credit Card,Delivered
+ORD10448,10-04-2025,C01228,Consumer,North,Punjab,Jalandhar,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.05,650,0,Debit Card,Delivered
+ORD10449,08-12-2025,C01256,Consumer,South,Karnataka,Bengaluru,P008,Water Bottle,Home & Kitchen,4,499,0,190,80,Credit Card,Delivered
+ORD10450,23-02-2025,C01285,Corporate,North,Uttar Pradesh,Jalandhar,P006,Running Shoes,Fashion,3,3299,0.15,1850,60,UPI,Delivered
+ORD10451,18-07-2025,C01148,Corporate,North,Delhi,Chandigarh,P005,Desk Organizer,Office Supplies,1,599,0.2,260,60,Credit Card,Delivered
+ORD10452,29-01-2025,C01444,Corporate,West,Maharashtra,Ahmedabad,P008,Water Bottle,Home & Kitchen,2,499,0.1,190,40,Debit Card,Delivered
+ORD10453,27-08-2025,C01432,Corporate,South,Tamil Nadu,Hyderabad,P007,Cotton T-Shirt,Fashion,1,699,0.1,310,60,UPI,Delivered
+ORD10454,09-12-2025,C01200,Consumer,North,Delhi,Chandigarh,P003,USB-C Hub,Electronics,2,1899,0.05,980,100,Credit Card,Delivered
+ORD10455,30-01-2025,C01013,Consumer,West,Maharashtra,Surat,P006,Running Shoes,Fashion,4,3299,0.1,1850,60,Credit Card,Delivered
+ORD10456,02-09-2025,C01380,Consumer,South,Karnataka,Coimbatore,P004,Notebook Set,Office Supplies,2,299,0.05,110,0,Cash on Delivery,Delivered
+ORD10457,01-01-2025,C01009,Corporate,East,Bihar,Guwahati,P003,USB-C Hub,Electronics,1,1899,0.05,980,60,Credit Card,Processing
+ORD10458,31-07-2025,C01374,Consumer,North,Uttar Pradesh,Delhi,P009,Coffee Maker,Home & Kitchen,4,2799,0.15,1510,0,Debit Card,Delivered
+ORD10459,10-07-2025,C01280,Consumer,East,Odisha,Kolkata,P009,Coffee Maker,Home & Kitchen,4,2799,0.05,1510,60,UPI,Returned
+ORD10460,27-03-2025,C01228,Corporate,South,Telangana,Chennai,P003,USB-C Hub,Electronics,3,1899,0.05,980,100,Credit Card,Returned
+ORD10461,06-07-2025,C01390,Consumer,West,Maharashtra,Pune,P002,Bluetooth Headphones,Electronics,4,2499,0.05,1320,60,Credit Card,Delivered
+ORD10462,28-06-2025,C01079,Small Business,West,Gujarat,Mumbai,P007,Cotton T-Shirt,Fashion,1,699,0.15,310,40,Credit Card,Delivered
+ORD10463,30-10-2025,C01410,Consumer,North,Punjab,Delhi,P009,Coffee Maker,Home & Kitchen,1,2799,0.1,1510,80,Credit Card,Delivered
+ORD10464,16-04-2025,C01360,Consumer,West,Maharashtra,Surat,P001,Wireless Mouse,Electronics,3,799,0.05,390,0,UPI,Delivered
+ORD10465,06-03-2025,C01095,Small Business,East,Odisha,Patna,P010,LED Desk Lamp,Home & Kitchen,2,1299,0,650,0,Cash on Delivery,Processing
+ORD10466,10-02-2025,C01091,Small Business,South,Telangana,Hyderabad,P006,Running Shoes,Fashion,1,3299,0.1,1850,0,Credit Card,Delivered
+ORD10467,17-02-2025,C01124,Consumer,South,Tamil Nadu,Chennai,P007,Cotton T-Shirt,Fashion,4,699,0.05,310,80,Credit Card,Delivered
+ORD10468,29-07-2025,C01323,Consumer,East,West Bengal,Bhubaneswar,P002,Bluetooth Headphones,Electronics,1,2499,0.1,1320,40,UPI,Delivered
+ORD10469,30-06-2025,C01040,Consumer,South,Karnataka,Bengaluru,P009,Coffee Maker,Home & Kitchen,2,2799,0.05,1510,0,UPI,Delivered
+ORD10470,24-01-2025,C01397,Consumer,West,Rajasthan,Jaipur,P005,Desk Organizer,Office Supplies,4,599,0.2,260,0,UPI,Delivered
+ORD10471,06-01-2025,C01204,Consumer,North,Delhi,Noida,P003,USB-C Hub,Electronics,4,1899,0.05,980,40,Net Banking,Delivered
+ORD10472,26-07-2025,C01359,Consumer,West,Maharashtra,Pune,P005,Desk Organizer,Office Supplies,1,599,0.05,260,80,UPI,Delivered
+ORD10473,06-12-2025,C01255,Consumer,North,Uttar Pradesh,Chandigarh,P003,USB-C Hub,Electronics,2,1899,0.1,980,100,Debit Card,Delivered
+ORD10474,01-06-2025,C01330,Small Business,North,Uttar Pradesh,Chandigarh,P002,Bluetooth Headphones,Electronics,2,2499,0.15,1320,80,Debit Card,Delivered
+ORD10475,27-11-2025,C01160,Consumer,West,Rajasthan,Mumbai,P008,Water Bottle,Home & Kitchen,1,499,0.1,190,0,UPI,Returned
+ORD10476,16-01-2025,C01233,Consumer,West,Rajasthan,Jaipur,P005,Desk Organizer,Office Supplies,4,599,0.05,260,100,Credit Card,Delivered
+ORD10477,30-03-2025,C01166,Small Business,North,Punjab,Noida,P008,Water Bottle,Home & Kitchen,2,499,0.1,190,0,Credit Card,Returned
+ORD10478,09-03-2025,C01054,Corporate,East,Bihar,Patna,P007,Cotton T-Shirt,Fashion,2,699,0.2,310,100,Debit Card,Delivered
+ORD10479,02-08-2025,C01356,Corporate,North,Uttar Pradesh,Lucknow,P006,Running Shoes,Fashion,1,3299,0.05,1850,100,Credit Card,Delivered
+ORD10480,31-12-2025,C01367,Corporate,West,Gujarat,Ahmedabad,P003,USB-C Hub,Electronics,1,1899,0,980,60,UPI,Delivered
+ORD10481,15-05-2025,C01329,Consumer,North,Uttar Pradesh,Lucknow,P003,USB-C Hub,Electronics,2,1899,0.05,980,40,Debit Card,Delivered
+ORD10482,24-06-2025,C01259,Consumer,North,Uttar Pradesh,Jalandhar,P007,Cotton T-Shirt,Fashion,1,699,0.15,310,40,UPI,Delivered
+ORD10483,15-08-2025,C01408,Corporate,South,Tamil Nadu,Hyderabad,P002,Bluetooth Headphones,Electronics,3,2499,0.05,1320,60,Cash on Delivery,Delivered
+ORD10484,19-01-2025,C01221,Consumer,South,Tamil Nadu,Hyderabad,P004,Notebook Set,Office Supplies,3,299,0.15,110,100,Net Banking,Delivered
+ORD10485,08-10-2025,C01266,Consumer,North,Delhi,Chandigarh,P005,Desk Organizer,Office Supplies,4,599,0.15,260,80,Net Banking,Cancelled
+ORD10486,04-06-2025,C01019,Consumer,West,Gujarat,Ahmedabad,P012,Resistance Bands,Sports,4,449,0,170,80,Cash on Delivery,Delivered
+ORD10487,17-08-2025,C01230,Consumer,West,Maharashtra,Ahmedabad,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.1,650,0,Debit Card,Returned
+ORD10488,01-01-2025,C01024,Consumer,West,Gujarat,Ahmedabad,P011,Yoga Mat,Sports,3,999,0,430,40,UPI,Delivered
+ORD10489,08-06-2025,C01113,Consumer,West,Gujarat,Ahmedabad,P010,LED Desk Lamp,Home & Kitchen,4,1299,0.1,650,80,UPI,Cancelled
+ORD10490,05-09-2025,C01300,Consumer,North,Delhi,Delhi,P007,Cotton T-Shirt,Fashion,2,699,0,310,100,Credit Card,Delivered
+ORD10491,01-04-2025,C01182,Consumer,North,Uttar Pradesh,Lucknow,P001,Wireless Mouse,Electronics,4,799,0.1,390,40,Cash on Delivery,Delivered
+ORD10492,16-02-2025,C01251,Corporate,South,Telangana,Hyderabad,P009,Coffee Maker,Home & Kitchen,3,2799,0.1,1510,100,Debit Card,Delivered
+ORD10493,13-09-2025,C01414,Consumer,West,Rajasthan,Mumbai,P011,Yoga Mat,Sports,2,999,0.15,430,0,Credit Card,Delivered
+ORD10494,30-12-2025,C01406,Consumer,South,Karnataka,Coimbatore,P001,Wireless Mouse,Electronics,3,799,0.15,390,0,Cash on Delivery,Delivered
+ORD10495,07-02-2025,C01363,Consumer,North,Punjab,Noida,P011,Yoga Mat,Sports,1,999,0,430,100,UPI,Delivered
+ORD10496,29-09-2025,C01108,Consumer,West,Gujarat,Pune,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.1,650,0,Credit Card,Delivered
+ORD10497,05-09-2025,C01440,Consumer,North,Haryana,Jalandhar,P001,Wireless Mouse,Electronics,1,799,0.1,390,80,UPI,Delivered
+ORD10498,18-09-2025,C01434,Consumer,East,Bihar,Bhubaneswar,P005,Desk Organizer,Office Supplies,3,599,0,260,100,UPI,Delivered
+ORD10499,10-10-2025,C01078,Small Business,North,Haryana,Delhi,P005,Desk Organizer,Office Supplies,3,599,0.05,260,80,Net Banking,Returned
+ORD10500,18-06-2025,C01190,Small Business,West,Maharashtra,Pune,P008,Water Bottle,Home & Kitchen,3,499,0.1,190,0,UPI,Returned
+ORD10501,05-05-2025,C01085,Corporate,North,Delhi,Jalandhar,P004,Notebook Set,Office Supplies,1,299,0.1,110,100,Credit Card,Processing
+ORD10502,31-07-2025,C01196,Corporate,North,Haryana,Lucknow,P001,Wireless Mouse,Electronics,4,799,0.15,390,80,Credit Card,Delivered
+ORD10503,25-10-2025,C01341,Consumer,South,Karnataka,Coimbatore,P006,Running Shoes,Fashion,1,3299,0.2,1850,80,UPI,Delivered
+ORD10504,09-12-2025,C01265,Consumer,West,Rajasthan,Surat,P011,Yoga Mat,Sports,4,999,0.05,430,40,Debit Card,Delivered
+ORD10505,24-11-2025,C01410,Small Business,North,Uttar Pradesh,Unknown,P001,Wireless Mouse,Electronics,4,799,0,390,0,UPI,Delivered
+ORD10506,09-07-2025,C01094,Consumer,South,Tamil Nadu,Coimbatore,P002,Bluetooth Headphones,Electronics,4,2499,0.05,1320,60,Debit Card,Delivered
+ORD10507,18-09-2025,C01158,Consumer,East,Bihar,Bhubaneswar,P004,Notebook Set,Office Supplies,2,299,0,110,0,Cash on Delivery,Delivered
+ORD10508,18-11-2025,C01353,Consumer,West,Rajasthan,Ahmedabad,P005,Desk Organizer,Office Supplies,4,599,0.05,260,80,Cash on Delivery,Returned
+ORD10509,08-11-2025,C01371,Consumer,West,Rajasthan,Mumbai,P001,Wireless Mouse,Electronics,3,799,0.1,390,100,Credit Card,Delivered
+ORD10510,18-05-2025,C01424,Small Business,South,Karnataka,Chennai,P003,USB-C Hub,Electronics,4,1899,0.15,980,0,Credit Card,Returned
+ORD10511,26-01-2025,C01012,Corporate,North,Uttar Pradesh,Jalandhar,P009,Coffee Maker,Home & Kitchen,4,2799,0.1,1510,0,Credit Card,Delivered
+ORD10512,06-05-2025,C01205,Consumer,South,Telangana,Chennai,P002,Bluetooth Headphones,Electronics,4,2499,0.15,1320,100,UPI,Delivered
+ORD10513,28-08-2025,C01402,Small Business,North,Delhi,Ludhiana,P009,Coffee Maker,Home & Kitchen,2,2799,0.1,1510,80,Debit Card,Delivered
+ORD10514,06-12-2025,C01448,Consumer,West,Rajasthan,Pune,P006,Running Shoes,Fashion,3,3299,0.2,1850,60,Credit Card,Delivered
+ORD10515,07-06-2025,C01054,Consumer,West,Rajasthan,Ahmedabad,P009,Coffee Maker,Home & Kitchen,4,2799,0.1,1510,40,Debit Card,Delivered
+ORD10516,24-03-2025,C01350,Consumer,East,West Bengal,Kolkata,P003,USB-C Hub,Electronics,1,1899,0.1,980,60,Net Banking,Cancelled
+ORD10517,21-04-2025,C01325,Consumer,North,Punjab,Noida,P007,Cotton T-Shirt,Fashion,4,699,0.1,310,40,Debit Card,Delivered
+ORD10518,12-08-2025,C01151,Corporate,West,Maharashtra,Jaipur,P007,Cotton T-Shirt,Fashion,1,699,0.15,310,80,Debit Card,Delivered
+ORD10519,10-04-2025,C01268,Consumer,West,Gujarat,Surat,P008,Water Bottle,Home & Kitchen,4,499,0.15,190,80,UPI,Delivered
+ORD10520,24-03-2025,C01424,Consumer,South,Telangana,Coimbatore,P002,Bluetooth Headphones,Electronics,1,2499,0.05,1320,0,UPI,Delivered
+ORD10521,22-04-2025,C01277,Consumer,North,Haryana,Chandigarh,P004,Notebook Set,Office Supplies,3,299,0,110,60,UPI,Delivered
+ORD10522,17-12-2025,C01361,Consumer,North,Uttar Pradesh,Noida,P003,USB-C Hub,Electronics,2,1899,0.15,980,60,Credit Card,Returned
+ORD10523,28-03-2025,C01136,Consumer,West,Maharashtra,Surat,P005,Desk Organizer,Office Supplies,2,599,0,260,80,UPI,Delivered
+ORD10524,30-06-2025,C01331,Corporate,West,Maharashtra,Ahmedabad,P011,Yoga Mat,Sports,2,999,0.1,430,100,Debit Card,Delivered
+ORD10525,12-07-2025,C01068,Consumer,West,Rajasthan,Surat,P004,Notebook Set,Office Supplies,3,299,0.1,110,80,Credit Card,Delivered
+ORD10526,01-09-2025,C01268,Corporate,East,West Bengal,Guwahati,P006,Running Shoes,Fashion,1,3299,0,1850,100,UPI,Cancelled
+ORD10527,12-04-2025,C01019,Corporate,South,Tamil Nadu,Hyderabad,P012,Resistance Bands,Sports,1,449,0.05,170,100,Net Banking,Processing
+ORD10528,19-11-2025,C01321,Small Business,West,Maharashtra,Jaipur,P003,USB-C Hub,Electronics,3,1899,0.15,980,40,Net Banking,Delivered
+ORD10529,16-04-2025,C01237,Small Business,West,Rajasthan,Mumbai,P010,LED Desk Lamp,Home & Kitchen,4,1299,0.15,650,0,UPI,Delivered
+ORD10530,21-03-2025,C01201,Consumer,West,Maharashtra,Jaipur,P004,Notebook Set,Office Supplies,4,299,0.15,110,80,Credit Card,Delivered
+ORD10531,26-05-2025,C01085,Consumer,West,Rajasthan,Ahmedabad,P006,Running Shoes,Fashion,4,3299,0.15,1850,80,Net Banking,Delivered
+ORD10532,25-03-2025,C01390,Corporate,North,Haryana,Lucknow,P007,Cotton T-Shirt,Fashion,2,699,0.05,310,40,UPI,Delivered
+ORD10533,10-10-2025,C01331,Corporate,East,Odisha,Bhubaneswar,P012,Resistance Bands,Sports,2,449,0.1,170,100,Credit Card,Delivered
+ORD10534,12-08-2025,C01226,Consumer,West,Gujarat,Mumbai,P003,USB-C Hub,Electronics,3,1899,0.05,980,80,Net Banking,Delivered
+ORD10535,14-05-2025,C01014,Consumer,North,Punjab,Chandigarh,P002,Bluetooth Headphones,Electronics,1,2499,0.2,1320,60,Cash on Delivery,Delivered
+ORD10536,18-06-2025,C01215,Consumer,South,Telangana,Chennai,P004,Notebook Set,Office Supplies,2,299,0,110,80,UPI,Delivered
+ORD10537,08-10-2025,C01012,Small Business,South,Telangana,Bengaluru,P011,Yoga Mat,Sports,2,999,0.1,430,0,Net Banking,Delivered
+ORD10538,25-12-2025,C01286,Consumer,South,Tamil Nadu,Hyderabad,P004,Notebook Set,Office Supplies,4,299,0,110,40,Net Banking,Delivered
+ORD10539,13-05-2025,C01086,Consumer,East,Odisha,Patna,P009,Coffee Maker,Home & Kitchen,4,2799,0.15,1510,60,Debit Card,Returned
+ORD10540,29-09-2025,C01244,Consumer,East,Odisha,Patna,P001,Wireless Mouse,Electronics,4,799,0.1,390,100,Debit Card,Cancelled
+ORD10541,27-03-2025,C01329,Consumer,West,Maharashtra,Surat,P011,Yoga Mat,Sports,4,999,0,430,100,UPI,Delivered
+ORD10542,15-06-2025,C01290,Corporate,West,Rajasthan,Pune,P006,Running Shoes,Fashion,3,3299,0.15,1850,80,UPI,Returned
+ORD10543,21-03-2025,C01438,Consumer,North,Punjab,Noida,P011,Yoga Mat,Sports,1,999,0.15,430,80,UPI,Delivered
+ORD10544,23-06-2025,C01290,Consumer,North,Delhi,Delhi,P006,Running Shoes,Fashion,3,3299,0.05,1850,100,Debit Card,Cancelled
+ORD10545,09-02-2025,C01383,Consumer,South,Karnataka,Chennai,P007,Cotton T-Shirt,Fashion,2,699,0.05,310,40,Credit Card,Delivered
+ORD10546,14-09-2025,C01384,Corporate,North,Haryana,Ludhiana,P004,Notebook Set,Office Supplies,3,299,0,110,0,UPI,Delivered
+ORD10547,01-01-2025,C01018,Small Business,West,Rajasthan,Surat,P002,Bluetooth Headphones,Electronics,2,2499,0.05,1320,0,UPI,Delivered
+ORD10548,20-07-2025,C01307,Consumer,East,West Bengal,Guwahati,P003,USB-C Hub,Electronics,4,1899,0,980,100,Cash on Delivery,Delivered
+ORD10549,29-07-2025,C01309,Consumer,North,Punjab,Jalandhar,P012,Resistance Bands,Sports,2,449,0.15,170,60,Credit Card,Returned
+ORD10550,23-05-2025,C01309,Consumer,West,Maharashtra,Surat,P007,Cotton T-Shirt,Fashion,4,699,0.05,310,0,UPI,Delivered
+ORD10551,21-02-2025,C01060,Small Business,North,Delhi,Lucknow,P009,Coffee Maker,Home & Kitchen,2,2799,0,1510,100,Net Banking,Delivered
+ORD10552,01-05-2025,C01127,Small Business,East,Bihar,Guwahati,P001,Wireless Mouse,Electronics,2,799,0.05,390,80,Credit Card,Delivered
+ORD10553,23-09-2025,C01180,Consumer,East,West Bengal,Patna,P006,Running Shoes,Fashion,2,3299,0.1,1850,40,Net Banking,Processing
+ORD10554,06-10-2025,C01117,Consumer,West,Maharashtra,Surat,P007,Cotton T-Shirt,Fashion,2,699,0.05,310,0,Credit Card,Delivered
+ORD10555,07-05-2025,C01111,Small Business,South,Tamil Nadu,Hyderabad,P001,Wireless Mouse,Electronics,2,799,0.1,390,0,UPI,Delivered
+ORD10556,07-05-2025,C01084,Consumer,West,Gujarat,Surat,P003,USB-C Hub,Electronics,1,1899,0.05,980,80,UPI,Delivered
+ORD10557,21-10-2025,C01273,Consumer,North,Haryana,Lucknow,P009,Coffee Maker,Home & Kitchen,1,2799,0.05,1510,0,UPI,Cancelled
+ORD10558,03-10-2025,C01157,Corporate,South,Karnataka,Hyderabad,P005,Desk Organizer,Office Supplies,3,599,0,260,40,UPI,Delivered
+ORD10559,15-04-2025,C01017,Consumer,North,Haryana,Lucknow,P005,Desk Organizer,Office Supplies,1,599,0.05,260,100,UPI,Delivered
+ORD10560,13-03-2025,C01096,Consumer,West,Gujarat,Jaipur,P002,Bluetooth Headphones,Electronics,2,2499,0.15,1320,100,UPI,Cancelled
+ORD10561,03-07-2025,C01415,Consumer,West,Rajasthan,Pune,P004,Notebook Set,Office Supplies,2,299,0.1,110,60,Credit Card,Delivered
+ORD10562,17-01-2025,C01292,Consumer,South,Karnataka,Coimbatore,P008,Water Bottle,Home & Kitchen,3,499,0.05,190,0,UPI,Delivered
+ORD10563,30-01-2025,C01295,Small Business,North,Uttar Pradesh,Lucknow,P006,Running Shoes,Fashion,4,3299,0.05,1850,40,Cash on Delivery,Cancelled
+ORD10564,17-09-2025,C01062,Consumer,West,Rajasthan,Surat,P008,Water Bottle,Home & Kitchen,3,499,0,190,0,UPI,Processing
+ORD10565,26-04-2025,C01085,Corporate,North,Delhi,Noida,P007,Cotton T-Shirt,Fashion,4,699,0.05,310,60,UPI,Delivered
+ORD10566,22-06-2025,C01036,Consumer,West,Gujarat,Ahmedabad,P006,Running Shoes,Fashion,4,3299,0.1,1850,60,Credit Card,Delivered
+ORD10567,06-09-2025,C01424,Consumer,West,Maharashtra,Pune,P003,USB-C Hub,Electronics,2,1899,0.05,980,80,Credit Card,Delivered
+ORD10568,14-06-2025,C01170,Consumer,South,Telangana,Chennai,P007,Cotton T-Shirt,Fashion,2,699,0.1,310,60,UPI,Delivered
+ORD10569,15-10-2025,C01268,Corporate,East,Bihar,Bhubaneswar,P011,Yoga Mat,Sports,1,999,0.05,430,0,Net Banking,Delivered
+ORD10570,26-10-2025,C01007,Consumer,North,Uttar Pradesh,Delhi,P004,Notebook Set,Office Supplies,1,299,0,110,40,Credit Card,Delivered
+ORD10571,21-04-2025,C01296,Corporate,North,Punjab,Ludhiana,P001,Wireless Mouse,Electronics,1,799,0,390,40,Net Banking,Delivered
+ORD10572,17-02-2025,C01310,Consumer,North,Delhi,Delhi,P009,Coffee Maker,Home & Kitchen,4,2799,0.05,1510,40,Credit Card,Cancelled
+ORD10573,10-04-2025,C01298,Consumer,South,Tamil Nadu,Bengaluru,P004,Notebook Set,Office Supplies,4,299,0,110,40,Debit Card,Delivered
+ORD10574,10-07-2025,C01319,Consumer,North,Delhi,Noida,P006,Running Shoes,Fashion,3,3299,0.1,1850,40,Debit Card,Delivered
+ORD10575,13-05-2025,C01269,Consumer,North,Delhi,Lucknow,P011,Yoga Mat,Sports,4,999,0.1,430,0,UPI,Delivered
+ORD10576,22-08-2025,C01447,Consumer,West,Maharashtra,Ahmedabad,P011,Yoga Mat,Sports,4,999,0,430,40,Debit Card,Delivered
+ORD10577,22-03-2025,C01400,Consumer,West,Gujarat,Pune,P001,Wireless Mouse,Electronics,3,799,0.15,390,100,Net Banking,Delivered
+ORD10578,05-05-2025,C01113,Consumer,West,Rajasthan,Jaipur,P003,USB-C Hub,Electronics,4,1899,0,980,0,Credit Card,Delivered
+ORD10579,10-12-2025,C01367,Corporate,West,Gujarat,Surat,P011,Yoga Mat,Sports,1,999,0.1,430,0,Credit Card,Delivered
+ORD10580,28-07-2025,C01086,Consumer,North,Haryana,Delhi,P005,Desk Organizer,Office Supplies,4,599,0.05,260,60,Debit Card,Delivered
+ORD10581,04-10-2025,C01355,Corporate,South,Tamil Nadu,Bengaluru,P007,Cotton T-Shirt,Fashion,3,699,0.05,310,80,Debit Card,Delivered
+ORD10582,26-05-2025,C01111,Small Business,North,Delhi,Lucknow,P005,Desk Organizer,Office Supplies,4,599,0,260,60,Net Banking,Delivered
+ORD10583,13-10-2025,C01312,Corporate,South,Tamil Nadu,Bengaluru,P006,Running Shoes,Fashion,3,3299,0,1850,100,UPI,Delivered
+ORD10584,10-07-2025,C01303,Consumer,East,Odisha,Bhubaneswar,P012,Resistance Bands,Sports,1,449,0.05,170,0,Credit Card,Delivered
+ORD10585,28-03-2025,C01167,Consumer,North,Delhi,Delhi,P003,USB-C Hub,Electronics,1,1899,0.05,980,60,UPI,Delivered
+ORD10586,02-12-2025,C01027,Consumer,East,Bihar,Guwahati,P008,Water Bottle,Home & Kitchen,3,499,0.05,190,100,Cash on Delivery,Cancelled
+ORD10587,23-03-2025,C01073,Consumer,West,Gujarat,Unknown,P010,LED Desk Lamp,Home & Kitchen,4,1299,0.05,650,60,Cash on Delivery,Delivered
+ORD10588,06-05-2025,C01221,Consumer,North,Haryana,Ludhiana,P003,USB-C Hub,Electronics,4,1899,0.1,980,40,UPI,Delivered
+ORD10589,09-05-2025,C01099,Corporate,South,Tamil Nadu,Bengaluru,P012,Resistance Bands,Sports,2,449,0.1,170,100,Credit Card,Delivered
+ORD10590,03-11-2025,C01092,Consumer,South,Karnataka,Bengaluru,P001,Wireless Mouse,Electronics,3,799,0.05,390,40,Debit Card,Delivered
+ORD10591,17-04-2025,C01220,Consumer,West,Gujarat,Surat,P001,Wireless Mouse,Electronics,4,799,0.1,390,40,Net Banking,Delivered
+ORD10592,30-04-2025,C01194,Consumer,South,Karnataka,Hyderabad,P011,Yoga Mat,Sports,3,999,0.05,430,0,UPI,Returned
+ORD10593,17-01-2025,C01277,Small Business,West,Rajasthan,Mumbai,P001,Wireless Mouse,Electronics,2,799,0,390,60,Net Banking,Delivered
+ORD10594,05-03-2025,C01190,Small Business,North,Punjab,Delhi,P011,Yoga Mat,Sports,2,999,0.05,430,40,Net Banking,Delivered
+ORD10595,24-12-2025,C01190,Consumer,North,Delhi,Noida,P008,Water Bottle,Home & Kitchen,4,499,0.1,190,60,Credit Card,Delivered
+ORD10596,05-07-2025,C01327,Consumer,South,Karnataka,Chennai,P004,Notebook Set,Office Supplies,1,299,0,110,0,Cash on Delivery,Delivered
+ORD10597,16-08-2025,C01125,Consumer,West,Gujarat,Pune,P012,Resistance Bands,Sports,2,449,0.1,170,40,Credit Card,Processing
+ORD10598,26-05-2025,C01048,Corporate,North,Haryana,Lucknow,P006,Running Shoes,Fashion,2,3299,0,1850,0,Credit Card,Delivered
+ORD10599,19-01-2025,C01187,Consumer,East,Odisha,Guwahati,P005,Desk Organizer,Office Supplies,1,599,0.15,260,100,Credit Card,Delivered
+ORD10600,14-06-2025,C01011,Corporate,West,Gujarat,Surat,P004,Notebook Set,Office Supplies,2,299,0.2,110,80,Net Banking,Cancelled
+ORD10601,25-07-2025,C01011,Corporate,West,Maharashtra,Ahmedabad,P003,USB-C Hub,Electronics,3,1899,0.1,980,100,UPI,Delivered
+ORD10602,08-05-2025,C01338,Small Business,East,Odisha,Kolkata,P002,Bluetooth Headphones,Electronics,1,2499,0.1,1320,0,Cash on Delivery,Delivered
+ORD10603,07-10-2025,C01228,Consumer,North,Punjab,Chandigarh,P010,LED Desk Lamp,Home & Kitchen,2,1299,0.1,650,40,Credit Card,Delivered
+ORD10604,15-02-2025,C01229,Consumer,West,Rajasthan,Surat,P007,Cotton T-Shirt,Fashion,1,699,0.15,310,0,UPI,Delivered
+ORD10605,16-11-2025,C01025,Consumer,West,Gujarat,Surat,P005,Desk Organizer,Office Supplies,3,599,0,260,80,Credit Card,Delivered
+ORD10606,05-04-2025,C01035,Consumer,East,Odisha,Bhubaneswar,P008,Water Bottle,Home & Kitchen,2,499,0.15,190,100,UPI,Delivered
+ORD10607,02-02-2025,C01098,Consumer,West,Gujarat,Pune,P002,Bluetooth Headphones,Electronics,3,2499,0,1320,60,Credit Card,Delivered
+ORD10608,27-06-2025,C01391,Corporate,East,Bihar,Patna,P008,Water Bottle,Home & Kitchen,4,499,0,190,80,UPI,Delivered
+ORD10609,15-02-2025,C01323,Corporate,West,Rajasthan,Unknown,P003,USB-C Hub,Electronics,3,1899,0.1,980,80,UPI,Delivered
+ORD10610,07-01-2025,C01201,Consumer,North,Delhi,Delhi,P003,USB-C Hub,Electronics,3,1899,0.1,980,0,Debit Card,Delivered
+ORD10611,13-11-2025,C01239,Consumer,North,Delhi,Delhi,P002,Bluetooth Headphones,Electronics,3,2499,0.15,1320,40,UPI,Delivered
+ORD10612,09-02-2025,C01121,Corporate,East,Bihar,Kolkata,P009,Coffee Maker,Home & Kitchen,4,2799,0.05,1510,60,UPI,Delivered
+ORD10613,04-03-2025,C01077,Consumer,West,Gujarat,Surat,P011,Yoga Mat,Sports,2,999,0,430,0,UPI,Delivered
+ORD10614,21-02-2025,C01144,Consumer,North,Haryana,Ludhiana,P001,Wireless Mouse,Electronics,4,799,0.15,390,40,UPI,Delivered
+ORD10615,14-02-2025,C01253,Consumer,North,Haryana,Chandigarh,P001,Wireless Mouse,Electronics,2,799,0,390,80,UPI,Delivered
+ORD10616,03-02-2025,C01009,Consumer,North,Uttar Pradesh,Ludhiana,P006,Running Shoes,Fashion,1,3299,0.15,1850,60,Debit Card,Delivered
+ORD10617,09-03-2025,C01197,Consumer,North,Uttar Pradesh,Ludhiana,P009,Coffee Maker,Home & Kitchen,3,2799,0.1,1510,0,UPI,Delivered
+ORD10618,17-01-2025,C01248,Corporate,South,Karnataka,Bengaluru,P004,Notebook Set,Office Supplies,3,299,0,110,60,UPI,Delivered
+ORD10619,21-10-2025,C01395,Consumer,South,Telangana,Chennai,P001,Wireless Mouse,Electronics,3,799,0.1,390,60,Debit Card,Delivered
+ORD10620,16-11-2025,C01116,Consumer,North,Punjab,Lucknow,P003,USB-C Hub,Electronics,4,1899,0.05,980,100,Cash on Delivery,Delivered
+ORD10621,16-12-2025,C01372,Consumer,East,Odisha,Guwahati,P006,Running Shoes,Fashion,3,3299,0.15,1850,100,Debit Card,Delivered
+ORD10622,05-10-2025,C01437,Consumer,South,Telangana,Coimbatore,P007,Cotton T-Shirt,Fashion,4,699,0,310,0,UPI,Returned
+ORD10623,22-07-2025,C01274,Consumer,West,Gujarat,Surat,P008,Water Bottle,Home & Kitchen,3,499,0.05,190,40,Net Banking,Delivered
+ORD10624,24-08-2025,C01376,Consumer,East,West Bengal,Kolkata,P009,Coffee Maker,Home & Kitchen,1,2799,0.05,1510,80,Debit Card,Delivered
+ORD10625,05-01-2025,C01450,Consumer,South,Telangana,Chennai,P002,Bluetooth Headphones,Electronics,1,2499,0.05,1320,40,UPI,Delivered
+ORD10626,11-09-2025,C01244,Small Business,South,Karnataka,Bengaluru,P006,Running Shoes,Fashion,2,3299,0.05,1850,60,UPI,Delivered
+ORD10627,20-08-2025,C01019,Consumer,East,Odisha,Bhubaneswar,P010,LED Desk Lamp,Home & Kitchen,2,1299,0,650,40,Credit Card,Delivered
+ORD10628,06-04-2025,C01202,Consumer,South,Karnataka,Chennai,P012,Resistance Bands,Sports,3,449,0,170,80,Debit Card,Delivered
+ORD10629,30-10-2025,C01153,Small Business,North,Delhi,Delhi,P004,Notebook Set,Office Supplies,4,299,0,110,100,UPI,Delivered
+ORD10630,16-02-2025,C01215,Corporate,South,Telangana,Hyderabad,P004,Notebook Set,Office Supplies,3,299,0,110,80,Debit Card,Cancelled
+ORD10631,05-12-2025,C01188,Corporate,South,Tamil Nadu,Hyderabad,P004,Notebook Set,Office Supplies,2,299,0.05,110,0,UPI,Cancelled
+ORD10632,05-06-2025,C01176,Corporate,East,Odisha,Kolkata,P001,Wireless Mouse,Electronics,4,799,0.05,390,40,UPI,Processing
+ORD10633,12-01-2025,C01293,Consumer,South,Telangana,Hyderabad,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.1,650,0,Net Banking,Delivered
+ORD10634,26-11-2025,C01123,Corporate,South,Karnataka,Hyderabad,P003,USB-C Hub,Electronics,4,1899,0,980,0,UPI,Delivered
+ORD10635,06-12-2025,C01175,Consumer,West,Maharashtra,Ahmedabad,P004,Notebook Set,Office Supplies,2,299,0.2,110,80,UPI,Delivered
+ORD10636,05-02-2025,C01117,Consumer,South,Karnataka,Hyderabad,P005,Desk Organizer,Office Supplies,1,599,0.1,260,0,Credit Card,Delivered
+ORD10637,10-05-2025,C01102,Consumer,North,Punjab,Noida,P007,Cotton T-Shirt,Fashion,4,699,0.15,310,80,UPI,Delivered
+ORD10638,02-05-2025,C01206,Consumer,West,Maharashtra,Surat,P004,Notebook Set,Office Supplies,1,299,0.2,110,40,Credit Card,Returned
+ORD10639,03-01-2025,C01291,Corporate,East,Bihar,Guwahati,P001,Wireless Mouse,Electronics,1,799,0.2,390,0,UPI,Delivered
+ORD10640,26-04-2025,C01120,Corporate,South,Karnataka,Chennai,P008,Water Bottle,Home & Kitchen,2,499,0.1,190,40,Cash on Delivery,Delivered
+ORD10641,17-02-2025,C01369,Small Business,South,Tamil Nadu,Chennai,P001,Wireless Mouse,Electronics,1,799,0.1,390,40,UPI,Delivered
+ORD10642,24-01-2025,C01232,Consumer,West,Rajasthan,Surat,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.1,650,100,Credit Card,Delivered
+ORD10643,24-08-2025,C01029,Consumer,North,Punjab,Jalandhar,P001,Wireless Mouse,Electronics,1,799,0.1,390,80,UPI,Returned
+ORD10644,19-06-2025,C01303,Corporate,South,Karnataka,Hyderabad,P009,Coffee Maker,Home & Kitchen,1,2799,0.1,1510,0,Cash on Delivery,Delivered
+ORD10645,07-09-2025,C01095,Consumer,North,Delhi,Lucknow,P011,Yoga Mat,Sports,4,999,0.05,430,80,UPI,Delivered
+ORD10646,12-01-2025,C01349,Consumer,West,Rajasthan,Jaipur,P001,Wireless Mouse,Electronics,4,799,0.15,390,60,Debit Card,Delivered
+ORD10647,31-08-2025,C01146,Consumer,North,Uttar Pradesh,Lucknow,P011,Yoga Mat,Sports,4,999,0.15,430,40,UPI,Delivered
+ORD10648,20-08-2025,C01210,Small Business,North,Delhi,Delhi,P004,Notebook Set,Office Supplies,3,299,0,110,40,UPI,Delivered
+ORD10649,14-10-2025,C01046,Consumer,South,Telangana,Chennai,P011,Yoga Mat,Sports,2,999,0.1,430,40,Cash on Delivery,Delivered
+ORD10650,11-06-2025,C01286,Consumer,North,Haryana,Ludhiana,P002,Bluetooth Headphones,Electronics,1,2499,0.1,1320,60,Debit Card,Delivered
+ORD10651,01-12-2025,C01090,Corporate,West,Rajasthan,Pune,P011,Yoga Mat,Sports,1,999,0.2,430,60,Credit Card,Delivered
+ORD10652,18-05-2025,C01099,Consumer,East,Bihar,Bhubaneswar,P011,Yoga Mat,Sports,4,999,0.05,430,0,Cash on Delivery,Delivered
+ORD10653,07-08-2025,C01248,Small Business,South,Telangana,Hyderabad,P001,Wireless Mouse,Electronics,1,799,0.05,390,80,Credit Card,Delivered
+ORD10654,01-05-2025,C01104,Small Business,North,Delhi,Lucknow,P009,Coffee Maker,Home & Kitchen,2,2799,0,1510,40,UPI,Delivered
+ORD10655,24-02-2025,C01164,Consumer,East,Odisha,Guwahati,P004,Notebook Set,Office Supplies,2,299,0,110,80,Debit Card,Delivered
+ORD10656,27-07-2025,C01366,Consumer,North,Punjab,Chandigarh,P003,USB-C Hub,Electronics,4,1899,0,980,100,UPI,Delivered
+ORD10657,25-12-2025,C01383,Corporate,South,Tamil Nadu,Chennai,P002,Bluetooth Headphones,Electronics,1,2499,0.15,1320,60,Debit Card,Delivered
+ORD10658,17-03-2025,C01259,Consumer,East,Bihar,Patna,P004,Notebook Set,Office Supplies,3,299,0.05,110,60,Net Banking,Delivered
+ORD10659,04-01-2025,C01286,Consumer,West,Maharashtra,Ahmedabad,P007,Cotton T-Shirt,Fashion,1,699,0.15,310,60,Credit Card,Delivered
+ORD10660,14-06-2025,C01194,Consumer,East,Bihar,Patna,P006,Running Shoes,Fashion,4,3299,0.1,1850,60,Credit Card,Delivered
+ORD10661,18-01-2025,C01130,Corporate,South,Telangana,Bengaluru,P008,Water Bottle,Home & Kitchen,4,499,0.1,190,0,Net Banking,Delivered
+ORD10662,19-08-2025,C01246,Consumer,North,Delhi,Lucknow,P006,Running Shoes,Fashion,2,3299,0.05,1850,0,Debit Card,Delivered
+ORD10663,08-10-2025,C01137,Consumer,North,Uttar Pradesh,Chandigarh,P008,Water Bottle,Home & Kitchen,3,499,0.05,190,0,UPI,Delivered
+ORD10664,09-02-2025,C01082,Consumer,North,Delhi,Jalandhar,P001,Wireless Mouse,Electronics,3,799,0,390,80,Net Banking,Delivered
+ORD10665,16-08-2025,C01262,Consumer,North,Haryana,Ludhiana,P004,Notebook Set,Office Supplies,4,299,0,110,100,Credit Card,Delivered
+ORD10666,15-05-2025,C01318,Corporate,West,Rajasthan,Mumbai,P011,Yoga Mat,Sports,2,999,0,430,0,Debit Card,Delivered
+ORD10667,06-01-2025,C01059,Corporate,West,Rajasthan,Pune,P007,Cotton T-Shirt,Fashion,1,699,0,310,60,Debit Card,Returned
+ORD10668,01-08-2025,C01284,Consumer,South,Tamil Nadu,Hyderabad,P011,Yoga Mat,Sports,4,999,0.05,430,100,UPI,Delivered
+ORD10669,03-10-2025,C01391,Consumer,West,Rajasthan,Ahmedabad,P004,Notebook Set,Office Supplies,4,299,0.05,110,100,UPI,Delivered
+ORD10670,18-12-2025,C01114,Consumer,North,Delhi,Ludhiana,P006,Running Shoes,Fashion,4,3299,0.15,1850,60,Net Banking,Delivered
+ORD10671,17-04-2025,C01406,Consumer,North,Haryana,Noida,P001,Wireless Mouse,Electronics,3,799,0.15,390,0,UPI,Delivered
+ORD10672,02-02-2025,C01202,Consumer,West,Rajasthan,Jaipur,P002,Bluetooth Headphones,Electronics,2,2499,0.15,1320,80,Net Banking,Delivered
+ORD10673,25-12-2025,C01047,Corporate,South,Karnataka,Coimbatore,P004,Notebook Set,Office Supplies,3,299,0,110,0,UPI,Delivered
+ORD10674,23-04-2025,C01449,Small Business,North,Uttar Pradesh,Noida,P002,Bluetooth Headphones,Electronics,1,2499,0,1320,80,UPI,Cancelled
+ORD10675,20-04-2025,C01399,Small Business,North,Uttar Pradesh,Jalandhar,P004,Notebook Set,Office Supplies,3,299,0.1,110,60,Debit Card,Delivered
+ORD10676,03-03-2025,C01014,Corporate,East,Bihar,Patna,P012,Resistance Bands,Sports,2,449,0.1,170,100,Debit Card,Delivered
+ORD10677,08-03-2025,C01436,Consumer,East,Odisha,Patna,P001,Wireless Mouse,Electronics,2,799,0.2,390,40,Debit Card,Delivered
+ORD10678,24-03-2025,C01195,Consumer,South,Karnataka,Hyderabad,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.05,650,0,Cash on Delivery,Delivered
+ORD10679,07-12-2025,C01186,Consumer,West,Gujarat,Pune,P005,Desk Organizer,Office Supplies,3,599,0.05,260,100,Net Banking,Cancelled
+ORD10680,25-12-2025,C01165,Corporate,North,Punjab,Noida,P009,Coffee Maker,Home & Kitchen,3,2799,0,1510,60,Debit Card,Delivered
+ORD10681,30-12-2025,C01210,Consumer,East,West Bengal,Bhubaneswar,P005,Desk Organizer,Office Supplies,1,599,0.15,260,100,Net Banking,Returned
+ORD10682,04-10-2025,C01153,Consumer,West,Maharashtra,Surat,P011,Yoga Mat,Sports,4,999,0.1,430,80,Debit Card,Delivered
+ORD10683,28-11-2025,C01179,Consumer,South,Telangana,Coimbatore,P008,Water Bottle,Home & Kitchen,3,499,0.05,190,80,Credit Card,Delivered
+ORD10684,09-10-2025,C01152,Consumer,South,Telangana,Coimbatore,P007,Cotton T-Shirt,Fashion,4,699,0,310,0,Debit Card,Delivered
+ORD10685,11-07-2025,C01136,Consumer,South,Karnataka,Chennai,P006,Running Shoes,Fashion,1,3299,0,1850,60,Net Banking,Delivered
+ORD10686,15-06-2025,C01214,Consumer,North,Delhi,Chandigarh,P009,Coffee Maker,Home & Kitchen,2,2799,0,1510,60,Net Banking,Delivered
+ORD10687,19-04-2025,C01295,Consumer,West,Rajasthan,Surat,P011,Yoga Mat,Sports,2,999,0.1,430,100,Credit Card,Delivered
+ORD10688,09-12-2025,C01290,Consumer,West,Gujarat,Mumbai,P007,Cotton T-Shirt,Fashion,2,699,0.05,310,100,Cash on Delivery,Delivered
+ORD10689,06-02-2025,C01448,Consumer,South,Telangana,Chennai,P009,Coffee Maker,Home & Kitchen,3,2799,0.15,1510,60,Net Banking,Delivered
+ORD10690,12-06-2025,C01212,Consumer,West,Gujarat,Pune,P001,Wireless Mouse,Electronics,3,799,0.05,390,80,Debit Card,Delivered
+ORD10691,02-05-2025,C01322,Consumer,South,Tamil Nadu,Hyderabad,P007,Cotton T-Shirt,Fashion,2,699,0,310,60,UPI,Delivered
+ORD10692,10-02-2025,C01198,Corporate,North,Punjab,Lucknow,P004,Notebook Set,Office Supplies,2,299,0.1,110,40,UPI,Delivered
+ORD10693,14-10-2025,C01222,Consumer,East,Bihar,Kolkata,P006,Running Shoes,Fashion,2,3299,0,1850,80,UPI,Processing
+ORD10694,28-04-2025,C01239,Corporate,South,Karnataka,Chennai,P011,Yoga Mat,Sports,3,999,0.15,430,0,Net Banking,Delivered
+ORD10695,23-01-2025,C01013,Corporate,East,Odisha,Patna,P012,Resistance Bands,Sports,3,449,0,170,40,Debit Card,Delivered
+ORD10696,07-10-2025,C01256,Consumer,West,Maharashtra,Ahmedabad,P011,Yoga Mat,Sports,1,999,0.2,430,40,UPI,Delivered
+ORD10697,19-10-2025,C01391,Consumer,South,Telangana,Bengaluru,P008,Water Bottle,Home & Kitchen,4,499,0.05,190,0,UPI,Delivered
+ORD10698,02-07-2025,C01290,Consumer,North,Uttar Pradesh,Jalandhar,P009,Coffee Maker,Home & Kitchen,4,2799,0.15,1510,100,UPI,Delivered
+ORD10699,02-04-2025,C01249,Consumer,North,Delhi,Delhi,P008,Water Bottle,Home & Kitchen,1,499,0,190,100,Debit Card,Delivered
+ORD10700,17-05-2025,C01213,Consumer,North,Haryana,Delhi,P011,Yoga Mat,Sports,4,999,0,430,80,UPI,Delivered
+ORD10701,07-05-2025,C01207,Consumer,West,Maharashtra,Jaipur,P011,Yoga Mat,Sports,3,999,0,430,100,UPI,Delivered
+ORD10702,10-11-2025,C01443,Consumer,West,Gujarat,Surat,P007,Cotton T-Shirt,Fashion,1,699,0,310,80,UPI,Delivered
+ORD10703,15-04-2025,C01360,Consumer,South,Telangana,Hyderabad,P002,Bluetooth Headphones,Electronics,3,2499,0.05,1320,60,Cash on Delivery,Delivered
+ORD10704,13-05-2025,C01007,Consumer,South,Tamil Nadu,Bengaluru,P012,Resistance Bands,Sports,2,449,0,170,60,Net Banking,Delivered
+ORD10705,01-09-2025,C01020,Small Business,West,Rajasthan,Ahmedabad,P008,Water Bottle,Home & Kitchen,3,499,0.05,190,80,Debit Card,Processing
+ORD10706,24-12-2025,C01345,Corporate,East,Bihar,Kolkata,P002,Bluetooth Headphones,Electronics,3,2499,0.05,1320,100,Net Banking,Delivered
+ORD10707,13-02-2025,C01071,Consumer,West,Gujarat,Jaipur,P001,Wireless Mouse,Electronics,3,799,0,390,100,Net Banking,Returned
+ORD10708,21-12-2025,C01077,Consumer,South,Tamil Nadu,Hyderabad,P011,Yoga Mat,Sports,3,999,0,430,0,UPI,Returned
+ORD10709,29-09-2025,C01441,Consumer,East,Bihar,Guwahati,P007,Cotton T-Shirt,Fashion,2,699,0.15,310,0,Net Banking,Delivered
+ORD10710,27-07-2025,C01191,Consumer,North,Haryana,Ludhiana,P011,Yoga Mat,Sports,4,999,0,430,0,UPI,Processing
+ORD10711,16-11-2025,C01129,Consumer,East,Bihar,Patna,P005,Desk Organizer,Office Supplies,1,599,0,260,80,Net Banking,Processing
+ORD10712,20-06-2025,C01258,Consumer,West,Maharashtra,Ahmedabad,P001,Wireless Mouse,Electronics,2,799,0.05,390,60,Credit Card,Delivered
+ORD10713,06-11-2025,C01013,Consumer,North,Delhi,Delhi,P001,Wireless Mouse,Electronics,2,799,0,390,40,Cash on Delivery,Delivered
+ORD10714,13-04-2025,C01374,Small Business,West,Maharashtra,Pune,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.05,650,60,UPI,Delivered
+ORD10715,19-02-2025,C01023,Consumer,East,West Bengal,Guwahati,P008,Water Bottle,Home & Kitchen,1,499,0,190,0,Debit Card,Delivered
+ORD10716,09-02-2025,C01078,Consumer,North,Punjab,Delhi,P007,Cotton T-Shirt,Fashion,4,699,0,310,0,UPI,Returned
+ORD10717,29-06-2025,C01157,Consumer,North,Punjab,Jalandhar,P007,Cotton T-Shirt,Fashion,4,699,0.1,310,0,Debit Card,Processing
+ORD10718,06-06-2025,C01011,Consumer,West,Gujarat,Ahmedabad,P008,Water Bottle,Home & Kitchen,1,499,0.1,190,60,UPI,Returned
+ORD10719,01-11-2025,C01436,Consumer,West,Maharashtra,Pune,P004,Notebook Set,Office Supplies,4,299,0.2,110,100,UPI,Delivered
+ORD10720,15-03-2025,C01034,Consumer,North,Uttar Pradesh,Noida,P008,Water Bottle,Home & Kitchen,4,499,0.05,190,0,Net Banking,Delivered
+ORD10721,21-01-2025,C01310,Consumer,West,Maharashtra,Pune,P003,USB-C Hub,Electronics,1,1899,0.05,980,60,UPI,Delivered
+ORD10722,07-02-2025,C01141,Consumer,North,Delhi,Ludhiana,P003,USB-C Hub,Electronics,2,1899,0.1,980,40,UPI,Processing
+ORD10723,11-03-2025,C01201,Consumer,North,Uttar Pradesh,Jalandhar,P008,Water Bottle,Home & Kitchen,1,499,0,190,60,Debit Card,Delivered
+ORD10724,25-09-2025,C01368,Corporate,South,Telangana,Chennai,P008,Water Bottle,Home & Kitchen,2,499,0.15,190,80,UPI,Delivered
+ORD10725,04-06-2025,C01204,Consumer,North,Haryana,Lucknow,P011,Yoga Mat,Sports,3,999,0,430,0,Credit Card,Delivered
+ORD10726,12-04-2025,C01288,Consumer,West,Gujarat,Surat,P009,Coffee Maker,Home & Kitchen,4,2799,0.1,1510,40,Debit Card,Processing
+ORD10727,05-06-2025,C01193,Small Business,West,Gujarat,Jaipur,P005,Desk Organizer,Office Supplies,4,599,0.05,260,60,UPI,Delivered
+ORD10728,22-12-2025,C01278,Consumer,North,Delhi,Jalandhar,P005,Desk Organizer,Office Supplies,3,599,0.15,260,80,Debit Card,Delivered
+ORD10729,16-08-2025,C01378,Consumer,South,Tamil Nadu,Chennai,P009,Coffee Maker,Home & Kitchen,1,2799,0,1510,80,Credit Card,Returned
+ORD10730,24-12-2025,C01024,Consumer,North,Delhi,Ludhiana,P001,Wireless Mouse,Electronics,2,799,0.2,390,60,UPI,Delivered
+ORD10731,05-09-2025,C01131,Corporate,West,Gujarat,Mumbai,P011,Yoga Mat,Sports,1,999,0,430,60,Credit Card,Delivered
+ORD10732,11-04-2025,C01157,Consumer,North,Delhi,Delhi,P009,Coffee Maker,Home & Kitchen,1,2799,0.1,1510,60,Credit Card,Delivered
+ORD10733,26-07-2025,C01230,Consumer,North,Punjab,Ludhiana,P004,Notebook Set,Office Supplies,3,299,0,110,40,Credit Card,Cancelled
+ORD10734,18-12-2025,C01198,Consumer,West,Gujarat,Jaipur,P006,Running Shoes,Fashion,4,3299,0,1850,60,Debit Card,Returned
+ORD10735,26-07-2025,C01080,Corporate,South,Karnataka,Bengaluru,P006,Running Shoes,Fashion,1,3299,0,1850,60,Cash on Delivery,Processing
+ORD10736,29-03-2025,C01083,Consumer,South,Karnataka,Chennai,P002,Bluetooth Headphones,Electronics,2,2499,0.15,1320,40,Cash on Delivery,Cancelled
+ORD10737,26-08-2025,C01217,Small Business,North,Haryana,Jalandhar,P012,Resistance Bands,Sports,4,449,0,170,80,Debit Card,Delivered
+ORD10738,09-03-2025,C01212,Consumer,East,West Bengal,Guwahati,P001,Wireless Mouse,Electronics,1,799,0.15,390,60,UPI,Delivered
+ORD10739,10-01-2025,C01328,Corporate,North,Punjab,Noida,P010,LED Desk Lamp,Home & Kitchen,2,1299,0,650,60,Net Banking,Delivered
+ORD10740,17-06-2025,C01088,Consumer,West,Gujarat,Pune,P001,Wireless Mouse,Electronics,1,799,0.15,390,100,UPI,Cancelled
+ORD10741,20-09-2025,C01409,Consumer,East,West Bengal,Guwahati,P007,Cotton T-Shirt,Fashion,4,699,0.2,310,40,Debit Card,Delivered
+ORD10742,26-10-2025,C01380,Consumer,East,Bihar,Patna,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.05,650,80,UPI,Delivered
+ORD10743,06-11-2025,C01320,Corporate,West,Maharashtra,Surat,P006,Running Shoes,Fashion,1,3299,0,1850,100,Debit Card,Delivered
+ORD10744,08-05-2025,C01289,Consumer,West,Gujarat,Pune,P002,Bluetooth Headphones,Electronics,3,2499,0.05,1320,40,Net Banking,Delivered
+ORD10745,07-08-2025,C01381,Consumer,North,Punjab,Ludhiana,P008,Water Bottle,Home & Kitchen,4,499,0.1,190,60,Cash on Delivery,Delivered
+ORD10746,05-11-2025,C01120,Consumer,West,Gujarat,Ahmedabad,P006,Running Shoes,Fashion,3,3299,0.05,1850,0,Debit Card,Cancelled
+ORD10747,27-11-2025,C01204,Corporate,East,Odisha,Guwahati,P012,Resistance Bands,Sports,2,449,0.05,170,60,Credit Card,Delivered
+ORD10748,16-08-2025,C01177,Consumer,South,Tamil Nadu,Coimbatore,P009,Coffee Maker,Home & Kitchen,4,2799,0.15,1510,60,UPI,Processing
+ORD10749,05-07-2025,C01157,Consumer,West,Gujarat,Mumbai,P002,Bluetooth Headphones,Electronics,3,2499,0.1,1320,100,UPI,Delivered
+ORD10750,21-05-2025,C01206,Consumer,North,Uttar Pradesh,Ludhiana,P011,Yoga Mat,Sports,3,999,0.1,430,100,Debit Card,Delivered
+ORD10751,16-03-2025,C01395,Consumer,West,Gujarat,Jaipur,P008,Water Bottle,Home & Kitchen,3,499,0.05,190,0,Debit Card,Delivered
+ORD10752,10-03-2025,C01065,Small Business,North,Punjab,Chandigarh,P011,Yoga Mat,Sports,4,999,0.05,430,40,UPI,Delivered
+ORD10753,27-04-2025,C01271,Corporate,North,Haryana,Jalandhar,P012,Resistance Bands,Sports,2,449,0.15,170,0,Net Banking,Delivered
+ORD10754,08-02-2025,C01069,Corporate,North,Punjab,Delhi,P007,Cotton T-Shirt,Fashion,1,699,0.1,310,100,UPI,Delivered
+ORD10755,19-03-2025,C01342,Small Business,North,Delhi,Delhi,P002,Bluetooth Headphones,Electronics,2,2499,0.05,1320,100,Credit Card,Delivered
+ORD10756,13-08-2025,C01280,Corporate,East,Bihar,Patna,P002,Bluetooth Headphones,Electronics,3,2499,0.05,1320,80,UPI,Delivered
+ORD10757,11-02-2025,C01211,Consumer,West,Gujarat,Ahmedabad,P004,Notebook Set,Office Supplies,1,299,0,110,40,Cash on Delivery,Delivered
+ORD10758,14-02-2025,C01393,Consumer,West,Rajasthan,Jaipur,P002,Bluetooth Headphones,Electronics,3,2499,0.05,1320,60,Cash on Delivery,Returned
+ORD10759,24-10-2025,C01069,Consumer,North,Punjab,Noida,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.1,650,40,UPI,Delivered
+ORD10760,10-06-2025,C01444,Consumer,West,Rajasthan,Mumbai,P010,LED Desk Lamp,Home & Kitchen,2,1299,0.1,650,80,Credit Card,Delivered
+ORD10761,24-03-2025,C01322,Consumer,South,Tamil Nadu,Coimbatore,P012,Resistance Bands,Sports,2,449,0.05,170,40,Debit Card,Processing
+ORD10762,19-10-2025,C01345,Consumer,East,Odisha,Bhubaneswar,P003,USB-C Hub,Electronics,2,1899,0.1,980,0,UPI,Returned
+ORD10763,04-06-2025,C01157,Consumer,North,Uttar Pradesh,Lucknow,P004,Notebook Set,Office Supplies,2,299,0.15,110,80,Cash on Delivery,Cancelled
+ORD10764,06-01-2025,C01122,Consumer,North,Uttar Pradesh,Delhi,P009,Coffee Maker,Home & Kitchen,3,2799,0,1510,80,Net Banking,Delivered
+ORD10765,06-11-2025,C01199,Consumer,North,Punjab,Delhi,P004,Notebook Set,Office Supplies,3,299,0.05,110,80,UPI,Delivered
+ORD10766,02-12-2025,C01405,Consumer,East,Odisha,Bhubaneswar,P011,Yoga Mat,Sports,4,999,0,430,60,Credit Card,Returned
+ORD10767,24-02-2025,C01339,Consumer,North,Delhi,Noida,P001,Wireless Mouse,Electronics,1,799,0,390,100,UPI,Delivered
+ORD10768,30-03-2025,C01407,Consumer,East,West Bengal,Kolkata,P008,Water Bottle,Home & Kitchen,2,499,0,190,100,UPI,Delivered
+ORD10769,07-07-2025,C01124,Corporate,North,Uttar Pradesh,Jalandhar,P001,Wireless Mouse,Electronics,2,799,0.2,390,60,UPI,Delivered
+ORD10770,13-01-2025,C01123,Consumer,South,Telangana,Bengaluru,P006,Running Shoes,Fashion,3,3299,0.1,1850,100,Credit Card,Delivered
+ORD10771,05-11-2025,C01252,Consumer,North,Haryana,Lucknow,P001,Wireless Mouse,Electronics,1,799,0.1,390,40,Net Banking,Delivered
+ORD10772,20-02-2025,C01315,Small Business,North,Punjab,Delhi,P003,USB-C Hub,Electronics,2,1899,0.15,980,40,Credit Card,Delivered
+ORD10773,13-02-2025,C01198,Consumer,East,Odisha,Bhubaneswar,P002,Bluetooth Headphones,Electronics,3,2499,0.1,1320,80,Cash on Delivery,Delivered
+ORD10774,25-11-2025,C01161,Corporate,West,Gujarat,Mumbai,P008,Water Bottle,Home & Kitchen,3,499,0.1,190,60,Debit Card,Processing
+ORD10775,17-12-2025,C01271,Consumer,South,Tamil Nadu,Chennai,P001,Wireless Mouse,Electronics,4,799,0.1,390,80,UPI,Processing
+ORD10776,30-04-2025,C01336,Consumer,East,Odisha,Patna,P004,Notebook Set,Office Supplies,3,299,0.05,110,100,Cash on Delivery,Delivered
+ORD10777,31-03-2025,C01043,Consumer,North,Uttar Pradesh,Jalandhar,P010,LED Desk Lamp,Home & Kitchen,2,1299,0.05,650,100,UPI,Delivered
+ORD10778,11-08-2025,C01246,Consumer,North,Punjab,Unknown,P004,Notebook Set,Office Supplies,4,299,0,110,80,UPI,Delivered
+ORD10779,10-02-2025,C01057,Small Business,East,Odisha,Kolkata,P002,Bluetooth Headphones,Electronics,3,2499,0.05,1320,0,Net Banking,Delivered
+ORD10780,06-01-2025,C01091,Corporate,North,Uttar Pradesh,Delhi,P004,Notebook Set,Office Supplies,2,299,0,110,60,UPI,Delivered
+ORD10781,05-09-2025,C01397,Corporate,North,Haryana,Ludhiana,P008,Water Bottle,Home & Kitchen,3,499,0.1,190,60,Debit Card,Returned
+ORD10782,26-08-2025,C01268,Consumer,West,Maharashtra,Jaipur,P002,Bluetooth Headphones,Electronics,1,2499,0.15,1320,80,UPI,Delivered
+ORD10783,10-01-2025,C01141,Small Business,East,Bihar,Bhubaneswar,P004,Notebook Set,Office Supplies,1,299,0.1,110,60,Credit Card,Delivered
+ORD10784,14-10-2025,C01113,Consumer,South,Tamil Nadu,Hyderabad,P007,Cotton T-Shirt,Fashion,4,699,0.15,310,100,UPI,Returned
+ORD10785,04-04-2025,C01363,Consumer,South,Telangana,Coimbatore,P012,Resistance Bands,Sports,4,449,0.05,170,0,UPI,Delivered
+ORD10786,23-08-2025,C01154,Small Business,West,Gujarat,Jaipur,P005,Desk Organizer,Office Supplies,3,599,0,260,0,Credit Card,Delivered
+ORD10787,21-11-2025,C01372,Consumer,South,Karnataka,Coimbatore,P002,Bluetooth Headphones,Electronics,1,2499,0,1320,100,Credit Card,Delivered
+ORD10788,10-10-2025,C01398,Consumer,West,Rajasthan,Mumbai,P011,Yoga Mat,Sports,1,999,0.15,430,40,UPI,Delivered
+ORD10789,21-09-2025,C01106,Small Business,West,Maharashtra,Mumbai,P006,Running Shoes,Fashion,4,3299,0.1,1850,40,Credit Card,Delivered
+ORD10790,02-08-2025,C01069,Small Business,West,Maharashtra,Surat,P006,Running Shoes,Fashion,3,3299,0,1850,40,Debit Card,Delivered
+ORD10791,03-11-2025,C01379,Consumer,South,Telangana,Chennai,P005,Desk Organizer,Office Supplies,2,599,0.1,260,0,Credit Card,Delivered
+ORD10792,11-01-2025,C01113,Corporate,West,Maharashtra,Mumbai,P005,Desk Organizer,Office Supplies,2,599,0,260,60,Net Banking,Delivered
+ORD10793,08-11-2025,C01045,Consumer,South,Telangana,Hyderabad,P010,LED Desk Lamp,Home & Kitchen,2,1299,0.2,650,40,UPI,Delivered
+ORD10794,22-04-2025,C01432,Consumer,West,Maharashtra,Pune,P010,LED Desk Lamp,Home & Kitchen,1,1299,0,650,80,Credit Card,Delivered
+ORD10795,10-09-2025,C01122,Small Business,North,Haryana,Chandigarh,P002,Bluetooth Headphones,Electronics,2,2499,0.15,1320,100,Net Banking,Cancelled
+ORD10796,24-11-2025,C01120,Small Business,West,Gujarat,Surat,P001,Wireless Mouse,Electronics,1,799,0,390,80,UPI,Delivered
+ORD10797,31-10-2025,C01369,Consumer,West,Maharashtra,Ahmedabad,P001,Wireless Mouse,Electronics,2,799,0.05,390,100,Cash on Delivery,Delivered
+ORD10798,31-10-2025,C01091,Corporate,West,Gujarat,Pune,P006,Running Shoes,Fashion,2,3299,0.1,1850,40,Credit Card,Delivered
+ORD10799,23-01-2025,C01228,Corporate,South,Telangana,Coimbatore,P004,Notebook Set,Office Supplies,1,299,0.05,110,40,UPI,Delivered
+ORD10800,30-08-2025,C01090,Corporate,South,Tamil Nadu,Coimbatore,P011,Yoga Mat,Sports,3,999,0.1,430,0,Credit Card,Delivered
+ORD10801,29-05-2025,C01222,Small Business,South,Karnataka,Coimbatore,P006,Running Shoes,Fashion,2,3299,0.05,1850,80,Cash on Delivery,Delivered
+ORD10802,05-10-2025,C01036,Consumer,South,Tamil Nadu,Hyderabad,P007,Cotton T-Shirt,Fashion,1,699,0.05,310,60,UPI,Delivered
+ORD10803,11-03-2025,C01437,Small Business,North,Haryana,Chandigarh,P008,Water Bottle,Home & Kitchen,1,499,0.1,190,60,Credit Card,Delivered
+ORD10804,24-08-2025,C01041,Consumer,North,Delhi,Delhi,P001,Wireless Mouse,Electronics,4,799,0.1,390,80,UPI,Processing
+ORD10805,27-05-2025,C01026,Small Business,North,Uttar Pradesh,Lucknow,P004,Notebook Set,Office Supplies,2,299,0.1,110,80,Cash on Delivery,Delivered
+ORD10806,04-04-2025,C01271,Consumer,West,Maharashtra,Ahmedabad,P009,Coffee Maker,Home & Kitchen,3,2799,0,1510,40,Cash on Delivery,Processing
+ORD10807,16-05-2025,C01184,Consumer,South,Telangana,Bengaluru,P011,Yoga Mat,Sports,2,999,0,430,0,UPI,Delivered
+ORD10808,31-10-2025,C01040,Consumer,North,Haryana,Ludhiana,P004,Notebook Set,Office Supplies,4,299,0,110,40,Credit Card,Delivered
+ORD10809,25-08-2025,C01307,Consumer,West,Maharashtra,Pune,P006,Running Shoes,Fashion,3,3299,0.1,1850,0,Credit Card,Delivered
+ORD10810,22-09-2025,C01436,Corporate,West,Maharashtra,Ahmedabad,P003,USB-C Hub,Electronics,3,1899,0,980,40,Net Banking,Cancelled
+ORD10811,16-12-2025,C01119,Corporate,West,Maharashtra,Jaipur,P009,Coffee Maker,Home & Kitchen,3,2799,0.1,1510,60,UPI,Delivered
+ORD10812,07-02-2025,C01264,Consumer,North,Punjab,Delhi,P004,Notebook Set,Office Supplies,1,299,0.15,110,100,UPI,Delivered
+ORD10813,11-09-2025,C01215,Corporate,West,Rajasthan,Surat,P009,Coffee Maker,Home & Kitchen,1,2799,0.15,1510,100,UPI,Delivered
+ORD10814,29-07-2025,C01033,Small Business,South,Telangana,Coimbatore,P012,Resistance Bands,Sports,3,449,0.1,170,40,Debit Card,Delivered
+ORD10815,06-08-2025,C01356,Consumer,South,Tamil Nadu,Chennai,P009,Coffee Maker,Home & Kitchen,1,2799,0.05,1510,40,UPI,Cancelled
+ORD10816,18-01-2025,C01187,Consumer,West,Rajasthan,Pune,P003,USB-C Hub,Electronics,4,1899,0,980,80,Debit Card,Delivered
+ORD10817,27-11-2025,C01031,Corporate,West,Rajasthan,Ahmedabad,P001,Wireless Mouse,Electronics,3,799,0.05,390,60,Credit Card,Delivered
+ORD10818,07-11-2025,C01440,Small Business,South,Telangana,Coimbatore,P007,Cotton T-Shirt,Fashion,3,699,0.1,310,60,Cash on Delivery,Delivered
+ORD10819,19-08-2025,C01215,Consumer,South,Karnataka,Chennai,P011,Yoga Mat,Sports,1,999,0.05,430,40,UPI,Delivered
+ORD10820,09-06-2025,C01420,Consumer,West,Gujarat,Surat,P011,Yoga Mat,Sports,2,999,0,430,0,Credit Card,Delivered
+ORD10821,10-10-2025,C01112,Consumer,West,Rajasthan,Mumbai,P009,Coffee Maker,Home & Kitchen,3,2799,0.2,1510,80,UPI,Returned
+ORD10822,17-08-2025,C01258,Corporate,South,Karnataka,Coimbatore,P010,LED Desk Lamp,Home & Kitchen,4,1299,0.2,650,40,Debit Card,Delivered
+ORD10823,20-01-2025,C01026,Consumer,North,Uttar Pradesh,Lucknow,P010,LED Desk Lamp,Home & Kitchen,3,1299,0,650,40,Net Banking,Returned
+ORD10824,12-07-2025,C01234,Corporate,South,Telangana,Bengaluru,P007,Cotton T-Shirt,Fashion,2,699,0.15,310,100,Credit Card,Delivered
+ORD10825,21-11-2025,C01366,Consumer,West,Gujarat,Ahmedabad,P001,Wireless Mouse,Electronics,4,799,0,390,60,Cash on Delivery,Delivered
+ORD10826,01-10-2025,C01229,Consumer,South,Tamil Nadu,Hyderabad,P001,Wireless Mouse,Electronics,1,799,0.2,390,0,Credit Card,Processing
+ORD10827,24-12-2025,C01218,Consumer,West,Maharashtra,Ahmedabad,P007,Cotton T-Shirt,Fashion,4,699,0,310,0,Debit Card,Cancelled
+ORD10828,08-08-2025,C01206,Consumer,North,Punjab,Delhi,P004,Notebook Set,Office Supplies,1,299,0,110,80,UPI,Delivered
+ORD10829,20-11-2025,C01298,Consumer,East,Bihar,Kolkata,P004,Notebook Set,Office Supplies,1,299,0,110,0,Cash on Delivery,Delivered
+ORD10830,02-06-2025,C01441,Consumer,West,Rajasthan,Ahmedabad,P012,Resistance Bands,Sports,3,449,0.05,170,40,Credit Card,Delivered
+ORD10831,20-05-2025,C01064,Consumer,East,Bihar,Kolkata,P001,Wireless Mouse,Electronics,4,799,0,390,100,UPI,Delivered
+ORD10832,15-02-2025,C01235,Consumer,West,Rajasthan,Mumbai,P001,Wireless Mouse,Electronics,4,799,0.1,390,80,Debit Card,Delivered
+ORD10833,21-04-2025,C01359,Consumer,West,Gujarat,Surat,P008,Water Bottle,Home & Kitchen,1,499,0.05,190,40,Cash on Delivery,Returned
+ORD10834,24-05-2025,C01423,Corporate,East,Bihar,Kolkata,P002,Bluetooth Headphones,Electronics,4,2499,0,1320,80,UPI,Delivered
+ORD10835,30-04-2025,C01259,Corporate,West,Rajasthan,Jaipur,P012,Resistance Bands,Sports,3,449,0.15,170,0,Credit Card,Delivered
+ORD10836,13-10-2025,C01364,Consumer,North,Haryana,Lucknow,P004,Notebook Set,Office Supplies,1,299,0.05,110,0,UPI,Delivered
+ORD10837,23-08-2025,C01152,Small Business,West,Gujarat,Ahmedabad,P012,Resistance Bands,Sports,1,449,0,170,80,Credit Card,Returned
+ORD10838,02-08-2025,C01399,Corporate,East,West Bengal,Guwahati,P009,Coffee Maker,Home & Kitchen,2,2799,0.1,1510,40,UPI,Processing
+ORD10839,13-11-2025,C01449,Consumer,West,Rajasthan,Surat,P007,Cotton T-Shirt,Fashion,4,699,0.05,310,60,Credit Card,Delivered
+ORD10840,26-12-2025,C01209,Consumer,North,Delhi,Chandigarh,P004,Notebook Set,Office Supplies,2,299,0.05,110,40,Debit Card,Delivered
+ORD10841,04-06-2025,C01345,Small Business,South,Tamil Nadu,Hyderabad,P008,Water Bottle,Home & Kitchen,1,499,0,190,0,Net Banking,Delivered
+ORD10842,18-03-2025,C01014,Consumer,South,Telangana,Coimbatore,P005,Desk Organizer,Office Supplies,3,599,0.1,260,100,Debit Card,Returned
+ORD10843,15-12-2025,C01075,Consumer,North,Punjab,Delhi,P011,Yoga Mat,Sports,1,999,0.1,430,60,Cash on Delivery,Delivered
+ORD10844,29-08-2025,C01209,Consumer,South,Karnataka,Chennai,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.1,650,60,Debit Card,Delivered
+ORD10845,11-05-2025,C01052,Small Business,North,Delhi,Ludhiana,P011,Yoga Mat,Sports,2,999,0.2,430,60,Credit Card,Delivered
+ORD10846,24-03-2025,C01448,Consumer,West,Maharashtra,Pune,P004,Notebook Set,Office Supplies,1,299,0.05,110,0,Debit Card,Delivered
+ORD10847,09-04-2025,C01222,Small Business,West,Gujarat,Mumbai,P006,Running Shoes,Fashion,1,3299,0.15,1850,60,Debit Card,Delivered
+ORD10848,08-05-2025,C01243,Consumer,West,Rajasthan,Surat,P011,Yoga Mat,Sports,2,999,0,430,60,Credit Card,Delivered
+ORD10849,05-03-2025,C01232,Corporate,South,Telangana,Hyderabad,P011,Yoga Mat,Sports,3,999,0.15,430,60,UPI,Delivered
+ORD10850,05-12-2025,C01114,Consumer,South,Karnataka,Bengaluru,P010,LED Desk Lamp,Home & Kitchen,2,1299,0,650,60,UPI,Delivered
+ORD10851,08-02-2025,C01144,Small Business,North,Uttar Pradesh,Ludhiana,P009,Coffee Maker,Home & Kitchen,1,2799,0,1510,0,UPI,Delivered
+ORD10852,02-08-2025,C01238,Consumer,South,Tamil Nadu,Chennai,P003,USB-C Hub,Electronics,4,1899,0.05,980,100,Credit Card,Delivered
+ORD10853,14-09-2025,C01210,Small Business,South,Karnataka,Bengaluru,P006,Running Shoes,Fashion,1,3299,0.2,1850,100,Debit Card,Delivered
+ORD10854,17-04-2025,C01302,Consumer,West,Gujarat,Pune,P010,LED Desk Lamp,Home & Kitchen,4,1299,0.1,650,60,Cash on Delivery,Delivered
+ORD10855,19-01-2025,C01373,Consumer,East,Odisha,Bhubaneswar,P005,Desk Organizer,Office Supplies,2,599,0.1,260,0,UPI,Delivered
+ORD10856,06-09-2025,C01267,Consumer,East,Odisha,Guwahati,P001,Wireless Mouse,Electronics,2,799,0.15,390,40,Debit Card,Delivered
+ORD10857,24-05-2025,C01276,Corporate,South,Karnataka,Bengaluru,P001,Wireless Mouse,Electronics,3,799,0.1,390,80,UPI,Cancelled
+ORD10858,08-05-2025,C01149,Consumer,East,Bihar,Kolkata,P002,Bluetooth Headphones,Electronics,4,2499,0,1320,40,UPI,Returned
+ORD10859,22-02-2025,C01443,Consumer,South,Tamil Nadu,Coimbatore,P010,LED Desk Lamp,Home & Kitchen,3,1299,0.1,650,40,Credit Card,Delivered
+ORD10860,05-12-2025,C01361,Consumer,East,Bihar,Guwahati,P008,Water Bottle,Home & Kitchen,2,499,0.1,190,80,UPI,Delivered
+ORD10861,22-05-2025,C01182,Consumer,West,Gujarat,Mumbai,P003,USB-C Hub,Electronics,1,1899,0.1,980,100,Cash on Delivery,Delivered
+ORD10862,16-03-2025,C01218,Small Business,West,Gujarat,Surat,P011,Yoga Mat,Sports,1,999,0,430,80,UPI,Processing
+ORD10863,06-06-2025,C01192,Small Business,North,Haryana,Chandigarh,P005,Desk Organizer,Office Supplies,3,599,0,260,40,Credit Card,Cancelled
+ORD10864,20-12-2025,C01301,Consumer,South,Telangana,Chennai,P008,Water Bottle,Home & Kitchen,2,499,0,190,40,Net Banking,Delivered
+ORD10865,25-04-2025,C01153,Consumer,West,Maharashtra,Mumbai,P005,Desk Organizer,Office Supplies,1,599,0.05,260,0,UPI,Processing
+ORD10866,12-02-2025,C01372,Consumer,West,Rajasthan,Mumbai,P001,Wireless Mouse,Electronics,2,799,0.05,390,40,Debit Card,Delivered
+ORD10867,09-10-2025,C01371,Consumer,East,Odisha,Kolkata,P009,Coffee Maker,Home & Kitchen,2,2799,0,1510,100,Cash on Delivery,Cancelled
+ORD10868,16-01-2025,C01032,Consumer,West,Rajasthan,Jaipur,P010,LED Desk Lamp,Home & Kitchen,4,1299,0.1,650,0,UPI,Processing
+ORD10869,05-06-2025,C01161,Small Business,West,Maharashtra,Mumbai,P006,Running Shoes,Fashion,3,3299,0.05,1850,60,Net Banking,Delivered
+ORD10870,24-06-2025,C01411,Consumer,North,Haryana,Jalandhar,P002,Bluetooth Headphones,Electronics,1,2499,0,1320,40,Debit Card,Returned
+ORD10871,24-11-2025,C01144,Corporate,West,Rajasthan,Ahmedabad,P012,Resistance Bands,Sports,3,449,0.2,170,40,UPI,Delivered
+ORD10872,23-10-2025,C01337,Consumer,West,Gujarat,Ahmedabad,P004,Notebook Set,Office Supplies,1,299,0.2,110,40,Net Banking,Delivered
+ORD10873,04-02-2025,C01297,Consumer,South,Karnataka,Coimbatore,P009,Coffee Maker,Home & Kitchen,3,2799,0.15,1510,80,UPI,Delivered
+ORD10874,16-02-2025,C01070,Consumer,North,Delhi,Noida,P006,Running Shoes,Fashion,2,3299,0.05,1850,100,UPI,Delivered
+ORD10875,06-12-2025,C01292,Consumer,East,Odisha,Kolkata,P012,Resistance Bands,Sports,3,449,0.1,170,60,UPI,Delivered
+ORD10876,04-06-2025,C01331,Corporate,North,Uttar Pradesh,Noida,P006,Running Shoes,Fashion,4,3299,0.15,1850,0,UPI,Delivered
+ORD10877,23-08-2025,C01213,Consumer,West,Gujarat,Pune,P010,LED Desk Lamp,Home & Kitchen,3,1299,0.05,650,40,Debit Card,Processing
+ORD10878,03-07-2025,C01383,Corporate,West,Maharashtra,Ahmedabad,P006,Running Shoes,Fashion,3,3299,0.15,1850,60,Credit Card,Delivered
+ORD10879,27-11-2025,C01002,Consumer,East,Odisha,Guwahati,P008,Water Bottle,Home & Kitchen,2,499,0,190,40,UPI,Returned
+ORD10880,25-10-2025,C01202,Consumer,West,Gujarat,Ahmedabad,P008,Water Bottle,Home & Kitchen,2,499,0.05,190,40,Credit Card,Cancelled
+ORD10881,03-07-2025,C01248,Consumer,East,West Bengal,Guwahati,P007,Cotton T-Shirt,Fashion,1,699,0.15,310,40,UPI,Delivered
+ORD10882,10-03-2025,C01121,Consumer,North,Uttar Pradesh,Jalandhar,P004,Notebook Set,Office Supplies,4,299,0.2,110,100,Debit Card,Delivered
+ORD10883,03-07-2025,C01011,Corporate,South,Tamil Nadu,Bengaluru,P009,Coffee Maker,Home & Kitchen,2,2799,0.1,1510,40,Credit Card,Delivered
+ORD10884,04-09-2025,C01014,Consumer,East,Bihar,Bhubaneswar,P006,Running Shoes,Fashion,4,3299,0.1,1850,60,UPI,Delivered
+ORD10885,19-09-2025,C01392,Consumer,West,Gujarat,Mumbai,P006,Running Shoes,Fashion,1,3299,0.1,1850,100,UPI,Delivered
+ORD10886,17-04-2025,C01258,Corporate,North,Uttar Pradesh,Noida,P001,Wireless Mouse,Electronics,1,799,0,390,40,UPI,Delivered
+ORD10887,01-02-2025,C01021,Small Business,West,Gujarat,Ahmedabad,P010,LED Desk Lamp,Home & Kitchen,3,1299,0.05,650,40,UPI,Delivered
+ORD10888,26-08-2025,C01114,Consumer,East,Odisha,Guwahati,P010,LED Desk Lamp,Home & Kitchen,2,1299,0.1,650,40,Credit Card,Delivered
+ORD10889,11-02-2025,C01398,Consumer,North,Delhi,Ludhiana,P004,Notebook Set,Office Supplies,2,299,0.1,110,80,Cash on Delivery,Delivered
+ORD10890,14-08-2025,C01397,Consumer,West,Rajasthan,Mumbai,P009,Coffee Maker,Home & Kitchen,4,2799,0.15,1510,0,Credit Card,Delivered
+ORD10891,19-11-2025,C01286,Small Business,North,Punjab,Delhi,P012,Resistance Bands,Sports,3,449,0.15,170,0,UPI,Delivered
+ORD10892,04-12-2025,C01295,Consumer,North,Punjab,Noida,P012,Resistance Bands,Sports,4,449,0.15,170,40,UPI,Returned
+ORD10893,28-02-2025,C01250,Consumer,South,Tamil Nadu,Coimbatore,P007,Cotton T-Shirt,Fashion,2,699,0.05,310,80,Credit Card,Delivered
+ORD10894,03-12-2025,C01099,Small Business,East,Bihar,Bhubaneswar,P008,Water Bottle,Home & Kitchen,4,499,0.15,190,40,Debit Card,Delivered
+ORD10895,07-08-2025,C01444,Consumer,East,Bihar,Guwahati,P005,Desk Organizer,Office Supplies,1,599,0.1,260,0,Net Banking,Delivered
+ORD10896,13-10-2025,C01027,Corporate,West,Rajasthan,Pune,P012,Resistance Bands,Sports,4,449,0.15,170,60,Credit Card,Returned
+ORD10897,18-04-2025,C01327,Consumer,South,Karnataka,Hyderabad,P005,Desk Organizer,Office Supplies,1,599,0.15,260,60,UPI,Delivered
+ORD10898,03-03-2025,C01431,Corporate,North,Punjab,Chandigarh,P002,Bluetooth Headphones,Electronics,4,2499,0.15,1320,60,Debit Card,Cancelled
+ORD10899,30-07-2025,C01002,Small Business,North,Delhi,Delhi,P008,Water Bottle,Home & Kitchen,3,499,0.05,190,60,UPI,Cancelled
+ORD10900,10-08-2025,C01038,Consumer,West,Maharashtra,Pune,P005,Desk Organizer,Office Supplies,3,599,0.1,260,40,UPI,Delivered
+ORD10901,27-10-2025,C01238,Consumer,North,Punjab,Noida,P009,Coffee Maker,Home & Kitchen,2,2799,0,1510,40,Net Banking,Delivered
+ORD10902,12-10-2025,C01408,Small Business,West,Gujarat,Ahmedabad,P010,LED Desk Lamp,Home & Kitchen,2,1299,0.2,650,0,Credit Card,Delivered
+ORD10903,15-05-2025,C01231,Consumer,South,Telangana,Coimbatore,P006,Running Shoes,Fashion,3,3299,0.2,1850,80,Credit Card,Delivered
+ORD10904,24-07-2025,C01234,Small Business,North,Uttar Pradesh,Delhi,P005,Desk Organizer,Office Supplies,4,599,0.15,260,80,Credit Card,Returned
+ORD10905,09-01-2025,C01224,Consumer,East,Bihar,Patna,P010,LED Desk Lamp,Home & Kitchen,3,1299,0.1,650,0,Credit Card,Delivered
+ORD10906,24-05-2025,C01140,Corporate,North,Haryana,Ludhiana,P001,Wireless Mouse,Electronics,1,799,0.1,390,0,Credit Card,Delivered
+ORD10907,12-07-2025,C01290,Consumer,West,Maharashtra,Mumbai,P001,Wireless Mouse,Electronics,4,799,0.05,390,80,UPI,Delivered
+ORD10908,16-05-2025,C01119,Consumer,West,Maharashtra,Jaipur,P006,Running Shoes,Fashion,4,3299,0.05,1850,0,Credit Card,Returned
+ORD10909,08-10-2025,C01089,Unknown,West,Gujarat,Pune,P010,LED Desk Lamp,Home & Kitchen,2,1299,0.15,650,80,Credit Card,Delivered
+ORD10910,03-12-2025,C01353,Consumer,North,Delhi,Jalandhar,P011,Yoga Mat,Sports,3,999,0,430,40,UPI,Returned
+ORD10911,25-05-2025,C01199,Consumer,South,Tamil Nadu,Hyderabad,P007,Cotton T-Shirt,Fashion,1,699,0,310,80,Net Banking,Cancelled
+ORD10912,12-09-2025,C01387,Consumer,South,Tamil Nadu,Hyderabad,P006,Running Shoes,Fashion,3,3299,0.1,1850,100,Net Banking,Delivered
+ORD10913,26-11-2025,C01192,Consumer,East,Bihar,Kolkata,P003,USB-C Hub,Electronics,4,1899,0.15,980,40,Credit Card,Delivered
+ORD10914,01-10-2025,C01216,Consumer,East,Bihar,Guwahati,P005,Desk Organizer,Office Supplies,2,599,0.05,260,80,UPI,Processing
+ORD10915,10-09-2025,C01042,Small Business,North,Haryana,Noida,P012,Resistance Bands,Sports,1,449,0,170,100,UPI,Cancelled
+ORD10916,12-07-2025,C01091,Consumer,North,Haryana,Lucknow,P006,Running Shoes,Fashion,3,3299,0.15,1850,40,UPI,Processing
+ORD10917,10-09-2025,C01244,Corporate,East,West Bengal,Bhubaneswar,P006,Running Shoes,Fashion,3,3299,0,1850,100,Credit Card,Delivered
+ORD10918,21-01-2025,C01021,Consumer,South,Tamil Nadu,Coimbatore,P003,USB-C Hub,Electronics,1,1899,0.15,980,0,Net Banking,Delivered
+ORD10919,26-06-2025,C01309,Consumer,North,Haryana,Lucknow,P009,Coffee Maker,Home & Kitchen,3,2799,0.15,1510,100,UPI,Delivered
+ORD10920,09-08-2025,C01246,Consumer,South,Karnataka,Chennai,P001,Wireless Mouse,Electronics,2,799,0.1,390,80,Cash on Delivery,Delivered
+ORD10921,25-08-2025,C01143,Small Business,West,Gujarat,Unknown,P009,Coffee Maker,Home & Kitchen,4,2799,0.05,1510,100,UPI,Returned
+ORD10922,27-02-2025,C01163,Corporate,North,Punjab,Chandigarh,P010,LED Desk Lamp,Home & Kitchen,4,1299,0.1,650,80,UPI,Delivered
+ORD10923,20-09-2025,C01148,Consumer,South,Telangana,Bengaluru,P004,Notebook Set,Office Supplies,2,299,0.15,110,60,UPI,Delivered
+ORD10924,02-12-2025,C01020,Consumer,West,Rajasthan,Jaipur,P008,Water Bottle,Home & Kitchen,2,499,0,190,100,Credit Card,Delivered
+ORD10925,06-04-2025,C01089,Corporate,South,Karnataka,Hyderabad,P001,Wireless Mouse,Electronics,2,799,0,390,80,UPI,Delivered
+ORD10926,03-02-2025,C01140,Consumer,West,Maharashtra,Surat,P008,Water Bottle,Home & Kitchen,3,499,0.05,190,60,Debit Card,Delivered
+ORD10927,16-01-2025,C01038,Consumer,North,Punjab,Delhi,P012,Resistance Bands,Sports,4,449,0.1,170,0,Cash on Delivery,Processing
+ORD10928,16-06-2025,C01332,Consumer,North,Delhi,Delhi,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.05,650,40,UPI,Delivered
+ORD10929,15-09-2025,C01241,Consumer,South,Telangana,Bengaluru,P004,Notebook Set,Office Supplies,1,299,0.15,110,100,Debit Card,Delivered
+ORD10930,07-10-2025,C01162,Corporate,North,Haryana,Noida,P005,Desk Organizer,Office Supplies,4,599,0.05,260,100,Debit Card,Processing
+ORD10931,10-03-2025,C01373,Consumer,South,Telangana,Unknown,P005,Desk Organizer,Office Supplies,4,599,0.1,260,0,Credit Card,Cancelled
+ORD10932,13-10-2025,C01244,Small Business,East,West Bengal,Patna,P002,Bluetooth Headphones,Electronics,4,2499,0.15,1320,60,Debit Card,Delivered
+ORD10933,24-10-2025,C01381,Consumer,West,Rajasthan,Ahmedabad,P011,Yoga Mat,Sports,1,999,0,430,40,Debit Card,Delivered
+ORD10934,13-10-2025,C01117,Consumer,West,Gujarat,Mumbai,P001,Wireless Mouse,Electronics,1,799,0,390,40,UPI,Delivered
+ORD10935,16-08-2025,C01164,Consumer,North,Delhi,Delhi,P002,Bluetooth Headphones,Electronics,3,2499,0.1,1320,0,Cash on Delivery,Delivered
+ORD10936,13-06-2025,C01313,Small Business,West,Gujarat,Mumbai,P004,Notebook Set,Office Supplies,4,299,0.1,110,0,Net Banking,Delivered
+ORD10937,12-05-2025,C01048,Consumer,North,Haryana,Ludhiana,P005,Desk Organizer,Office Supplies,2,599,0.2,260,40,Debit Card,Delivered
+ORD10938,05-09-2025,C01367,Consumer,South,Karnataka,Chennai,P009,Coffee Maker,Home & Kitchen,3,2799,0.15,1510,80,UPI,Delivered
+ORD10939,06-01-2025,C01405,Small Business,South,Tamil Nadu,Coimbatore,P009,Coffee Maker,Home & Kitchen,3,2799,0.15,1510,40,Credit Card,Cancelled
+ORD10940,26-05-2025,C01340,Small Business,East,West Bengal,Bhubaneswar,P006,Running Shoes,Fashion,4,3299,0.15,1850,100,Debit Card,Returned
+ORD10941,24-07-2025,C01043,Consumer,East,West Bengal,Patna,P003,USB-C Hub,Electronics,2,1899,0.15,980,40,Credit Card,Delivered
+ORD10942,30-12-2025,C01428,Consumer,East,West Bengal,Guwahati,P002,Bluetooth Headphones,Electronics,3,2499,0.15,1320,80,Debit Card,Delivered
+ORD10943,25-10-2025,C01265,Corporate,East,West Bengal,Bhubaneswar,P003,USB-C Hub,Electronics,1,1899,0.2,980,0,UPI,Delivered
+ORD10944,07-03-2025,C01260,Consumer,South,Tamil Nadu,Hyderabad,P005,Desk Organizer,Office Supplies,3,599,0.05,260,40,Cash on Delivery,Delivered
+ORD10945,31-03-2025,C01175,Small Business,West,Rajasthan,Ahmedabad,P006,Running Shoes,Fashion,3,3299,0.1,1850,0,UPI,Delivered
+ORD10946,16-06-2025,C01350,Consumer,West,Gujarat,Surat,P008,Water Bottle,Home & Kitchen,1,499,0.15,190,0,Net Banking,Delivered
+ORD10947,30-05-2025,C01207,Consumer,East,Odisha,Bhubaneswar,P001,Wireless Mouse,Electronics,4,799,0.2,390,40,Credit Card,Delivered
+ORD10948,21-05-2025,C01339,Small Business,West,Rajasthan,Mumbai,P012,Resistance Bands,Sports,4,449,0.15,170,60,Credit Card,Delivered
+ORD10949,17-09-2025,C01291,Consumer,East,Bihar,Guwahati,P011,Yoga Mat,Sports,1,999,0,430,60,UPI,Delivered
+ORD10950,08-11-2025,C01013,Consumer,West,Gujarat,Surat,P012,Resistance Bands,Sports,1,449,0.2,170,40,Credit Card,Processing
+ORD10951,28-06-2025,C01110,Small Business,North,Delhi,Ludhiana,P002,Bluetooth Headphones,Electronics,4,2499,0.2,1320,80,UPI,Delivered
+ORD10952,16-07-2025,C01096,Consumer,North,Punjab,Ludhiana,P008,Water Bottle,Home & Kitchen,4,499,0.2,190,0,UPI,Delivered
+ORD10953,07-04-2025,C01021,Consumer,East,Odisha,Bhubaneswar,P002,Bluetooth Headphones,Electronics,2,2499,0.15,1320,40,Cash on Delivery,Delivered
+ORD10954,15-06-2025,C01102,Consumer,North,Delhi,Noida,P006,Running Shoes,Fashion,3,3299,0.1,1850,40,Net Banking,Delivered
+ORD10955,08-08-2025,C01118,Corporate,West,Rajasthan,Mumbai,P005,Desk Organizer,Office Supplies,3,599,0.2,260,80,Credit Card,Delivered
+ORD10956,03-05-2025,C01426,Corporate,West,Gujarat,Surat,P012,Resistance Bands,Sports,3,449,0.05,170,0,Cash on Delivery,Delivered
+ORD10957,03-06-2025,C01274,Corporate,South,Telangana,Coimbatore,P005,Desk Organizer,Office Supplies,1,599,0.05,260,0,Net Banking,Delivered
+ORD10958,21-04-2025,C01197,Consumer,West,Rajasthan,Mumbai,P010,LED Desk Lamp,Home & Kitchen,3,1299,0,650,40,UPI,Delivered
+ORD10959,04-05-2025,C01263,Consumer,South,Karnataka,Coimbatore,P009,Coffee Maker,Home & Kitchen,3,2799,0.05,1510,100,Credit Card,Delivered
+ORD10960,09-07-2025,C01143,Small Business,West,Rajasthan,Jaipur,P002,Bluetooth Headphones,Electronics,4,2499,0.1,1320,40,UPI,Delivered
+ORD10961,23-05-2025,C01105,Consumer,West,Gujarat,Jaipur,P009,Coffee Maker,Home & Kitchen,1,2799,0,1510,80,Cash on Delivery,Delivered
+ORD10962,01-11-2025,C01106,Consumer,West,Gujarat,Mumbai,P009,Coffee Maker,Home & Kitchen,4,2799,0.1,1510,0,Cash on Delivery,Delivered
+ORD10963,28-07-2025,C01177,Corporate,West,Rajasthan,Ahmedabad,P003,USB-C Hub,Electronics,2,1899,0.05,980,40,Credit Card,Cancelled
+ORD10964,01-09-2025,C01188,Corporate,West,Rajasthan,Surat,P001,Wireless Mouse,Electronics,2,799,0.1,390,100,UPI,Cancelled
+ORD10965,26-11-2025,C01282,Consumer,West,Rajasthan,Pune,P011,Yoga Mat,Sports,3,999,0,430,40,Cash on Delivery,Delivered
+ORD10966,27-11-2025,C01323,Consumer,South,Tamil Nadu,Coimbatore,P001,Wireless Mouse,Electronics,2,799,0.05,390,80,Cash on Delivery,Delivered
+ORD10967,22-12-2025,C01274,Consumer,South,Telangana,Coimbatore,P002,Bluetooth Headphones,Electronics,4,2499,0,1320,0,Credit Card,Returned
+ORD10968,13-12-2025,C01049,Consumer,West,Rajasthan,Ahmedabad,P007,Cotton T-Shirt,Fashion,4,699,0.05,310,0,Debit Card,Delivered
+ORD10969,13-12-2025,C01104,Small Business,South,Karnataka,Hyderabad,P001,Wireless Mouse,Electronics,1,799,0,390,100,UPI,Cancelled
+ORD10970,29-07-2025,C01401,Small Business,West,Maharashtra,Mumbai,P011,Yoga Mat,Sports,3,999,0.05,430,100,UPI,Processing
+ORD10971,03-03-2025,C01033,Consumer,North,Delhi,Chandigarh,P005,Desk Organizer,Office Supplies,4,599,0.05,260,0,Debit Card,Returned
+ORD10972,02-10-2025,C01272,Corporate,South,Karnataka,Bengaluru,P002,Bluetooth Headphones,Electronics,1,2499,0.15,1320,60,UPI,Delivered
+ORD10973,30-10-2025,C01300,Small Business,East,Odisha,Kolkata,P010,LED Desk Lamp,Home & Kitchen,4,1299,0.2,650,80,UPI,Delivered
+ORD10974,28-04-2025,C01404,Consumer,North,Haryana,Lucknow,P009,Coffee Maker,Home & Kitchen,4,2799,0.1,1510,60,Debit Card,Cancelled
+ORD10975,28-04-2025,C01267,Consumer,West,Gujarat,Mumbai,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.05,650,80,Credit Card,Cancelled
+ORD10976,26-09-2025,C01426,Consumer,West,Rajasthan,Jaipur,P003,USB-C Hub,Electronics,1,1899,0.1,980,0,Debit Card,Delivered
+ORD10977,03-09-2025,C01002,Corporate,North,Punjab,Chandigarh,P011,Yoga Mat,Sports,4,999,0.05,430,100,Credit Card,Delivered
+ORD10978,15-06-2025,C01287,Small Business,North,Haryana,Noida,P003,USB-C Hub,Electronics,3,1899,0.1,980,100,UPI,Delivered
+ORD10979,23-04-2025,C01247,Small Business,North,Delhi,Ludhiana,P003,USB-C Hub,Electronics,3,1899,0.15,980,80,UPI,Delivered
+ORD10980,11-10-2025,C01341,Corporate,North,Punjab,Jalandhar,P006,Running Shoes,Fashion,4,3299,0.15,1850,60,Net Banking,Delivered
+ORD10981,11-03-2025,C01037,Consumer,South,Karnataka,Hyderabad,P004,Notebook Set,Office Supplies,4,299,0.1,110,40,UPI,Delivered
+ORD10982,24-06-2025,C01151,Consumer,South,Telangana,Hyderabad,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.1,650,100,Credit Card,Delivered
+ORD10983,21-02-2025,C01023,Small Business,North,Delhi,Noida,P009,Coffee Maker,Home & Kitchen,1,2799,0.15,1510,80,Credit Card,Returned
+ORD10984,01-11-2025,C01011,Consumer,South,Karnataka,Hyderabad,P003,USB-C Hub,Electronics,1,1899,0.15,980,100,Credit Card,Delivered
+ORD10985,22-07-2025,C01054,Consumer,East,West Bengal,Kolkata,P005,Desk Organizer,Office Supplies,4,599,0.15,260,40,Credit Card,Delivered
+ORD10986,03-04-2025,C01100,Corporate,West,Rajasthan,Ahmedabad,P006,Running Shoes,Fashion,3,3299,0.1,1850,60,Credit Card,Delivered
+ORD10987,26-07-2025,C01141,Consumer,North,Punjab,Lucknow,P002,Bluetooth Headphones,Electronics,4,2499,0,1320,40,Credit Card,Delivered
+ORD10988,11-02-2025,C01033,Consumer,South,Telangana,Bengaluru,P007,Cotton T-Shirt,Fashion,2,699,0.05,310,60,Credit Card,Delivered
+ORD10989,25-12-2025,C01227,Consumer,South,Tamil Nadu,Coimbatore,P011,Yoga Mat,Sports,2,999,0,430,80,Net Banking,Delivered
+ORD10990,12-11-2025,C01429,Consumer,South,Telangana,Chennai,P012,Resistance Bands,Sports,4,449,0.1,170,80,UPI,Delivered
+ORD10991,30-10-2025,C01386,Consumer,East,West Bengal,Patna,P004,Notebook Set,Office Supplies,4,299,0.05,110,0,Debit Card,Processing
+ORD10992,23-04-2025,C01253,Small Business,West,Maharashtra,Ahmedabad,P011,Yoga Mat,Sports,3,999,0.15,430,60,UPI,Delivered
+ORD10993,19-11-2025,C01344,Consumer,South,Tamil Nadu,Coimbatore,P006,Running Shoes,Fashion,4,3299,0.15,1850,60,UPI,Delivered
+ORD10994,04-01-2025,C01415,Consumer,West,Rajasthan,Mumbai,P012,Resistance Bands,Sports,2,449,0.05,170,60,Debit Card,Delivered
+ORD10995,17-10-2025,C01041,Small Business,East,Bihar,Kolkata,P004,Notebook Set,Office Supplies,3,299,0,110,60,Cash on Delivery,Cancelled
+ORD10996,14-09-2025,C01214,Corporate,South,Tamil Nadu,Chennai,P001,Wireless Mouse,Electronics,3,799,0.15,390,100,Debit Card,Delivered
+ORD10997,23-05-2025,C01236,Consumer,West,Maharashtra,Surat,P001,Wireless Mouse,Electronics,3,799,0.05,390,100,UPI,Delivered
+ORD10998,06-07-2025,C01027,Corporate,North,Haryana,Jalandhar,P005,Desk Organizer,Office Supplies,4,599,0.05,260,0,UPI,Returned
+ORD10999,20-07-2025,C01378,Consumer,South,Karnataka,Coimbatore,P010,LED Desk Lamp,Home & Kitchen,3,1299,0.2,650,0,UPI,Cancelled
+ORD11000,02-01-2025,C01283,Consumer,West,Gujarat,Mumbai,P009,Coffee Maker,Home & Kitchen,4,2799,0.1,1510,100,Credit Card,Delivered
+ORD11001,07-01-2025,C01073,Corporate,South,Tamil Nadu,Chennai,P012,Resistance Bands,Sports,4,449,0.1,170,40,UPI,Processing
+ORD11002,01-05-2025,C01351,Small Business,East,Bihar,Bhubaneswar,P007,Cotton T-Shirt,Fashion,2,699,0.1,310,40,Credit Card,Cancelled
+ORD11003,01-03-2025,C01048,Consumer,West,Rajasthan,Surat,P003,USB-C Hub,Electronics,1,1899,0.1,980,60,UPI,Returned
+ORD11004,01-04-2025,C01329,Corporate,South,Karnataka,Chennai,P005,Desk Organizer,Office Supplies,3,599,0.1,260,0,UPI,Cancelled
+ORD11005,27-09-2025,C01051,Consumer,North,Punjab,Ludhiana,P001,Wireless Mouse,Electronics,4,799,0.2,390,0,UPI,Delivered
+ORD11006,05-11-2025,C01388,Consumer,East,Odisha,Guwahati,P003,USB-C Hub,Electronics,2,1899,0.1,980,80,Debit Card,Delivered
+ORD11007,26-08-2025,C01320,Consumer,South,Tamil Nadu,Hyderabad,P005,Desk Organizer,Office Supplies,3,599,0.15,260,100,UPI,Cancelled
+ORD11008,09-06-2025,C01078,Consumer,West,Maharashtra,Ahmedabad,P009,Coffee Maker,Home & Kitchen,1,2799,0.15,1510,40,Cash on Delivery,Delivered
+ORD11009,11-09-2025,C01283,Corporate,South,Tamil Nadu,Chennai,P010,LED Desk Lamp,Home & Kitchen,2,1299,0.2,650,60,Credit Card,Delivered
+ORD11010,13-04-2025,C01205,Consumer,North,Delhi,Ludhiana,P012,Resistance Bands,Sports,3,449,0,170,60,UPI,Returned
+ORD11011,13-05-2025,C01198,Corporate,North,Punjab,Delhi,P008,Water Bottle,Home & Kitchen,1,499,0.05,190,60,Net Banking,Delivered
+ORD11012,27-04-2025,C01374,Consumer,North,Delhi,Jalandhar,P001,Wireless Mouse,Electronics,4,799,0.1,390,60,Credit Card,Delivered
+ORD11013,20-04-2025,C01298,Consumer,East,West Bengal,Bhubaneswar,P003,USB-C Hub,Electronics,2,1899,0.05,980,80,UPI,Delivered
+ORD11014,14-09-2025,C01280,Corporate,South,Karnataka,Coimbatore,P004,Notebook Set,Office Supplies,3,299,0,110,60,Debit Card,Delivered
+ORD11015,23-09-2025,C01271,Corporate,East,Odisha,Patna,P011,Yoga Mat,Sports,1,999,0,430,100,UPI,Cancelled
+ORD11016,30-10-2025,C01150,Consumer,West,Gujarat,Surat,P001,Wireless Mouse,Electronics,4,799,0.1,390,80,UPI,Delivered
+ORD11017,06-04-2025,C01242,Consumer,West,Gujarat,Surat,P008,Water Bottle,Home & Kitchen,1,499,0,190,40,UPI,Delivered
+ORD11018,20-08-2025,C01188,Corporate,West,Gujarat,Pune,P001,Wireless Mouse,Electronics,3,799,0,390,40,Cash on Delivery,Processing
+ORD11019,13-02-2025,C01094,Consumer,West,Maharashtra,Ahmedabad,P005,Desk Organizer,Office Supplies,2,599,0,260,100,UPI,Delivered
+ORD11020,06-05-2025,C01221,Consumer,East,Bihar,Patna,P006,Running Shoes,Fashion,4,3299,0,1850,80,Credit Card,Cancelled
+ORD11021,25-01-2025,C01444,Consumer,West,Gujarat,Jaipur,P002,Bluetooth Headphones,Electronics,3,2499,0,1320,0,Debit Card,Delivered
+ORD11022,10-03-2025,C01279,Small Business,South,Telangana,Chennai,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.1,650,40,UPI,Returned
+ORD11023,04-04-2025,C01372,Consumer,North,Punjab,Jalandhar,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.1,650,80,Net Banking,Delivered
+ORD11024,20-06-2025,C01105,Consumer,North,Punjab,Ludhiana,P001,Wireless Mouse,Electronics,2,799,0,390,60,UPI,Delivered
+ORD11025,24-06-2025,C01058,Consumer,West,Maharashtra,Pune,P005,Desk Organizer,Office Supplies,3,599,0,260,80,UPI,Returned
+ORD11026,21-05-2025,C01167,Consumer,South,Karnataka,Bengaluru,P009,Coffee Maker,Home & Kitchen,1,2799,0,1510,60,UPI,Returned
+ORD11027,29-06-2025,C01338,Small Business,South,Telangana,Coimbatore,P004,Notebook Set,Office Supplies,2,299,0.1,110,80,UPI,Delivered
+ORD11028,08-01-2025,C01335,Corporate,North,Haryana,Jalandhar,P005,Desk Organizer,Office Supplies,3,599,0.05,260,40,Credit Card,Delivered
+ORD11029,14-10-2025,C01004,Consumer,South,Telangana,Hyderabad,P001,Wireless Mouse,Electronics,2,799,0.1,390,100,Credit Card,Delivered
+ORD11030,02-01-2025,C01234,Consumer,East,Odisha,Guwahati,P007,Cotton T-Shirt,Fashion,4,699,0.1,310,80,Net Banking,Delivered
+ORD11031,28-03-2025,C01075,Consumer,North,Uttar Pradesh,Delhi,P011,Yoga Mat,Sports,2,999,0.05,430,0,UPI,Delivered
+ORD11032,29-09-2025,C01414,Consumer,West,Rajasthan,Jaipur,P002,Bluetooth Headphones,Electronics,2,2499,0.15,1320,0,UPI,Processing
+ORD11033,05-09-2025,C01305,Consumer,South,Karnataka,Coimbatore,P007,Cotton T-Shirt,Fashion,1,699,0,310,40,UPI,Delivered
+ORD11034,28-07-2025,C01216,Consumer,North,Delhi,Ludhiana,P011,Yoga Mat,Sports,4,999,0.05,430,80,Debit Card,Delivered
+ORD11035,26-10-2025,C01385,Corporate,East,Bihar,Bhubaneswar,P011,Yoga Mat,Sports,1,999,0.05,430,40,Credit Card,Delivered
+ORD11036,20-04-2025,C01428,Consumer,North,Haryana,Lucknow,P008,Water Bottle,Home & Kitchen,2,499,0,190,40,Net Banking,Delivered
+ORD11037,09-01-2025,C01410,Corporate,South,Tamil Nadu,Coimbatore,P010,LED Desk Lamp,Home & Kitchen,2,1299,0.15,650,40,Cash on Delivery,Processing
+ORD11038,10-07-2025,C01097,Small Business,West,Rajasthan,Mumbai,P008,Water Bottle,Home & Kitchen,4,499,0.15,190,40,Credit Card,Delivered
+ORD11039,27-09-2025,C01395,Small Business,East,Bihar,Kolkata,P010,LED Desk Lamp,Home & Kitchen,3,1299,0.1,650,80,UPI,Delivered
+ORD11040,28-07-2025,C01157,Corporate,North,Punjab,Ludhiana,P012,Resistance Bands,Sports,3,449,0.05,170,80,UPI,Delivered
+ORD11041,07-03-2025,C01067,Corporate,North,Punjab,Delhi,P001,Wireless Mouse,Electronics,2,799,0.1,390,80,Credit Card,Returned
+ORD11042,10-04-2025,C01115,Consumer,East,West Bengal,Patna,P010,LED Desk Lamp,Home & Kitchen,2,1299,0,650,60,UPI,Cancelled
+ORD11043,16-12-2025,C01094,Consumer,North,Uttar Pradesh,Lucknow,P001,Wireless Mouse,Electronics,2,799,0,390,60,UPI,Delivered
+ORD11044,03-11-2025,C01224,Consumer,North,Delhi,Jalandhar,P008,Water Bottle,Home & Kitchen,2,499,0.05,190,100,UPI,Delivered
+ORD11045,09-01-2025,C01396,Consumer,West,Gujarat,Ahmedabad,P005,Desk Organizer,Office Supplies,4,599,0.1,260,0,Cash on Delivery,Delivered
+ORD11046,23-02-2025,C01319,Consumer,North,Punjab,Noida,P009,Coffee Maker,Home & Kitchen,2,2799,0,1510,80,UPI,Returned
+ORD11047,15-09-2025,C01111,Consumer,South,Tamil Nadu,Bengaluru,P001,Wireless Mouse,Electronics,1,799,0.05,390,60,UPI,Delivered
+ORD11048,03-06-2025,C01314,Small Business,North,Haryana,Noida,P004,Notebook Set,Office Supplies,4,299,0.15,110,40,Credit Card,Returned
+ORD11049,11-06-2025,C01166,Corporate,North,Delhi,Chandigarh,P011,Yoga Mat,Sports,4,999,0.1,430,80,UPI,Delivered
+ORD11050,13-03-2025,C01214,Corporate,North,Haryana,Ludhiana,P006,Running Shoes,Fashion,4,3299,0.1,1850,0,UPI,Delivered
+ORD11051,21-06-2025,C01434,Consumer,South,Telangana,Hyderabad,P008,Water Bottle,Home & Kitchen,3,499,0.05,190,100,UPI,Processing
+ORD11052,21-06-2025,C01388,Consumer,South,Karnataka,Chennai,P004,Notebook Set,Office Supplies,4,299,0,110,100,UPI,Delivered
+ORD11053,26-01-2025,C01354,Consumer,South,Telangana,Hyderabad,P004,Notebook Set,Office Supplies,4,299,0.1,110,40,UPI,Delivered
+ORD11054,23-06-2025,C01306,Consumer,West,Gujarat,Pune,P006,Running Shoes,Fashion,2,3299,0.2,1850,80,Debit Card,Delivered
+ORD11055,14-08-2025,C01169,Consumer,North,Delhi,Chandigarh,P008,Water Bottle,Home & Kitchen,4,499,0.1,190,0,Credit Card,Delivered
+ORD11056,08-10-2025,C01386,Corporate,East,Bihar,Guwahati,P003,USB-C Hub,Electronics,3,1899,0.15,980,0,UPI,Delivered
+ORD11057,12-01-2025,C01323,Consumer,East,Odisha,Bhubaneswar,P001,Wireless Mouse,Electronics,3,799,0.1,390,40,Net Banking,Delivered
+ORD11058,03-07-2025,C01032,Consumer,South,Karnataka,Bengaluru,P008,Water Bottle,Home & Kitchen,2,499,0.2,190,100,UPI,Delivered
+ORD11059,14-05-2025,C01421,Consumer,West,Maharashtra,Surat,P010,LED Desk Lamp,Home & Kitchen,4,1299,0.15,650,80,Net Banking,Delivered
+ORD11060,30-06-2025,C01357,Consumer,West,Rajasthan,Surat,P008,Water Bottle,Home & Kitchen,1,499,0,190,60,Debit Card,Delivered
+ORD11061,13-06-2025,C01401,Small Business,South,Karnataka,Coimbatore,P009,Coffee Maker,Home & Kitchen,1,2799,0.05,1510,40,Credit Card,Delivered
+ORD11062,09-07-2025,C01274,Consumer,South,Telangana,Coimbatore,P008,Water Bottle,Home & Kitchen,2,499,0.2,190,80,Credit Card,Delivered
+ORD11063,29-10-2025,C01036,Small Business,North,Haryana,Chandigarh,P001,Wireless Mouse,Electronics,3,799,0.05,390,0,Credit Card,Delivered
+ORD11064,01-05-2025,C01133,Consumer,East,West Bengal,Kolkata,P011,Yoga Mat,Sports,3,999,0.05,430,0,UPI,Delivered
+ORD11065,23-04-2025,C01120,Small Business,North,Delhi,Chandigarh,P001,Wireless Mouse,Electronics,2,799,0.05,390,60,Credit Card,Cancelled
+ORD11066,11-04-2025,C01235,Small Business,South,Tamil Nadu,Bengaluru,P002,Bluetooth Headphones,Electronics,4,2499,0.15,1320,0,Net Banking,Returned
+ORD11067,01-12-2025,C01355,Consumer,West,Maharashtra,Pune,P007,Cotton T-Shirt,Fashion,1,699,0,310,40,Debit Card,Delivered
+ORD11068,26-01-2025,C01059,Corporate,North,Delhi,Delhi,P008,Water Bottle,Home & Kitchen,2,499,0.1,190,0,Net Banking,Delivered
+ORD11069,12-01-2025,C01211,Consumer,West,Rajasthan,Pune,P009,Coffee Maker,Home & Kitchen,4,2799,0.05,1510,100,UPI,Delivered
+ORD11070,10-01-2025,C01417,Consumer,South,Tamil Nadu,Chennai,P001,Wireless Mouse,Electronics,3,799,0.05,390,0,UPI,Delivered
+ORD11071,07-08-2025,C01175,Small Business,West,Gujarat,Pune,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.1,650,100,Credit Card,Delivered
+ORD11072,10-12-2025,C01239,Corporate,South,Tamil Nadu,Unknown,P007,Cotton T-Shirt,Fashion,3,699,0,310,40,Cash on Delivery,Delivered
+ORD11073,01-07-2025,C01196,Consumer,West,Maharashtra,Ahmedabad,P009,Coffee Maker,Home & Kitchen,1,2799,0.15,1510,100,Net Banking,Delivered
+ORD11074,15-10-2025,C01065,Small Business,East,Odisha,Bhubaneswar,P008,Water Bottle,Home & Kitchen,4,499,0.05,190,40,Debit Card,Delivered
+ORD11075,26-08-2025,C01331,Consumer,North,Punjab,Jalandhar,P003,USB-C Hub,Electronics,1,1899,0.05,980,60,Credit Card,Delivered
+ORD11076,10-12-2025,C01015,Consumer,West,Rajasthan,Mumbai,P009,Coffee Maker,Home & Kitchen,1,2799,0.05,1510,80,UPI,Delivered
+ORD11077,29-03-2025,C01166,Consumer,West,Gujarat,Pune,P006,Running Shoes,Fashion,1,3299,0,1850,80,Cash on Delivery,Delivered
+ORD11078,29-09-2025,C01131,Consumer,East,West Bengal,Kolkata,P007,Cotton T-Shirt,Fashion,2,699,0,310,40,Net Banking,Delivered
+ORD11079,31-07-2025,C01179,Consumer,West,Rajasthan,Mumbai,P012,Resistance Bands,Sports,1,449,0.1,170,80,UPI,Delivered
+ORD11080,07-04-2025,C01434,Consumer,North,Uttar Pradesh,Jalandhar,P004,Notebook Set,Office Supplies,1,299,0.15,110,60,Net Banking,Delivered
+ORD11081,05-06-2025,C01181,Corporate,North,Punjab,Lucknow,P006,Running Shoes,Fashion,3,3299,0.2,1850,60,Debit Card,Delivered
+ORD11082,12-08-2025,C01423,Consumer,South,Tamil Nadu,Hyderabad,P009,Coffee Maker,Home & Kitchen,2,2799,0.05,1510,60,UPI,Delivered
+ORD11083,31-03-2025,C01225,Small Business,West,Rajasthan,Ahmedabad,P004,Notebook Set,Office Supplies,3,299,0,110,40,UPI,Returned
+ORD11084,06-12-2025,C01107,Small Business,South,Telangana,Coimbatore,P005,Desk Organizer,Office Supplies,2,599,0,260,40,UPI,Delivered
+ORD11085,03-01-2025,C01442,Corporate,South,Telangana,Bengaluru,P002,Bluetooth Headphones,Electronics,4,2499,0.2,1320,0,UPI,Delivered
+ORD11086,19-05-2025,C01408,Corporate,South,Telangana,Coimbatore,P012,Resistance Bands,Sports,1,449,0.15,170,80,Credit Card,Delivered
+ORD11087,17-10-2025,C01410,Consumer,South,Tamil Nadu,Chennai,P008,Water Bottle,Home & Kitchen,4,499,0,190,40,Net Banking,Processing
+ORD11088,24-11-2025,C01343,Consumer,West,Maharashtra,Mumbai,P009,Coffee Maker,Home & Kitchen,2,2799,0,1510,60,Credit Card,Delivered
+ORD11089,16-08-2025,C01109,Corporate,South,Telangana,Coimbatore,P005,Desk Organizer,Office Supplies,1,599,0.05,260,40,UPI,Delivered
+ORD11090,09-04-2025,C01182,Consumer,East,Odisha,Bhubaneswar,P010,LED Desk Lamp,Home & Kitchen,2,1299,0.05,650,80,Net Banking,Delivered
+ORD11091,18-09-2025,C01384,Small Business,West,Maharashtra,Mumbai,P003,USB-C Hub,Electronics,3,1899,0.15,980,80,Cash on Delivery,Delivered
+ORD11092,07-01-2025,C01081,Consumer,South,Karnataka,Coimbatore,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.15,650,100,Cash on Delivery,Processing
+ORD11093,23-06-2025,C01220,Small Business,North,Punjab,Delhi,P006,Running Shoes,Fashion,1,3299,0,1850,100,UPI,Delivered
+ORD11094,20-10-2025,C01099,Consumer,East,West Bengal,Guwahati,P005,Desk Organizer,Office Supplies,3,599,0,260,0,Cash on Delivery,Delivered
+ORD11095,04-02-2025,C01166,Consumer,South,Tamil Nadu,Bengaluru,P007,Cotton T-Shirt,Fashion,4,699,0,310,80,Net Banking,Cancelled
+ORD11096,03-12-2025,C01302,Consumer,West,Gujarat,Surat,P006,Running Shoes,Fashion,3,3299,0,1850,60,UPI,Processing
+ORD11097,20-11-2025,C01350,Corporate,West,Maharashtra,Pune,P006,Running Shoes,Fashion,4,3299,0,1850,60,Debit Card,Delivered
+ORD11098,20-06-2025,C01232,Consumer,West,Maharashtra,Mumbai,P002,Bluetooth Headphones,Electronics,3,2499,0,1320,80,UPI,Delivered
+ORD11099,12-08-2025,C01373,Consumer,South,Karnataka,Hyderabad,P001,Wireless Mouse,Electronics,1,799,0.05,390,80,UPI,Delivered
+ORD11100,09-05-2025,C01007,Consumer,East,Bihar,Patna,P004,Notebook Set,Office Supplies,1,299,0.1,110,100,Debit Card,Delivered
+ORD11101,11-10-2025,C01157,Corporate,West,Maharashtra,Pune,P001,Wireless Mouse,Electronics,3,799,0.1,390,80,Debit Card,Delivered
+ORD11102,27-09-2025,C01013,Consumer,North,Delhi,Jalandhar,P012,Resistance Bands,Sports,2,449,0.05,170,80,UPI,Delivered
+ORD11103,26-10-2025,C01347,Consumer,South,Karnataka,Hyderabad,P005,Desk Organizer,Office Supplies,1,599,0.15,260,0,Credit Card,Delivered
+ORD11104,09-01-2025,C01059,Consumer,East,West Bengal,Patna,P012,Resistance Bands,Sports,1,449,0.05,170,60,Credit Card,Cancelled
+ORD11105,24-06-2025,C01400,Consumer,West,Rajasthan,Mumbai,P001,Wireless Mouse,Electronics,4,799,0.15,390,40,Net Banking,Delivered
+ORD11106,05-03-2025,C01156,Small Business,North,Delhi,Jalandhar,P008,Water Bottle,Home & Kitchen,3,499,0.1,190,80,Debit Card,Delivered
+ORD11107,30-08-2025,C01209,Consumer,West,Rajasthan,Ahmedabad,P008,Water Bottle,Home & Kitchen,3,499,0.1,190,80,Debit Card,Delivered
+ORD11108,13-09-2025,C01276,Small Business,West,Rajasthan,Jaipur,P002,Bluetooth Headphones,Electronics,2,2499,0,1320,60,Credit Card,Delivered
+ORD11109,12-07-2025,C01025,Consumer,East,Bihar,Kolkata,P008,Water Bottle,Home & Kitchen,1,499,0,190,40,Net Banking,Delivered
+ORD11110,01-04-2025,C01122,Consumer,West,Gujarat,Jaipur,P008,Water Bottle,Home & Kitchen,3,499,0.15,190,60,Credit Card,Delivered
+ORD11111,22-07-2025,C01340,Consumer,North,Punjab,Delhi,P003,USB-C Hub,Electronics,3,1899,0.1,980,0,Debit Card,Delivered
+ORD11112,26-05-2025,C01306,Consumer,South,Tamil Nadu,Chennai,P012,Resistance Bands,Sports,2,449,0.1,170,40,Cash on Delivery,Delivered
+ORD11113,20-10-2025,C01240,Consumer,South,Karnataka,Bengaluru,P008,Water Bottle,Home & Kitchen,1,499,0,190,80,Cash on Delivery,Cancelled
+ORD11114,10-02-2025,C01173,Consumer,North,Uttar Pradesh,Lucknow,P008,Water Bottle,Home & Kitchen,2,499,0,190,40,Debit Card,Delivered
+ORD11115,24-03-2025,C01044,Consumer,South,Telangana,Chennai,P008,Water Bottle,Home & Kitchen,4,499,0,190,40,Credit Card,Delivered
+ORD11116,26-12-2025,C01248,Small Business,West,Gujarat,Mumbai,P012,Resistance Bands,Sports,3,449,0.2,170,80,Debit Card,Delivered
+ORD11117,23-08-2025,C01431,Consumer,West,Gujarat,Surat,P012,Resistance Bands,Sports,1,449,0.15,170,0,Credit Card,Delivered
+ORD11118,12-10-2025,C01346,Consumer,North,Uttar Pradesh,Chandigarh,P011,Yoga Mat,Sports,1,999,0,430,80,Debit Card,Delivered
+ORD11119,17-03-2025,C01282,Consumer,West,Gujarat,Jaipur,P003,USB-C Hub,Electronics,4,1899,0.1,980,0,Credit Card,Delivered
+ORD11120,07-01-2025,C01237,Small Business,North,Uttar Pradesh,Chandigarh,P001,Wireless Mouse,Electronics,4,799,0,390,40,UPI,Delivered
+ORD11121,01-12-2025,C01015,Consumer,South,Telangana,Hyderabad,P011,Yoga Mat,Sports,4,999,0.1,430,0,UPI,Returned
+ORD11122,23-05-2025,C01225,Consumer,North,Uttar Pradesh,Jalandhar,P007,Cotton T-Shirt,Fashion,3,699,0.1,310,100,UPI,Returned
+ORD11123,28-03-2025,C01040,Small Business,South,Karnataka,Chennai,P004,Notebook Set,Office Supplies,1,299,0.2,110,60,Credit Card,Delivered
+ORD11124,24-11-2025,C01231,Small Business,South,Karnataka,Bengaluru,P007,Cotton T-Shirt,Fashion,3,699,0.1,310,0,Debit Card,Delivered
+ORD11125,23-02-2025,C01164,Consumer,North,Haryana,Noida,P008,Water Bottle,Home & Kitchen,3,499,0.1,190,80,UPI,Delivered
+ORD11126,27-10-2025,C01201,Corporate,South,Karnataka,Chennai,P009,Coffee Maker,Home & Kitchen,3,2799,0.1,1510,0,Debit Card,Delivered
+ORD11127,27-08-2025,C01324,Consumer,West,Gujarat,Mumbai,P001,Wireless Mouse,Electronics,2,799,0,390,0,UPI,Delivered
+ORD11128,23-03-2025,C01232,Corporate,South,Telangana,Chennai,P009,Coffee Maker,Home & Kitchen,1,2799,0,1510,100,UPI,Delivered
+ORD11129,10-10-2025,C01326,Small Business,North,Haryana,Delhi,P011,Yoga Mat,Sports,4,999,0,430,100,Credit Card,Delivered
+ORD11130,07-09-2025,C01082,Consumer,West,Gujarat,Pune,P006,Running Shoes,Fashion,3,3299,0.1,1850,80,Credit Card,Delivered
+ORD11131,11-12-2025,C01238,Consumer,West,Gujarat,Surat,P007,Cotton T-Shirt,Fashion,1,699,0.2,310,40,Debit Card,Delivered
+ORD11132,25-02-2025,C01312,Consumer,North,Punjab,Lucknow,P009,Coffee Maker,Home & Kitchen,2,2799,0,1510,80,UPI,Delivered
+ORD11133,13-12-2025,C01354,Consumer,South,Karnataka,Chennai,P005,Desk Organizer,Office Supplies,3,599,0.1,260,40,Debit Card,Returned
+ORD11134,09-09-2025,C01149,Consumer,East,Bihar,Guwahati,P012,Resistance Bands,Sports,1,449,0.05,170,60,Net Banking,Delivered
+ORD11135,18-04-2025,C01066,Consumer,South,Telangana,Coimbatore,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.15,650,80,Credit Card,Delivered
+ORD11136,21-01-2025,C01401,Consumer,North,Uttar Pradesh,Delhi,P006,Running Shoes,Fashion,2,3299,0.15,1850,80,Net Banking,Returned
+ORD11137,05-06-2025,C01420,Consumer,North,Haryana,Noida,P001,Wireless Mouse,Electronics,3,799,0.05,390,60,Net Banking,Delivered
+ORD11138,08-04-2025,C01171,Small Business,South,Telangana,Hyderabad,P004,Notebook Set,Office Supplies,4,299,0.2,110,40,Cash on Delivery,Cancelled
+ORD11139,15-07-2025,C01050,Corporate,West,Gujarat,Ahmedabad,P007,Cotton T-Shirt,Fashion,3,699,0.1,310,0,Credit Card,Delivered
+ORD11140,27-11-2025,C01408,Small Business,East,West Bengal,Bhubaneswar,P005,Desk Organizer,Office Supplies,2,599,0,260,100,UPI,Delivered
+ORD11141,13-06-2025,C01332,Consumer,North,Haryana,Chandigarh,P001,Wireless Mouse,Electronics,2,799,0,390,100,Credit Card,Delivered
+ORD11142,08-05-2025,C01098,Consumer,North,Uttar Pradesh,Delhi,P006,Running Shoes,Fashion,1,3299,0,1850,40,UPI,Delivered
+ORD11143,04-12-2025,C01276,Consumer,South,Karnataka,Coimbatore,P008,Water Bottle,Home & Kitchen,2,499,0.15,190,60,UPI,Delivered
+ORD11144,21-08-2025,C01040,Corporate,North,Punjab,Lucknow,P010,LED Desk Lamp,Home & Kitchen,1,1299,0.15,650,100,Credit Card,Delivered
+ORD11145,10-08-2025,C01109,Consumer,South,Telangana,Coimbatore,P004,Notebook Set,Office Supplies,1,299,0.05,110,80,UPI,Processing
+ORD11146,02-01-2025,C01290,Consumer,North,Punjab,Chandigarh,P004,Notebook Set,Office Supplies,1,299,0.1,110,80,Debit Card,Delivered
+ORD11147,21-05-2025,C01290,Corporate,West,Maharashtra,Jaipur,P006,Running Shoes,Fashion,4,3299,0.15,1850,100,Net Banking,Delivered
+ORD11148,01-12-2025,C01363,Consumer,East,West Bengal,Bhubaneswar,P011,Yoga Mat,Sports,4,999,0.05,430,60,Debit Card,Delivered
+ORD11149,28-01-2025,C01398,Corporate,North,Uttar Pradesh,Ludhiana,P011,Yoga Mat,Sports,3,999,0,430,100,Credit Card,Delivered
+ORD11150,25-05-2025,C01392,Corporate,South,Tamil Nadu,Bengaluru,P006,Running Shoes,Fashion,3,3299,0,1850,80,Credit Card,Delivered
+ORD11151,09-02-2025,C01296,Corporate,North,Haryana,Ludhiana,P003,USB-C Hub,Electronics,1,1899,0.1,980,80,Debit Card,Delivered
+ORD11152,19-01-2025,C01270,Consumer,West,Gujarat,Jaipur,P007,Cotton T-Shirt,Fashion,3,699,0,310,100,UPI,Delivered
+ORD11153,13-01-2025,C01087,Consumer,North,Punjab,Ludhiana,P004,Notebook Set,Office Supplies,3,299,0.1,110,100,Credit Card,Delivered
+ORD11154,06-03-2025,C01117,Small Business,South,Karnataka,Hyderabad,P001,Wireless Mouse,Electronics,3,799,0.1,390,80,UPI,Delivered
+ORD11155,08-10-2025,C01172,Consumer,West,Gujarat,Surat,P004,Notebook Set,Office Supplies,2,299,0.1,110,40,UPI,Delivered
+ORD11156,04-02-2025,C01422,Consumer,West,Rajasthan,Jaipur,P003,USB-C Hub,Electronics,4,1899,0.15,980,60,Credit Card,Delivered
+ORD11157,28-11-2025,C01205,Corporate,West,Maharashtra,Pune,P011,Yoga Mat,Sports,4,999,0.1,430,80,Debit Card,Returned
+ORD11158,31-07-2025,C01034,Small Business,North,Uttar Pradesh,Chandigarh,P009,Coffee Maker,Home & Kitchen,1,2799,0.05,1510,60,UPI,Delivered
+ORD11159,22-08-2025,C01249,Consumer,North,Haryana,Chandigarh,P012,Resistance Bands,Sports,3,449,0.15,170,0,UPI,Delivered
+ORD11160,02-10-2025,C01240,Corporate,West,Maharashtra,Pune,P001,Wireless Mouse,Electronics,1,799,0,390,80,Credit Card,Delivered
+ORD11161,25-02-2025,C01027,Consumer,West,Rajasthan,Ahmedabad,P002,Bluetooth Headphones,Electronics,2,2499,0.15,1320,60,Net Banking,Delivered
+ORD11162,24-10-2025,C01162,Consumer,East,Bihar,Bhubaneswar,P001,Wireless Mouse,Electronics,1,799,0.15,390,40,UPI,Returned
+ORD11163,11-11-2025,C01160,Consumer,North,Uttar Pradesh,Delhi,P009,Coffee Maker,Home & Kitchen,2,2799,0,1510,60,UPI,Cancelled
+ORD11164,26-07-2025,C01010,Consumer,South,Telangana,Coimbatore,P005,Desk Organizer,Office Supplies,4,599,0,260,60,UPI,Cancelled
+ORD11165,18-07-2025,C01295,Corporate,South,Karnataka,Coimbatore,P005,Desk Organizer,Office Supplies,3,599,0.15,260,0,UPI,Delivered
+ORD11166,15-08-2025,C01011,Corporate,West,Gujarat,Ahmedabad,P003,USB-C Hub,Electronics,3,1899,0.1,980,40,Net Banking,Delivered
+ORD11167,20-08-2025,C01114,Consumer,East,Bihar,Bhubaneswar,P007,Cotton T-Shirt,Fashion,1,699,0.05,310,40,UPI,Cancelled
+ORD11168,23-08-2025,C01324,Consumer,North,Punjab,Jalandhar,P005,Desk Organizer,Office Supplies,3,599,0.1,260,100,Debit Card,Delivered
+ORD11169,17-10-2025,C01034,Consumer,West,Maharashtra,Pune,P003,USB-C Hub,Electronics,4,1899,0.1,980,40,UPI,Delivered
+ORD11170,22-09-2025,C01279,Consumer,North,Uttar Pradesh,Delhi,P011,Yoga Mat,Sports,4,999,0.1,430,80,Credit Card,Delivered
+ORD11171,13-01-2025,C01109,Consumer,South,Telangana,Bengaluru,P003,USB-C Hub,Electronics,3,1899,0.1,980,60,Net Banking,Delivered
+ORD11172,15-08-2025,C01096,Consumer,South,Karnataka,Bengaluru,P012,Resistance Bands,Sports,2,449,0.1,170,40,Credit Card,Delivered
+ORD11173,22-02-2025,C01007,Consumer,East,Bihar,Bhubaneswar,P007,Cotton T-Shirt,Fashion,3,699,0,310,80,Credit Card,Delivered
+ORD11174,17-11-2025,C01299,Consumer,North,Delhi,Delhi,P003,USB-C Hub,Electronics,4,1899,0.05,980,80,Net Banking,Delivered
+ORD11175,15-02-2025,C01006,Consumer,West,Rajasthan,Jaipur,P010,LED Desk Lamp,Home & Kitchen,3,1299,0.2,650,80,Net Banking,Returned
+ORD11176,23-07-2025,C01221,Consumer,West,Gujarat,Ahmedabad,P012,Resistance Bands,Sports,2,449,0.05,170,0,UPI,Delivered
+ORD11177,23-04-2025,C01169,Corporate,North,Punjab,Noida,P001,Wireless Mouse,Electronics,1,799,0.05,390,60,UPI,Delivered
+ORD11178,14-05-2025,C01126,Consumer,North,Punjab,Chandigarh,P003,USB-C Hub,Electronics,2,1899,0.2,980,80,Credit Card,Delivered
+ORD11179,01-03-2025,C01047,Corporate,East,Bihar,Patna,P002,Bluetooth Headphones,Electronics,4,2499,0.1,1320,60,UPI,Delivered
+ORD11180,24-01-2025,C01001,Small Business,West,Maharashtra,Mumbai,P009,Coffee Maker,Home & Kitchen,4,2799,0,1510,0,Net Banking,Delivered
+ORD11181,30-07-2025,C01327,Small Business,South,Tamil Nadu,Coimbatore,P007,Cotton T-Shirt,Fashion,4,699,0,310,40,Debit Card,Delivered
+ORD11182,18-12-2025,C01153,Corporate,West,Gujarat,Mumbai,P011,Yoga Mat,Sports,1,999,0.05,430,40,Credit Card,Delivered
+ORD11183,06-06-2025,C01318,Consumer,East,West Bengal,Bhubaneswar,P004,Notebook Set,Office Supplies,1,299,0,110,100,Net Banking,Delivered
+ORD11184,23-11-2025,C01213,Small Business,North,Uttar Pradesh,Jalandhar,P005,Desk Organizer,Office Supplies,2,599,0.1,260,60,Net Banking,Delivered
+ORD11185,28-07-2025,C01179,Consumer,East,West Bengal,Kolkata,P004,Notebook Set,Office Supplies,1,299,0.2,110,80,Cash on Delivery,Delivered
+ORD11186,12-07-2025,C01113,Unknown,South,Tamil Nadu,Bengaluru,P007,Cotton T-Shirt,Fashion,1,699,0.1,310,80,Debit Card,Delivered
+ORD11187,24-03-2025,C01431,Corporate,North,Delhi,Noida,P012,Resistance Bands,Sports,1,449,0.1,170,100,UPI,Delivered
+ORD11188,15-10-2025,C01244,Small Business,South,Tamil Nadu,Chennai,P010,LED Desk Lamp,Home & Kitchen,1,1299,0,650,80,UPI,Processing
+ORD11189,20-02-2025,C01439,Small Business,North,Uttar Pradesh,Noida,P012,Resistance Bands,Sports,2,449,0.15,170,100,UPI,Delivered
+ORD11190,28-06-2025,C01155,Consumer,East,Bihar,Guwahati,P008,Water Bottle,Home & Kitchen,4,499,0.05,190,40,Net Banking,Delivered
+ORD11191,09-06-2025,C01245,Consumer,East,West Bengal,Kolkata,P001,Wireless Mouse,Electronics,1,799,0.05,390,60,UPI,Delivered
+ORD11192,26-03-2025,C01053,Consumer,North,Uttar Pradesh,Ludhiana,P003,USB-C Hub,Electronics,2,1899,0,980,40,Net Banking,Delivered
+ORD11193,26-06-2025,C01251,Corporate,East,Bihar,Bhubaneswar,P006,Running Shoes,Fashion,2,3299,0,1850,80,UPI,Delivered
+ORD11194,07-09-2025,C01302,Small Business,South,Tamil Nadu,Coimbatore,P005,Desk Organizer,Office Supplies,2,599,0,260,0,UPI,Delivered
+ORD11195,04-09-2025,C01404,Consumer,West,Gujarat,Pune,P009,Coffee Maker,Home & Kitchen,4,2799,0,1510,0,Credit Card,Returned
+ORD11196,27-11-2025,C01001,Consumer,West,Gujarat,Ahmedabad,P005,Desk Organizer,Office Supplies,3,599,0,260,60,UPI,Processing
+ORD11197,27-11-2025,C01402,Consumer,South,Telangana,Chennai,P011,Yoga Mat,Sports,4,999,0,430,100,UPI,Delivered
+ORD11198,29-05-2025,C01214,Corporate,South,Karnataka,Hyderabad,P011,Yoga Mat,Sports,1,999,0.1,430,100,Debit Card,Delivered
+ORD11199,18-01-2025,C01040,Consumer,North,Haryana,Ludhiana,P004,Notebook Set,Office Supplies,3,299,0.1,110,60,Cash on Delivery,Delivered
+ORD11200,07-03-2025,C01160,Consumer,West,Rajasthan,Ahmedabad,P003,USB-C Hub,Electronics,2,1899,0,980,80,Debit Card,Returned
