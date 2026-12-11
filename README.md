@@ -29,4 +29,4 @@ This repository contains the datasets, Python scripts, SQL queries, Excel analys
 Objective
 To develop practical data analytics skills and convert raw e-commerce data into meaningful business insights.
 
-AUTHOR :- Uday Rai
+AUTHOR :-  Uday Rai
